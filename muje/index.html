@@ -1,0 +1,1437 @@
+<!doctype html><html lang="ko"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=color-scheme content=light><link rel=icon href=data:,><title>무제 리서치팀</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet" /><style>button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2rem}body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}.member-hit{position:absolute;z-index:35;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}</style><style>:root{color-scheme:light;--bg:#edf2ec;--surface:#ffffff;--surface2:#f4f8f3;--text:#1d2a21;--dim:#5c6f61;--border:#cfdccf;--green:#2e7d5b;--green-soft:#dcefe2;--pink:#d96f9e;--pink-soft:#fbe7f1;--amber:#b07d2b;--red:#c7433c;--blue:#33629e;--shadow:0 10px 28px rgba(31,58,42,.10)}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans KR",-apple-system,"Segoe UI",sans-serif;line-height:1.55}.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}main{max-width:1240px;margin:0 auto;padding:12px 16px 48px}@media(min-width:720px){main{padding:16px 24px 64px}}header.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}header.top h1{font-size:clamp(21px,4.5vw,27px);font-weight:900;letter-spacing:-.02em;margin:0}.badge{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:700;background:var(--surface);color:var(--dim);border:1px solid var(--border);min-height:28px}.badge.green{background:var(--green-soft);color:var(--green);border-color:transparent}.badge.pink{background:var(--pink-soft);color:var(--pink);border-color:transparent}.lede{margin:6px 0 0;color:var(--dim);font-size:13.5px;line-height:1.5}.office-card{margin-top:12px;background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}.office-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:7px 10px;border-bottom:1px solid var(--border);background:var(--surface2)}.office-toolbar .spacer{flex:1}.tbtn{appearance:none;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:10px;padding:4px 12px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:34px}.tbtn[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:2px}.hint{font-size:12px;color:var(--dim)}.viewport{position:relative;overflow:hidden;background:#ecd9b6;aspect-ratio:4 / 3;touch-action:pan-y;cursor:grab;user-select:none}@media(min-width:720px){.viewport{aspect-ratio:16 / 10}}.viewport.dragging{cursor:grabbing}.viewport.full{aspect-ratio:1800 / 1320;max-height:calc(100vh - 400px);max-height:max(200px,calc(100dvh - 400px))}@media(min-width:720px){.viewport.full{max-height:calc(100vh - 252px);max-height:max(200px,calc(100dvh - 252px))}}.world{position:absolute;left:0;top:0}.world.anim{transition:left .85s cubic-bezier(.25,.8,.3,1),top .85s cubic-bezier(.25,.8,.3,1)}.world canvas{display:block;width:100%;height:100%;image-rendering:pixelated}.zone-label{position:absolute;z-index:30;transform:translateX(-50%);white-space:nowrap;pointer-events:none;background:rgba(255,255,255,.88);color:#6b4f22;border:1px solid rgba(205,167,106,.8);border-radius:4px;padding:1px 6px;font-weight:700;box-shadow:1px 1px 0 rgba(74,52,25,.25)}.member-tag{position:absolute;z-index:40;transform:translate(-50%,0);appearance:none;border:1px solid rgba(90,70,40,.35);cursor:pointer;background:rgba(255,255,255,.94);color:#33302a;border-radius:999px;padding:5px 12px;font-family:inherit;font-weight:700;white-space:nowrap;box-shadow:0 2px 5px rgba(60,45,20,.25);min-height:32px;touch-action:manipulation;line-height:1.5}.member-tag .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}.member-tag.selected{background:#2e7d5b;color:#fff;border-color:#2e7d5b}.bubble{position:absolute;z-index:50;transform:translate(-50%,0);background:rgba(255,255,255,.96);color:#2c2c2c;border:1.5px solid var(--bc,#4a3b28);border-radius:9px;padding:2px 8px 3px;font-weight:700;line-height:1.3;letter-spacing:-.01em;white-space:nowrap;pointer-events:none;box-shadow:1.5px 1.5px 0 rgba(74,59,40,.28)}.bubble::after{content:"";position:absolute;left:50%;bottom:-5.5px;width:8px;height:8px;background:#fff;border-right:1.5px solid var(--bc,#4a3b28);border-bottom:1.5px solid var(--bc,#4a3b28);transform:translateX(-50%) rotate(45deg)}.bubble.below::after{bottom:auto;top:-5.5px;border-right:none;border-bottom:none;border-left:1.5px solid var(--bc,#4a3b28);border-top:1.5px solid var(--bc,#4a3b28)}.bubble.pop{animation:bubblePop .35s ease}@keyframes bubblePop{from{opacity:0;transform:translate(-50%,3px) scale(.92)}to{opacity:1;transform:translate(-50%,0) scale(1)}}@media(prefers-reduced-motion:reduce){.bubble.pop{animation:none}}.minimap-toggle{flex:none;appearance:none;border:1px solid var(--border);cursor:pointer;background:var(--surface);color:var(--text);border-radius:999px;padding:4px 12px;font:inherit;font-size:12.5px;font-weight:800;line-height:1.2;min-height:34px;display:inline-flex;align-items:center;gap:5px}.minimap-toggle::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--green);flex:none}.minimap{position:absolute;right:10px;bottom:12px;z-index:65;width:132px;aspect-ratio:1800 / 1320;border-radius:8px;overflow:hidden;border:1px solid rgba(74,59,40,.35);background:#f3e3bd;box-shadow:0 4px 14px rgba(50,38,18,.22);cursor:pointer;padding:0}.minimap[hidden]{display:none !important}@media(min-width:720px){.minimap{width:168px;bottom:12px}}.minimap-close{position:absolute;right:4px;top:4px;z-index:5;appearance:none;border:1px solid rgba(74,59,40,.3);background:rgba(255,255,255,.95);color:#4a3b28;width:22px;height:22px;min-height:22px;border-radius:50%;font-size:13px;font-weight:900;line-height:1;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}.mini-zone{position:absolute;border:1px solid rgba(120,95,50,.28)}.mini-zone span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:6px;font-weight:700;color:rgba(74,59,40,.88);text-align:center;line-height:1.15;padding:1px;word-break:keep-all;overflow-wrap:anywhere}@media(min-width:720px){.mini-zone span{font-size:7.5px}}.mini-view{position:absolute;border:1.5px solid rgba(74,59,40,.55);border-radius:3px;pointer-events:none;z-index:3;background:rgba(255,255,255,.18)}.mini-dot{position:absolute;width:9px;height:9px;border-radius:50%;z-index:2;border:1.5px solid #fff;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}.loading-msg{pointer-events:none;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#6b4f22;font-weight:700;font-size:14px;z-index:5;text-align:center;padding:16px}.zone-hit{position:absolute;z-index:24;background:rgba(255,255,255,0);border:2px solid transparent;border-radius:10px;cursor:pointer;padding:0;min-height:0}.zone-hit:hover,.zone-hit:focus-visible{background:rgba(255,255,255,.18);border-color:rgba(217,111,158,.85)}.zone-label:hover{background:#fff;color:#2e7d5b;border-color:#2e7d5b}.zone-nav{margin-top:12px;background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:16px 18px}.zone-nav h2{margin:0;font-size:17px;font-weight:900}.zone-nav p{margin:6px 0 0;color:var(--dim);font-size:13px;line-height:1.55}.zone-nav-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}@media(min-width:720px){.zone-nav-grid{grid-template-columns:repeat(4,1fr)}}.zone-nav-btn{appearance:none;border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:12px;padding:10px 12px;font:inherit;text-align:left;cursor:pointer;min-height:52px}.zone-nav-btn b{display:block;font-size:14px;font-weight:900;line-height:1.3}.zone-nav-btn span{display:block;font-size:12px;color:var(--dim);font-weight:700;margin-top:2px;line-height:1.35}.zone-nav-btn:hover{border-color:var(--green)}.zone-page{margin-top:16px;background:var(--surface);border:2px solid var(--green);border-radius:20px;box-shadow:0 14px 34px rgba(46,125,91,.16);overflow:hidden}.zone-page[hidden]{display:none!important}.zone-page-head{padding:20px 20px 14px;background:linear-gradient(180deg,var(--green-soft),var(--surface))}.zone-page-kicker{display:inline-flex;background:var(--green);color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:900}.zone-page-head h2{margin:10px 0 0;font-size:clamp(24px,5.5vw,32px);font-weight:900;letter-spacing:-.02em;line-height:1.2}.zone-page-head .zp-meta{margin:8px 0 0;color:var(--dim);font-size:13.5px;line-height:1.6}.zone-page-head .zp-meta strong{color:var(--text)}.zone-page-body{padding:16px 20px 20px}.zone-page-body .zp-summary{font-size:15px;line-height:1.7;margin:0;background:var(--surface2);border-radius:12px;padding:13px 15px}.zone-page-body h3{margin:18px 0 8px;font-size:15px;font-weight:900}.zone-page-body ul{margin:0;padding-left:18px;font-size:14px;line-height:1.75}.zone-page-body p.zp-note{font-size:13px;color:var(--dim);line-height:1.6}.zp-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}@media(min-width:640px){.zp-stats{grid-template-columns:repeat(3,1fr)}}.zp-stats div{background:var(--surface2);border-radius:10px;padding:10px 12px}.zp-stats b{display:block;font-size:15px;font-weight:900}.zp-stats span{font-size:11.5px;color:var(--dim);font-weight:700}.zp-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.zp-links a{display:inline-flex;align-items:center;background:var(--green);color:#fff;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:900;min-height:40px}.zp-links a.secondary{background:var(--surface);color:var(--green);border:1.5px solid var(--green)}.zone-back{appearance:none;border:1.5px solid var(--green);background:var(--surface);color:var(--green);border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;font-weight:900;cursor:pointer;min-height:44px;margin-top:16px}.zone-back:hover{background:var(--green-soft)}.deliverables{margin-top:20px;background:var(--surface);border:2px solid var(--green);border-radius:20px;box-shadow:0 14px 34px rgba(46,125,91,.18);overflow:hidden}.deliverables-head{padding:22px 20px 16px;background:linear-gradient(180deg,var(--green-soft),var(--surface))}@media(min-width:720px){.deliverables-head{padding:26px 24px 18px}}.deliverables-kicker{display:inline-flex;align-items:center;gap:6px;background:var(--green);color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:900;letter-spacing:.04em}.deliverables-head h2{margin:10px 0 0;font-size:clamp(26px,6vw,36px);font-weight:900;letter-spacing:-.03em;line-height:1.15}.deliverables-head p{margin:8px 0 0;color:var(--dim);font-size:14.5px;line-height:1.6;max-width:720px}.deliverables-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.deliverables-meta span{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:800}.deliverables-meta span strong{color:var(--green)}.deliverable-list{display:grid;gap:14px;padding:16px}@media(min-width:720px){.deliverable-list{padding:18px 20px 20px}}.deliverable-card{border:1.5px solid var(--border);border-radius:16px;background:var(--surface);overflow:hidden}.deliverable-card.is-latest{border-color:var(--green);box-shadow:0 8px 22px rgba(46,125,91,.14)}.deliverable-card details{margin:0}.deliverable-card summary{list-style:none;cursor:pointer;padding:18px 18px 16px;display:block}.deliverable-card summary::-webkit-details-marker{display:none}.deliverable-card summary:focus-visible{outline:3px solid var(--pink);outline-offset:-3px}.deliverable-top{display:flex;flex-wrap:wrap;align-items:center;gap:7px}.deliverable-date{font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:700;color:var(--dim);background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:4px 10px}.deliverable-new{background:var(--pink);color:#fff;border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:900;letter-spacing:.03em}.deliverable-no{font-size:12px;font-weight:800;color:var(--green)}.deliverable-title{margin:10px 0 0;font-size:clamp(19px,4.6vw,23px);font-weight:900;line-height:1.35;letter-spacing:-.02em}.deliverable-staff{margin:8px 0 0;font-size:13px;color:var(--dim);line-height:1.55}.deliverable-staff strong{color:var(--text)}.deliverable-verdict{margin:12px 0 0;background:var(--surface2);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.65}.deliverable-verdict b{color:var(--green)}.deliverable-toggle{margin-top:14px;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:900;color:var(--green)}.deliverable-toggle::after{content:"▾";font-size:15px;transition:transform .2s}.deliverable-card details[open ] .deliverable-toggle::after{transform:rotate(180deg)}.deliverable-toggle .open-text{display:none}.deliverable-card details[open ] .deliverable-toggle .open-text{display:inline}.deliverable-card details[open ] .deliverable-toggle .closed-text{display:none}.deliverable-body{border-top:1px dashed var(--border);padding:16px 18px 18px}.deliverable-body h4{margin:0 0 8px;font-size:14px;font-weight:900}.deliverable-body ul{margin:0;padding-left:18px;font-size:14px;line-height:1.7;color:var(--text)}.deliverable-body p{margin:0 0 10px;font-size:14px;line-height:1.7;color:var(--dim)}.deliverable-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}@media(min-width:640px){.deliverable-stats{grid-template-columns:repeat(4,1fr)}}.deliverable-stats div{background:var(--surface2);border-radius:10px;padding:10px 12px}.deliverable-stats b{display:block;font-size:16px;font-weight:900}.deliverable-stats span{font-size:11.5px;color:var(--dim);font-weight:700}.deliverable-link{display:inline-flex;margin-top:12px;background:var(--green);color:#fff;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:900;min-height:40px;align-items:center}.db-badge{background:var(--blue);color:#fff;border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:900;letter-spacing:.03em}.db-progress{margin:14px 0 4px}.db-progress-head{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;font-weight:800;color:var(--dim);margin-bottom:6px}.db-progress-head strong{color:var(--text)}.db-bar{height:12px;border-radius:999px;background:var(--surface2);border:1px solid var(--border);overflow:hidden}.db-bar i{display:block;height:100%;width:45.5%;background:var(--green);border-radius:999px}.db-quarters{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}@media(min-width:640px){.db-quarters{grid-template-columns:repeat(6,1fr)}}.db-q{border-radius:10px;padding:8px 6px;text-align:center;border:1px solid var(--border);background:var(--surface2)}.db-q b{display:block;font-size:12.5px;font-family:"IBM Plex Mono",monospace}.db-q span{font-size:11px;font-weight:700;color:var(--dim);line-height:1.3;display:block;margin-top:2px}.db-q.filled{background:var(--green-soft);border-color:transparent}.db-q.filled span{color:var(--green)}.db-q.partial{background:#fdf0d3;border-color:transparent}.db-note{background:var(--pink-soft);border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.65;margin-top:12px}.db-note b{color:var(--text)}.deliverables-foot{padding:0 20px 18px;font-size:12.5px;color:var(--dim);line-height:1.6}#report-20261211,#report-20261213{scroll-margin-top:16px}.detail{margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:18px}.detail-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}.avatar-chip{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px;color:#fff;flex:none}.detail h2{margin:0;font-size:19px;font-weight:900}.detail .role{color:var(--dim);font-size:13px;font-weight:700}.status-pill{margin-left:auto;background:var(--green-soft);color:var(--green);border-radius:999px;padding:4px 11px;font-size:12px;font-weight:700}.detail p{margin:10px 0 0;font-size:14px}.detail .opinion{background:var(--surface2);border-radius:12px;padding:12px 14px}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.chip{background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;color:var(--dim)}.d-note{margin-top:12px;background:#fbeadd;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.65}.d-note b{color:#b05a34}.d-qs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.d-qs button{appearance:none;border:1px dashed var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;min-height:34px}.roster{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.roster button{appearance:none;font:inherit;cursor:pointer;border-radius:999px;min-height:38px;border:1px solid var(--border);background:var(--surface);color:var(--text);padding:6px 13px;font-size:13px;font-weight:700}.roster button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}section.report{margin-top:34px}.report-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}.report-head h2{margin:0;font-size:clamp(21px,4vw,27px);font-weight:900;letter-spacing:-.02em}.report-head .date{color:var(--dim);font-size:13px;font-weight:700}.byline{margin-top:8px;font-size:13px;color:var(--dim)}.byline strong{color:var(--text)}.verdict{margin-top:14px;background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:18px}.verdict .k{font-size:12px;font-weight:900;color:var(--green);letter-spacing:.06em}.verdict p.big{margin:6px 0 0;font-size:clamp(16px,2.6vw,19px);font-weight:700;line-height:1.6}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}@media(min-width:720px){.stats{grid-template-columns:repeat(4,1fr)}}.stat{background:var(--surface2);border-radius:12px;padding:12px 14px}.stat .v{font-size:19px;font-weight:900}.stat .v.down{color:var(--red)}.stat .l{font-size:12px;color:var(--dim);font-weight:700;margin-top:2px}.card{margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:18px}.card h3{margin:0 0 6px;font-size:17px;font-weight:900}.card .sub{color:var(--dim);font-size:13px;margin:0 0 12px}table.sectors{width:100%;border-collapse:collapse;font-size:14px}table.sectors th,table.sectors td{text-align:left;padding:10px 10px;vertical-align:top}table.sectors thead th{font-size:12px;color:var(--dim);border-bottom:2px solid var(--border)}table.sectors tbody tr{border-bottom:1px solid var(--border)}table.sectors tbody tr:last-child{border-bottom:none}table.sectors td.sname{font-weight:900;white-space:nowrap}table.sectors td.stocks{font-weight:700;color:var(--blue)}@media(max-width:639px){table.sectors thead{display:none}table.sectors,table.sectors tbody,table.sectors tr,table.sectors td{display:block;width:100%}table.sectors tbody tr{padding:12px 2px}table.sectors td{padding:2px 0}table.sectors td.sname{font-size:15px}table.sectors td.stocks::before{content:"대표주 · ";color:var(--dim);font-weight:700;font-size:12px}table.sectors td.why{color:var(--dim);font-size:13px}}.issues{display:grid;gap:10px}@media(min-width:720px){.issues{grid-template-columns:1fr 1fr}}.issue{background:var(--surface2);border-radius:12px;padding:13px 15px}.issue h4{margin:0 0 4px;font-size:14px;font-weight:900}.issue p{margin:0;font-size:13.5px;color:var(--dim)}.checks{list-style:none;margin:0;padding:0;display:grid;gap:8px}@media(min-width:720px){.checks{grid-template-columns:1fr 1fr}}.checks li{display:flex;gap:10px;align-items:flex-start;background:var(--surface2);border-radius:12px;padding:11px 13px;font-size:14px;font-weight:500}.checks .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-top:1px}.sources{margin:0;padding-left:18px;font-size:13.5px}.sources li{margin:5px 0}.sources a{color:var(--blue);word-break:break-all}.disclaimer{margin-top:16px;font-size:13px;color:var(--dim);background:var(--pink-soft);border-radius:12px;padding:12px 15px;font-weight:500}footer.foot{margin-top:30px;font-size:12px;color:var(--dim);line-height:1.7}footer.foot a{color:var(--blue)}.conf{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:900;vertical-align:2px}.conf.high{background:var(--green-soft);color:var(--green)}.conf.mid{background:#fdf0d3;color:var(--amber)}.breadth{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}@media(min-width:720px){.breadth{grid-template-columns:repeat(5,1fr)}}.fact-grid{display:grid;gap:10px}@media(min-width:720px){.fact-grid{grid-template-columns:1fr 1fr 1fr}}.fact-box{border-radius:12px;padding:13px 15px;font-size:13.5px}.fact-box h4{margin:0 0 5px;font-size:13px;font-weight:900}.fact-box p,.fact-box ul{margin:0;color:var(--dim)}.fact-box ul{padding-left:16px}.fact-box.fact{background:var(--green-soft)}.fact-box.interp{background:var(--surface2);border:1px solid var(--border)}.fact-box.fcast{background:var(--pink-soft)}.prev-head{margin-top:44px;padding-top:28px;border-top:2px dashed var(--border)}.team-line{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.team-line span{background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}.chat-card{margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}.chat-head{padding:16px 18px 0}.chat-head h2{margin:0;font-size:19px;font-weight:900}.chat-head p{margin:6px 0 0;color:var(--dim);font-size:13px}.chat-tabs{display:flex;flex-wrap:wrap;gap:6px;padding:12px 18px 0}.chat-tabs button{flex:none;appearance:none;border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:38px;display:inline-flex;align-items:center;gap:6px}.chat-tabs button .cdot{width:8px;height:8px;border-radius:50%;flex:none}.chat-tabs button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}.chat-meta{display:flex;align-items:center;gap:10px;padding:14px 18px 10px;border-bottom:1px solid var(--border)}.chat-meta .avatar-chip{width:38px;height:38px;font-size:15px;border-radius:10px}.chat-meta b{font-size:15px}.chat-meta span{display:block;font-size:12px;color:var(--dim);font-weight:700}.chat-log{height:340px;overflow-y:auto;padding:14px 14px 8px;display:flex;flex-direction:column;gap:10px;background:var(--surface2)}@media(max-width:640px){.chat-log{height:300px}}.msg{max-width:86%;display:flex;gap:8px;align-items:flex-start}.msg.bot{align-self:flex-start}.msg.user{align-self:flex-end;flex-direction:row-reverse}.msg .mav{width:28px;height:28px;border-radius:50%;color:#fff;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none;margin-top:2px}.msg .bub{padding:10px 12px;border-radius:14px;font-size:14px;line-height:1.55;white-space:pre-wrap;word-break:break-word}.msg.bot .bub{background:var(--surface);border:1px solid var(--border);border-top-left-radius:4px}.msg.user .bub{background:var(--green);color:#fff;border-top-right-radius:4px}.chat-suggest{padding:10px 14px 0;display:flex;flex-wrap:wrap;gap:6px}.chat-suggest button{appearance:none;border:1px dashed var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:6px 11px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;min-height:34px}.chat-form{display:flex;gap:8px;padding:12px 14px 14px;align-items:flex-end}.chat-form textarea{flex:1;resize:none;border:1px solid var(--border);border-radius:12px;padding:10px 12px;font:inherit;font-size:14px;line-height:1.45;background:var(--surface);color:var(--text);min-height:44px;max-height:110px}.chat-form button[type="submit"]{appearance:none;border:none;background:var(--green);color:#fff;border-radius:12px;padding:0 18px;font:inherit;font-weight:900;font-size:14px;cursor:pointer;min-height:44px;flex:none}.chat-note{padding:0 18px 14px;font-size:12px;color:var(--dim)}.dash{margin-top:14px;border:2px solid var(--green);border-radius:20px;box-shadow:0 14px 34px rgba(46,125,91,.16);overflow:hidden}.dash-head{padding:20px 20px 14px}@media(min-width:720px){.dash-head{padding:24px 24px 16px}}.dash-head-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.dash-kicker{display:inline-flex;background:var(--green);color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:900}.dash-date{font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:700;color:var(--dim);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:4px 10px}.dash-risk{margin-left:auto;background:var(--red);color:#fff;border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:900}.dash-head h2{margin:10px 0 0;font-size:clamp(22px,5vw,30px);font-weight:900;letter-spacing:-.02em;line-height:1.25}.dash-head h2 .accent{color:var(--green)}.dash-head p{margin:8px 0 0;color:var(--dim);font-size:13.5px;line-height:1.6}.dash-body{padding:14px 20px 20px}@media(min-width:720px){.dash-body{padding:16px 24px 22px}}.dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(min-width:720px){.dash-grid{grid-template-columns:repeat(4,1fr)}}.dash-stat{border-radius:12px;padding:12px 14px}.dash-stat .v{font-size:17px;font-weight:900;line-height:1.3}.dash-stat .v.red{color:var(--red)}.dash-stat .l{font-size:12px;color:var(--dim);font-weight:700;margin-top:3px;line-height:1.45}.dash-cols{display:grid;gap:14px;margin-top:14px}@media(min-width:860px){.dash-cols{grid-template-columns:1.2fr 1fr}}.dash-panel{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px}.dash-panel h3{margin:0 0 10px;font-size:14.5px;font-weight:900}.prob-row{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:7px 0;border-bottom:1px dashed var(--border)}.prob-row:last-of-type{border-bottom:none}.prob-row .pn{font-size:13.5px;font-weight:700}.prob-row .pv{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;color:var(--green)}.prob-bar{grid-column:1/-1;height:8px;border-radius:999px;background:var(--surface2);border:1px solid var(--border);overflow:hidden}.prob-bar i{display:block;height:100%;background:var(--green);border-radius:999px}.prob-bar i.low{background:var(--amber)}.dash-note{font-size:12px;color:var(--dim);line-height:1.55;margin:10px 0 0}.catalysts{list-style:none;margin:0;padding:0;display:grid;gap:8px}.catalysts li{display:flex;gap:10px;align-items:flex-start;background:var(--surface2);border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.5}.catalysts .cd{flex:none;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:3px 8px;margin-top:1px}.dash-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.dash-links a{display:inline-flex;align-items:center;background:var(--green);color:#fff;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:900;min-height:40px}.dash-links a.secondary{background:var(--surface);color:var(--green);border:1.5px solid var(--green)}.stock-search{margin-top:20px;background:var(--surface);border:2px solid var(--blue);border-radius:20px;box-shadow:0 14px 34px rgba(51,98,158,.14);overflow:hidden}.stock-search-head{padding:20px 20px 14px;background:linear-gradient(180deg,#e3edf9,var(--surface))}.stock-search-kicker{display:inline-flex;background:var(--blue);color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:900}.stock-search-head h2{margin:10px 0 0;font-size:clamp(23px,5.5vw,30px);font-weight:900;letter-spacing:-.02em;line-height:1.2}.stock-search-head p{margin:8px 0 0;color:var(--dim);font-size:13.5px;line-height:1.6;max-width:760px}.search-form{display:flex;gap:8px;padding:4px 20px 0;flex-wrap:wrap}@media(min-width:720px){.search-form{padding:4px 24px 0}}.search-form input{flex:1;min-width:200px;border:1.5px solid var(--border);border-radius:12px;padding:11px 14px;font:inherit;font-size:15px;background:var(--surface);color:var(--text);min-height:48px}.search-form input:focus-visible{outline:3px solid var(--pink);outline-offset:1px}.search-form button{appearance:none;border:none;background:var(--blue);color:#fff;border-radius:12px;padding:0 22px;font:inherit;font-weight:900;font-size:14.5px;cursor:pointer;min-height:48px}.search-chips{display:flex;flex-wrap:wrap;gap:6px;padding:10px 20px 0}@media(min-width:720px){.search-chips{padding:10px 24px 0}}.search-chips button{appearance:none;border:1px dashed var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;min-height:34px}.search-results{padding:14px 20px 20px;display:grid;gap:12px}@media(min-width:720px){.search-results{padding:16px 24px 22px}}.search-empty{background:var(--surface2);border-radius:12px;padding:14px 16px;font-size:13.5px;color:var(--dim);line-height:1.6}.stock-card{border:1.5px solid var(--border);border-radius:14px;padding:15px 16px;background:var(--surface)}.stock-card-top{display:flex;flex-wrap:wrap;align-items:center;gap:7px}.stock-card-top b{font-size:17px;font-weight:900}.stock-code{font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:700;color:var(--dim);background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:3px 9px}.stock-mkt{font-size:12px;font-weight:800;color:var(--blue)}.stock-sector{font-size:12.5px;color:var(--dim);font-weight:700}.stock-cov{margin:9px 0 0;font-size:13px;line-height:1.6;color:var(--dim)}.stock-cov strong{color:var(--text)}table.earn{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}table.earn th,table.earn td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--border);white-space:nowrap}table.earn th:first-child,table.earn td:first-child{text-align:left}table.earn thead th{font-size:11.5px;color:var(--dim);border-bottom:2px solid var(--border)}table.earn td.q{font-family:"IBM Plex Mono",monospace;font-weight:700}.earn-scroll{overflow-x:auto}.stock-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}.stock-links a{display:inline-flex;align-items:center;background:var(--surface2);border:1px solid var(--border);color:var(--blue);text-decoration:none;border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:800;min-height:34px}.stock-src{font-size:11.5px;color:var(--dim);margin:9px 0 0;line-height:1.5}.sys-section{margin-top:20px;background:var(--surface);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}.sys-head{padding:20px 20px 12px}@media(min-width:720px){.sys-head{padding:22px 24px 14px}}.sys-kicker{display:inline-flex;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:900;color:#fff}.sys-kicker.pink{background:var(--pink)}.sys-kicker.amber{background:var(--amber)}.sys-kicker.green{background:var(--green)}.sys-head h2{margin:10px 0 0;font-size:clamp(23px,5.5vw,30px);font-weight:900;letter-spacing:-.02em;line-height:1.2}.sys-head p{margin:8px 0 0;color:var(--dim);font-size:13.5px;line-height:1.6;max-width:760px}.sys-body{padding:4px 20px 20px}@media(min-width:720px){.sys-body{padding:4px 24px 22px}}.alert-filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.alert-filters button{appearance:none;border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:38px}.alert-filters button[aria-pressed="true"]{background:var(--pink);color:#fff;border-color:var(--pink)}.alert-list{display:grid;gap:9px}.alert-item{display:flex;gap:11px;align-items:flex-start;background:var(--surface2);border-radius:12px;padding:12px 14px}.alert-item[hidden]{display:none!important}.alert-cat{flex:none;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:900;margin-top:1px;color:#fff}.alert-cat.meeting{background:var(--green)}.alert-cat.disclosure{background:var(--blue)}.alert-cat.catalyst{background:var(--amber)}.alert-cat.risk{background:var(--red)}.alert-cat.idea{background:var(--pink)}.alert-item .at{font-size:14px;line-height:1.55}.alert-item .at b{font-weight:900}.alert-item .am{font-size:12px;color:var(--dim);font-weight:700;margin-top:2px}.alert-item a{color:var(--blue);font-weight:800}table.score{width:100%;border-collapse:collapse;font-size:13.5px}table.score th,table.score td{padding:10px 10px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}table.score thead th{font-size:12px;color:var(--dim);border-bottom:2px solid var(--border)}@media(max-width:639px){table.score,table.score thead,table.score tbody,table.score tr,table.score td{display:block;width:100%}table.score thead{display:none}table.score tr{padding:8px 0;border-bottom:1px solid var(--border)}table.score td{border-bottom:none;padding:3px 0}}.score-empty{background:var(--surface2);border-radius:12px;padding:16px;font-size:14px;line-height:1.65}.score-empty b{color:var(--green)}.pending-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}.pending-list li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;background:var(--surface2);border-radius:10px;padding:10px 13px;font-size:13.5px}.pending-list .pp{font-family:"IBM Plex Mono",monospace;font-weight:700;color:var(--green)}.pending-list .ps{margin-left:auto;font-size:12px;font-weight:900;color:var(--amber)}.wf-roles{display:grid;gap:10px}@media(min-width:720px){.wf-roles{grid-template-columns:1fr 1fr}}.wf-role{background:var(--surface2);border-radius:12px;padding:13px 15px}.wf-role h4{margin:0 0 4px;font-size:14px;font-weight:900}.wf-role p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.6}.wf-steps{list-style:none;margin:0;padding:0;display:grid;gap:9px;counter-reset:wf}.wf-steps li{display:flex;gap:11px;align-items:flex-start;background:var(--surface2);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.6}.wf-steps .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-top:1px}.wf-steps b{font-weight:900}.sys-body h3{margin:20px 0 9px;font-size:15.5px;font-weight:900}.sys-body h3:first-child{margin-top:6px}.verify-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}@media(min-width:720px){.verify-list{grid-template-columns:1fr 1fr}}.verify-list li{display:flex;gap:10px;align-items:flex-start;background:var(--surface2);border-radius:10px;padding:10px 13px;font-size:13.5px;line-height:1.55}.verify-list .ck{flex:none;width:20px;height:20px;border-radius:6px;background:var(--green-soft);color:var(--green);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-top:1px}.record-template{background:var(--surface2);border:1px dashed var(--border);border-radius:12px;padding:14px 16px;font-size:13.5px;line-height:1.8;white-space:pre-wrap;word-break:keep-all}.assign-box{border:1.5px solid var(--green);border-radius:14px;padding:16px;background:var(--surface)}.assign-box h4{margin:0 0 6px;font-size:15px;font-weight:900}.assign-box p,.assign-box li{font-size:13.5px;line-height:1.65}.assign-box ul{margin:6px 0 0;padding-left:18px}.assign-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}.assign-meta span{background:var(--green-soft);color:var(--green);border-radius:999px;padding:4px 11px;font-size:12px;font-weight:800}.org{margin-top:14px;background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:16px 18px}.org-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;margin-top:12px}.org-card{appearance:none;text-align:left;font:inherit;cursor:pointer;background:var(--surface2);border:1px solid var(--border);border-radius:14px;padding:12px 13px;color:var(--text);min-height:44px}.org-card:hover{border-color:var(--green)}.org-card[aria-pressed="true"]{border-color:var(--green);background:var(--green-soft)}.org-top{display:flex;align-items:center;gap:8px}.org-ava{flex:none;width:30px;height:30px;border-radius:50%;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:13px}.org-name{font-weight:900;font-size:15px}.org-role{color:var(--dim);font-size:11.5px;font-weight:700;line-height:1.35}.org-does{margin:8px 0 0;font-size:12.5px;line-height:1.5}.org-out{margin:7px 0 0;font-size:12px;color:var(--dim);line-height:1.45}.org-out b{color:var(--green)}
+</style><style>button,a,[role="button"],.member-tag{touch-action:manipulation;-webkit-tap-highlight-color:transparent}.viewport.full{cursor:pointer}.zone-flash{position:absolute;z-index:35;pointer-events:none;border:3px solid rgba(217,111,158,.95);background:rgba(255,255,255,.28);border-radius:10px;animation:zoneFlash .45s ease-out forwards}@keyframes zoneFlash{from{opacity:1}to{opacity:0}}@media(prefers-reduced-motion:reduce){.zone-flash{animation:none;opacity:.6}}.office-layout{display:grid;gap:12px;margin-top:12px;align-items:stretch}.office-layout .office-card{margin-top:0;min-width:0}.office-layout .chat-card{margin-top:0;min-width:0;display:flex;flex-direction:column}.office-layout .chat-head{padding:16px 18px 0}.office-layout .chat-head h2{font-size:18px}.office-layout .chat-head p{font-size:12.5px}.office-layout .chat-tabs{padding:12px 16px 0;gap:5px}.office-layout .chat-tabs button{padding:6px 11px;font-size:12.5px;min-height:36px}.office-layout .chat-meta{padding:12px 16px 10px;gap:8px}.office-layout .chat-meta .status-pill{font-size:11px;padding:3px 8px;text-align:center}.office-layout .chat-log{height:300px;flex:none}.office-layout .chat-suggest{padding:10px 14px 0}.office-layout .chat-suggest button{font-size:12px;padding:5px 10px}.office-layout .chat-form{padding:10px 14px 12px}.office-layout .chat-note{padding:0 16px 14px;font-size:11.5px}@media(min-width:1024px){.office-layout{grid-template-columns:minmax(0,1fr) 330px}.office-layout .chat-log{height:auto;flex:1 1 auto;min-height:96px}}@media(min-width:1280px){.office-layout{grid-template-columns:minmax(0,1fr) 352px}}</style></head><body><main><script>EventTarget.prototype.on=EventTarget.prototype.addEventListener;Node.prototype.ap=Node.prototype.appendChild;Element.prototype.q=Element.prototype.querySelector;var $i=i=>document.getElementById(i),$e=t=>document.createElement(t),$a=q=>document.querySelectorAll(q),$q=q=>document.querySelector(q);</script><style>header.top{position:sticky;top:0;z-index:200;background:var(--bg);padding:8px 0 10px;border-bottom:1px solid var(--border)}header.top nav{display:flex;flex-wrap:nowrap;gap:6px;margin-top:9px;width:100%}header.top nav a{flex:1;justify-content:center;text-decoration:none;color:var(--text);padding:12px 6px;min-height:50px;font-size:15px;font-weight:900}header.top nav a[href="#jiniDashboard"]{background:var(--green);border-color:var(--green);color:#fff}[id]{scroll-margin-top:126px}@media(max-width:719px){[id]{scroll-margin-top:182px}header.top h1{font-size:20px}header.top .badge{padding:3px 9px;font-size:11.5px;min-height:26px}header.top nav a{padding:13px 2px;min-height:52px;font-size:14.5px}.member-tag{padding:3px 8px;min-height:28px}.member-tag .dot{width:6px;height:6px;margin-right:4px}}</style><header class="top"><h1>무제 리서치팀</h1><span class="badge green">약 100평 · 330㎡</span><span class="badge">리서치 중심</span><nav aria-label="주 메뉴"><a class="badge" href="#office">사무실</a><a class="badge" href="#todayDashboard">오늘의 결론</a><a class="badge" href="#jiniDashboard">대시보드</a><a class="badge" href="#deliverables">산출물</a></nav></header><p class="lede">한국·미국 주식을 조사하는 14명 리서치팀의 픽셀 사무실이에요. 이름표를 누르면 그 직원과 대화하고, <strong>방을 누르면</strong> 결과물과 관련 대시보드 기능으로 이동해요. 아래 버튼으로 대시보드에 바로 접속해요.</p><div class="office-layout" id="office"><div class="office-card"><div class="office-toolbar"><button class="tbtn" id="btnView" aria-pressed="true">확대 보기</button><button class="tbtn" id="btnPause" aria-pressed="false">움직임 일시정지</button><span class="spacer"></span><span class="hint" id="dragHint">방을 누르면 결과물·대시보드로 이동해요</span><button class="minimap-toggle" id="minimapToggle" aria-expanded="false" aria-controls="minimap">지도</button></div><div class="viewport full" id="viewport"><div class="world" id="world"><canvas id="scene" width="1800" height="1320" aria-hidden="true"></canvas><div id="zoneHitLayer"></div><div id="zoneLayer"></div><div id="tagLayer"></div><div id="bubbleLayer"></div></div><div class="loading-msg" id="loadingMsg">픽셀 사무실을 불러오는 중이에요…</div><div class="minimap" id="minimap" role="button" tabindex="0" aria-label="미니맵: 눌러서 그 위치로 이동" hidden><button class="minimap-close" id="minimapClose" aria-label="미니맵 접기">×</button></div></div><div class="dash-bar"><a class="jn-open" href="#jiniDashboard">지니의 대시보드 열기 ↓</a><button class="tbtn" data-dash="IPO 캘린더">IPO 캘린더</button><button class="tbtn" data-dash="Post-IPO">Post-IPO</button><button class="tbtn" data-dash="메자닌">메자닌 공시</button><a class="tbtn" href="https://loving3645-wq.github.io/my-dashboard/index.html" target="_blank" rel="noopener">원본(검은 테마) ↗</a></div></div><section class="chat-card" id="chatCard" aria-label="직원 대화 패널"><div class="chat-head"><h2>직원과 대화하기</h2><p>직원 탭·이름표를 누르면 대화가 전환돼요.</p></div><div class="chat-tabs" id="chatTabs" role="group" aria-label="대화 상대 선택"></div><div class="chat-meta"><div class="avatar-chip" id="cAvatar">무</div><div><b id="cName">무제</b><span id="cRole">리서치 총괄 · 15년차</span></div><span class="status-pill" style="margin-left:auto" id="cStatus">대화 가능</span><button class="tbtn" id="cDash">담당 대시보드 ↓</button></div><div class="chat-log" id="chatLog" aria-live="polite"></div><div class="chat-suggest" id="chatSuggest" aria-label="추천 질문"></div><form class="chat-form" id="chatForm"><textarea id="chatInput" rows="1" placeholder="예: 반도체 왜 이렇게 빠졌어?" aria-label="질문 입력"></textarea><button type="submit">보내기</button></form><p class="chat-note">실시간 AI가 아니라 페이지 정보로 답해요. 등록한 할 일은 이 탭에서만 유지돼요.</p></section></div><section class="dash" id="todayDashboard" aria-label="오늘의 결론 대시보드"><div class="dash-head"><div class="dash-head-top"><span class="dash-kicker">오늘의 결론 대시보드</span><span class="dash-date">기준일 2026-12-13</span><span class="dash-risk">리스크 등급 · 높음</span></div><h2>월요일, 반도체 <span class="accent">반등 출발 재료는 우세</span> — 다만 추세 전환은 아직 미확인</h2><p>12월 11일 급락은 실적 악화가 아니라 수급 충격이라는 것이 핵심 결론입니다. 반등은 외국인 반도체 매도 완화로 가립니다. 확률·촉매는 2026-12-13 회의(21:27) 확정값입니다.</p></div><div class="dash-body"><div class="dash-grid"><div class="dash-stat"><div class="v red">높음</div><div class="l">리스크 등급 — 단기 (강민재 판정)</div></div><div class="dash-stat"><div class="v">중간</div><div class="l">확신도 — 핵심 결론(수급 충격)은 높음, 반등 시점은 중간</div></div><div class="dash-stat"><div class="v">수급 충격</div><div class="l">핵심 결론 — 12/11 급락의 성격</div></div><div class="dash-stat"><div class="v">외국인 매도 완화</div><div class="l">다음 확인 — 반등의 첫 조건</div></div></div><div class="dash-cols"><div class="dash-panel"><h3>핵심 확률 — 월요일(12/15) 장에 대한 팀 예측</h3><div class="prob-row"><span class="pn">월요일 갭업 출발</span><span class="pv">65%</span><div class="prob-bar"><i style="width:65%"></i></div></div><div class="prob-row"><span class="pn">월요일 상승 마감</span><span class="pv">58%</span><div class="prob-bar"><i style="width:58%"></i></div></div><div class="prob-row"><span class="pn">외국인 순매수 전환</span><span class="pv">42%</span><div class="prob-bar"><i class="low" style="width:42%"></i></div></div><div class="prob-row"><span class="pn">코스피 5,000선 하회 마감</span><span class="pv">12%</span><div class="prob-bar"><i class="low" style="width:12%"></i></div></div><p class="dash-note">확률은 결과 확인 뒤 금요일 주간 회의에서 채점해 아래 주간 성적표에 기록합니다. 아직 결과 전이라 점수는 매기지 않았습니다.</p></div><div class="dash-panel"><h3>다음 촉매 — 순서대로 확인</h3><ul class="catalysts"><li><span class="cd">12-15 새벽</span><span><strong>오라클 실적</strong> — AI 인프라 투자와 자금조달 우려를 가늠할 지표</span></li><li><span class="cd">12-15 22:30</span><span><strong>미국 PPI</strong> — 금리 경로에 대한 시장의 해석 확인</span></li><li><span class="cd">12-18 새벽</span><span><strong>마이크론 실적</strong> — 메모리 가격과 반도체 센티먼트의 분수령 (현지 12/17 발표)</span></li><li><span class="cd">12-18</span><span><strong>일본은행 금리 결정</strong> — 엔화와 아시아 자금 흐름</span></li></ul><p class="dash-note">판단을 바꿀 조건 — 외국인 반도체 순매도가 조 단위로 이어지거나 코스피 5,000선이 종가로 무너지면 추세 하락으로 판단을 바꿉니다.</p></div></div><div class="dash-links"><a href="#report-20261211">판단 근거 — 전종목 리포트 보기</a><a class="secondary" href="#alertsCenter">아래 알림에서 촉매·공시 확인</a><a class="secondary" href="#deliverables">리서치 산출물 보관함</a></div></div><section class="sys-section" id="alertsCenter" aria-label="알림 센터"><div class="sys-head"><span class="sys-kicker pink">알림 센터</span><h2>알림 — 중요한 것만</h2><p>중요 회의·대형 공시·촉매·리스크 변화만 골라 쌓아요. 기준일 2026-12-13.</p></div><div class="sys-body"><div class="alert-filters" id="alertFilters" role="group" aria-label="알림 분류 필터"><button data-filter="all" aria-pressed="true">전체</button><button data-filter="meeting" aria-pressed="false">중요 회의</button><button data-filter="disclosure" aria-pressed="false">대형 공시</button><button data-filter="catalyst" aria-pressed="false">촉매 임박</button><button data-filter="risk" aria-pressed="false">리스크 변화</button><button data-filter="idea" aria-pressed="false">아이디어</button></div><div class="alert-list" id="alertList"><div class="alert-item" data-cat="meeting"><span class="alert-cat meeting">중요 회의</span><div><div class="at"><b>21:27 팀 회의 — 기존 결론 유지.</b> 월요일 전망(반도체 반등 출발 재료 우세, 추세 전환 미확인, 리스크 높음)을 그대로 확정했고, 핵심 확률 4개를 기록했습니다.</div><div class="am">2026-12-13 · 무제 총괄 · <a href="#todayDashboard">오늘의 결론 대시보드</a></div></div></div><div class="alert-item" data-cat="risk"><span class="alert-cat risk">리스크 변화</span><div><div class="at"><b>단기 리스크 등급 ‘높음’ 유지.</b> 12/11 외국인 코스피 순매도 약 2조 6,909억 원이 반도체에 집중됐습니다. 외국인 매도가 조 단위로 이어지거나 코스피 5,000선이 종가로 무너지면 추세 하락으로 판단을 바꿉니다.</div><div class="am">2026-12-13 · 강민재 검증 · <a href="#report-20261211">전종목 리포트에서 근거 보기</a></div></div></div><div class="alert-item" data-cat="disclosure"><span class="alert-cat disclosure">대형 공시</span><div><div class="at"><b>삼성전자 — 모덱서스 인수, 규모 약 19조 200억 원.</b> 반도체 급락과 별개로 진행 중인 대형 M&amp;A로, 중장기 전략 판단의 재료입니다.</div><div class="am">2026-12-11 확인 · 이하린 모니터링 · <a href="#report-20261211">공시가 담긴 리포트 보기</a></div></div></div><div class="alert-item" data-cat="disclosure"><span class="alert-cat disclosure">대형 공시</span><div><div class="at"><b>에쓰오일 아람코 장기 공급계약 · 한미반도체 자사주 취득 신탁 200억 원.</b> 원가 안정성 재료와, 급락일에 나온 주주환원성 공시를 함께 확인했습니다.</div><div class="am">2026-12-11 확인 · 이하린 모니터링 · <a href="#report-20261211">공시가 담긴 리포트 보기</a></div></div></div><div class="alert-item" data-cat="catalyst"><span class="alert-cat catalyst">촉매 임박</span><div><div class="at"><b>12-15 새벽 오라클 실적, 12-15 22:30 미국 PPI.</b> AI 인프라 자금조달 우려와 금리 경로를 가늠할 첫 확인 지점입니다.</div><div class="am">2026-12-13 등록 · <a href="#todayDashboard">대시보드 촉매 일정</a></div></div></div><div class="alert-item" data-cat="catalyst"><span class="alert-cat catalyst">촉매 임박</span><div><div class="at"><b>12-18 새벽 마이크론 실적, 12-18 일본은행 금리 결정.</b> 마이크론은 메모리 가격과 반도체 센티먼트의 분수령이라, 삼성전자 재검토 시점과 맞물립니다.</div><div class="am">2026-12-13 등록 · <a href="#todayDashboard">대시보드 촉매 일정</a></div></div></div><div class="alert-item" data-cat="idea"><span class="alert-cat idea">아이디어</span><div><div class="at"><b>실적 데이터베이스 1차 구축 완료.</b> 사용자가 고른 아이디어가 실제 결과물이 된 사례로, 2,662종목 구조와 최근 5개 분기 실적을 채웠습니다. 과거 분기 백필은 DART OpenAPI 키가 필요합니다.</div><div class="am">2026-12-13 · 서도윤 데이터 · <a href="#earnings-db">데이터베이스 카드 보기</a></div></div></div><div class="alert-item" data-cat="idea"><span class="alert-cat idea">아이디어</span><div><div class="at"><b>시스템 아이디어 4종 승인 — 순차 구축.</b> 오늘의 결론 대시보드, 종목 검색, 알림 센터, 주간 성적표를 이 페이지에 차례로 반영했습니다.</div><div class="am">2026-12-13 · 무제 총괄 · <a href="#weeklyScorecard">주간 성적표 보기</a></div></div></div></div><p class="dash-note" id="alertEmpty" hidden>이 분류의 알림은 아직 없습니다.</p></div></section></section><style>.jn,.dash{--surface2:#f8f4e9;--text:#2d3a2e;--dim:#5f6f60;--border:#e7dcc3;--pink:#c94f86;--amber:#96690f;color:var(--text);color-scheme:light}.dash{background:#fffdf4;border-color:#bcdcc6}.dash-head{background:linear-gradient(120deg,#e2f4e7,#ffe9f2)}.dash-stat{border:1px solid #e7dcc3;background:var(--b,#fff6df)}.dash-stat:nth-child(2){--b:#ffeef5}.dash-stat:nth-child(3){--b:#e8f6ee}.dash-stat:nth-child(4){--b:#eaf2fd}.jn{margin-top:14px;background:linear-gradient(135deg,#fff6e0,#eaf7ee,#ffeef5);border:1px solid #ead9b8;border-radius:24px;box-shadow:0 14px 34px #926e3726;padding:22px 18px}.jn-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.jn-head h2{margin:0;font-size:clamp(21px,4vw,26px);font-weight:900}.jn-head h2::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;background:#f2b8d0;margin-right:9px}.jn-head p{margin:0;flex:1 1 240px;color:var(--dim);font-size:13.5px}.jn-open{flex:none;display:inline-flex;align-items:center;background:#2e7d5b;color:#fff;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:900;min-height:40px}.jn .alert-filters{margin:16px 0 0}.jn .alert-filters button,#jiniFold,.dash-bar .tbtn{background:#fffe;border-color:#e7dcc3}.jn [data-f="m"]{--c:#4a86c5}.jn [data-f="r"]{--c:#c94f86}.jn [data-f="w"]{--c:#96690f}.jn button[aria-pressed="true"]{background:var(--c,#2e7d5b);border-color:var(--c,#2e7d5b);color:#fff}#jiniFold{border-radius:999px}.jn-grid{display:grid;gap:12px;margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}.jn-card{--c:#2e7d5b;background:var(--b,#e8f6ee);border:1px solid #e7dcc3;border-radius:18px;padding:15px 16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 6px 16px #926e3717}.jn-card:nth-child(6n+2){--c:#33629e;--b:#eaf2fd}.jn-card:nth-child(6n+3){--c:#c94f86;--b:#ffeef5}.jn-card:nth-child(6n+4){--c:#96690f;--b:#fff6df}.jn-card:nth-child(6n+5){--c:#7a63b8;--b:#f1ecfd}.jn-card:nth-child(6n){--c:#1f7a7a;--b:#e6f5f3}.jn-card[hidden]{display:none!important}.jn-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.jn-cat,.jn-card a{background:#fffc;border-radius:999px;font-weight:900;color:var(--c)}.jn-cat{font-size:11px;padding:3px 9px}.jn-top b{font-size:15.5px;font-weight:900}.jn-staff{margin-left:auto;appearance:none;border:none;background:#fff;color:#435243;border-radius:999px;font:inherit;font-weight:900;cursor:pointer}.jn-card p{white-space:pre-line;margin:0;font-size:13px;color:#556557;line-height:1.65;flex:1}.jn-card a{padding:6px 12px;font-size:12.5px;text-decoration:none}.jn-empty{color:var(--amber);font-weight:800}.jn-note{margin:14px 0 0;font-size:12.5px;color:var(--dim)}.dash-bar{display:flex;flex-wrap:wrap;gap:7px;padding:10px;border-top:1px solid #ead9b8;background:linear-gradient(90deg,#fff6e0,#eaf7ee,#ffeef5)}.dash-bar .tbtn{text-decoration:none;display:inline-flex;align-items:center;border-radius:999px}.jn-card.folded{display:none}.jn-grid.show .jn-card.folded{display:flex}.jn-card.hl{outline:3px solid #e58ab3;outline-offset:2px}.org summary{cursor:pointer;font-size:17px;font-weight:900}.org summary span{color:var(--dim);font-size:12.5px;font-weight:700}.dash .sys-section{margin-top:14px;box-shadow:none}.deliverables .stock-search{margin:0 16px 16px;box-shadow:none}.chat-meta{flex-wrap:wrap}</style><section class="jn" id="jiniDashboard" aria-label="지니의 대시보드"><div class="jn-head"><h2>지니의 대시보드</h2><p>쓰는 기능만 펼쳐 뒀어요. IPO·Post-IPO·메자닌 공시도 여기서 확인해요.</p><a class="jn-open" href="https://loving3645-wq.github.io/my-dashboard/index.html" target="_blank" rel="noopener">원본(검은 테마) 열기 ↗</a></div><div class="alert-filters" id="jiniTabs" role="group" aria-label="대시보드 기능 분류"><button data-f="all" aria-pressed="true">전체</button><button data-f="m" aria-pressed="false">시장·종목</button><button data-f="r" aria-pressed="false">리서치</button><button data-f="w" aria-pressed="false">일정·업무</button></div><button class="tbtn" id="jiniFold" aria-expanded="false" style="margin-top:10px">접어둔 빈 카드 3개 보기</button><div class="jn-grid" id="jiniGrid"></div><p class="jn-note">빈 카드(검토딜·연락처·포트폴리오)는 접어 뒀어요.</p></section><script>
+(function(){
+var O="https://loving3645-wq.github.io/my-dashboard/index.html";
+var D=[
+["m","포트폴리오","pm","무제","가상 포트폴리오는 참고용 검증 수단이에요. 실제 보유 데이터는 미연결이에요.",O,"원본(검은 테마)에서 보기 ↗",1],
+["m","종목 딥다이브","claude","클로드","클로드가 딥다이브 초안을 쓰고 무제가 교차 검증해요.","#claudeWorkflow","협업 방식 보기",0],
+["m","시장 스캐너","market","문태양","장중 10분마다 지수·급등주·섹터를 체크해요. 최근 스크리닝 2,452종목(12/11).","#report-20261211","스크리닝 결과 보기",0],
+["m","미국 스캐너","us","윤서아","미국 시장·AI·금리를 봐요. 최근 반도체지수 +4.24% 반등을 정리했어요.","#report-20261211","미국 변수 보기",0],
+["m","Post-IPO","ir","노채원","오늘 12/15 락업 해제\n영광와이케이엠씨 +1M · 유통가능 7.2% · 상장 2026-11-16 · 공모가 11,000원\n아크릴 +1Y · 상장 2025-12-16 · 공모가 19,500원\n내일 12/16 해제: 옵토닉스 +1M · 5.6% · 상장 2026-11-17 · 공모가 12,000원 / 나라스페이스테크놀로지 +1Y · 상장 2025-12-17 · 공모가 16,500원\n12/17 해제: 에이엘로봇 +1M · 1.1% / 알지노믹스 +1Y\n상장일+1M/1Y 표준 의무보유 가정 — 실제 일정은 증권신고서 기준 다를 수 있어요.\n기준 2026-12-15 아침 · 출처 Post-IPO(2026.12.14 09:36, KRX+Naver)",O,"원본(검은 테마)에서 보기 ↗",0],
+["m","IPO 캘린더","trader","이하린","오늘 12/15 청약 마감\n제논 청약 12/14~12/15 · 상장 12/24 · 공모가 8,000원 · 삼성증권\n엠디에스코리아 청약 12/14~12/15 · 상장 12/23 · 공모가 11,500원 · 미래에셋증권\n내일 12/16 청약 시작/마감 없음 · 오늘·내일 상장 없음\n다음 청약: 피지티 12/17~12/18 · 희망가 18,000~20,000원 · 한국투자증권·유안타증권\n상장 예정: 다비오 12/18(10,000원) · 인터엑스 12/21(8,000원) · 엠디에스코리아 12/23 · 제논 12/24\n기준 2026-12-15 아침 · 출처 IPO 캘린더(2026.12.14 18:18, 38커뮤니케이션+KRX)",O,"원본(검은 테마)에서 보기 ↗",0],
+["m","메자닌","risk","강민재","신규 발행: 2026-12-12 이후 공시된 CB·BW 없음 (가장 최근 공시일 2026-12-11)\n최근 발행 (공시일/발행일 — 원본에 납입일 열이 없어 발행일로 표기)\n큐리언트 CB 5회차 40억 · 공시 12/11·발행 12/11 · 전환가 19,061원 · 만기 2031-12-11 · 표면 0%·YTM 2%\n큐리언트 CB 6회차 65억 · 공시 12/11·발행 12/11 · 전환가 19,061원 · 만기 2056-12-11\n알엔티엑스 CB 7회차 200억 · 공시 12/11·발행 12/24 · 전환가 2,579원 · 만기 2029-12-24 · 표면 2%·YTM 6%\n아이티엠반도체 CB 7회차 450억·8회차 250억 · 공시 12/11·발행 12/23 · 전환가 6,334원 · 표면·YTM 4.6%\n오늘 12/15 만기·풋: 엘티씨 CB5 만기 120억 · 쎄노텍 CB3 만기 100억 · 올릭스 CB2 만기 236억 · 로킷헬스케어 CB3 만기 9억 · 현대공업 EB1 풋 27억 · 진원생명과학 CB7 풋 51억\n기준 2026-12-15 아침 · 출처 메자닌(2026.12.14 17:25, OpenDART+큐레이트 엑셀)",O,"원본(검은 테마)에서 보기 ↗",0],
+["m","알람","watcher","도현우","회의·공시·촉매·리스크 알림을 모아요.","#alertsCenter","알림 센터 보기",0],
+["r","증권사 리서치","kr","한지우","한국 섹터와 대표주를 봐요. 수집분은 검증 후 보관함에 쌓여요.","#deliverables","산출물 보관함 보기",0],
+["r","뉴스 크롤링","trader","이하린","뉴스·공시를 확인해요. 12/11 주요 공시를 정리했어요.","#report-20261211","공시 정리 보기",0],
+["r","종목","quant","서도윤","종목 검색·실적 DB 담당. 2,662종목 분기 실적이 쌓여 있어요.","#stockSearch","종목 검색하기",0],
+["r","메모","reporter","정다은","리포트 편집 메모 자리예요. 게시된 메모는 없어요.","#deliverables","산출물 보관함 보기",0],
+["w","캘린더","secretary","김서연","다음 촉매: 12/15 오라클·PPI, 12/18 마이크론·일본은행.","#todayDashboard","오늘의 결론 보기",0],
+["w","할 일","secretary","김서연","메일과 영업일 오후 2시 레포 마감이 붙잡고 있는 일이에요.","#chatCard","김서연에게 묻기",0],
+["w","루틴","secretary","김서연","아침 8시에 오늘 할 일을, 오후 1시에 한 번 더 챙겨드려요.","#chatCard","김서연에게 묻기",0],
+["w","검토딜","pm","무제","무제가 정리하고 강민재가 검증해요. 데이터는 아직 없어요.",O,"원본(검은 테마)에서 보기 ↗",1],
+["w","프로젝트","pm","무제","진행 중 프로젝트는 전종목 스크리닝과 실적 DB 구축이에요.","#deliverables","진행 상황 보기",0],
+["w","연락처","secretary","김서연","연락처는 김서연이 일정과 함께 챙겨요. 연결된 데이터는 아직 없어요.",O,"원본(검은 테마)에서 보기 ↗",1]
+];
+var g=$i("jiniGrid");
+D.forEach(function(d){
+var c=$e("article");c.className="jn-card";c.dataset.f=d[0];c.dataset.name=d[1];c.dataset.staff=d[2];if(d[7])c.classList.add("folded");
+c.innerHTML='<div class="jn-top"><span class="jn-cat"></span><b></b><button class="jn-staff"></button></div><p></p><a></a>';c.q('.jn-cat').textContent={m:'시장·종목',r:'리서치',w:'일정·업무'}[d[0]];
+c.q("b").textContent=d[1];
+var s=c.q(".jn-staff");s.textContent="담당 · "+d[3];s.style.background=["#fde","#dfd","#def","#fed","#eef","#dff"][d[2].charCodeAt(0)%6];
+s.on("click",function(){if(typeof switchChat==="function")switchChat(d[2]);$i("chatCard").scrollIntoView({behavior:"smooth",block:"start"});});
+var p=c.q("p");p.textContent=d[4];
+if(d[7]){var e=$e("span");e.className="jn-empty";e.textContent=" (빈 상태)";p.ap(e);}
+var a=c.q("a");a.href=d[5];a.textContent=d[6];
+if(d[5]===O){a.target="_blank";a.rel="noopener";}
+g.ap(c);
+});
+$i("jiniTabs").on("click",function(ev){
+var b=ev.target.closest("button");if(!b)return;
+this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+g.querySelectorAll(".jn-card").forEach(function(c){c.hidden=b.dataset.f!=="all"&&c.dataset.f!==b.dataset.f;});
+});
+window.goDash=function(n){var c=g.q('[data-name="'+n+'"]');if(!c){$i("jiniDashboard").scrollIntoView({behavior:"smooth"});return;}if(c.classList.contains("folded")){g.classList.add("show");$i("jiniFold").textContent="빈 카드 접기";}c.hidden=false;c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("hl");setTimeout(function(){c.classList.remove("hl");},2200);};
+$a("[data-dash]").forEach(function(b){b.on("click",function(){goDash(b.dataset.dash);});});
+var fb=$i("jiniFold");fb.on("click",function(){var on=g.classList.toggle("show");fb.textContent=on?"빈 카드 접기":"접어둔 빈 카드 3개 보기";fb.setAttribute("aria-expanded",on);});
+$i("cDash").on("click",function(){var t=$q('#chatTabs [aria-pressed="true"]'),id=t?t.dataset.chatId:"",c=null;g.querySelectorAll('[data-staff="'+id+'"]').forEach(function(x){if(!c&&!x.classList.contains("folded"))c=x;});goDash(c?c.dataset.name:(id==="designer"?"메모":"미국 스캐너"));});
+})();
+</script><details class="org" id="orgChart" aria-label="조직도·역할표"><summary>조직도 · 역할표 <span>— 눌러서 펼치기 · 전 직원 14명, 카드를 누르면 대화 전환</span></summary><div class="org-grid" id="orgGrid"></div></details><nav class="zone-nav" aria-label="구역 바로가기"><h2>구역 바로가기</h2><p>여기서 눌러도 같은 결과물로 들어가요.</p><div class="zone-nav-grid" id="zoneNavGrid"></div></nav><section class="zone-page" id="zonePage" hidden aria-live="polite" aria-label="구역 결과물"><div class="zone-page-head"><span class="zone-page-kicker" id="zpKicker">구역 결과물</span><h2 id="zpTitle">구역</h2><p class="zp-meta" id="zpMeta"></p></div><div class="zone-page-body"><p class="zp-summary" id="zpSummary"></p><div class="zp-stats" id="zpStats"></div><h3>최신 결과물 · 확인한 내용</h3><ul id="zpList"></ul><div class="zp-links" id="zpLinks"></div><p class="zp-note" id="zpNote"></p><button class="zone-back" id="zpBack">← 사무실로 돌아가기</button></div></section><section class="deliverables" id="deliverables" aria-label="리서치 산출물"><div class="deliverables-head"><span class="deliverables-kicker">직원 결과물 보관함</span><h2>리서치 산출물</h2><p>리포트와 데이터베이스가 날짜순으로 쌓여요. 최신 산출물이 맨 위, 종목 검색도 이 안에 있어요.</p><div class="deliverables-meta"><span>전체 <strong>4개</strong> 산출물</span><span>최신 <strong>2026-12-14</strong></span><span>실적 DB <strong>2,662종목 × 11개 분기</strong> 구축 중</span></div></div><div class="deliverable-list"><article class="deliverable-card is-latest" id="report-20261214-card"><details open><summary aria-label="2026-12-14 국내 전종목 일일 리서치 펼치기"><div class="deliverable-top"><span class="deliverable-date">2026-12-14 · 장 마감 기준</span><span class="deliverable-new">최신 산출물</span><span class="deliverable-no">리서치 결과물 3호</span></div><h3 class="deliverable-title">2026-12-14 국내 전종목 일일 리서치</h3><p class="deliverable-staff">담당: <strong>이하린</strong> 뉴스·공시 · <strong>서도윤</strong> 퀀트·데이터 · <strong>한지우</strong> 한국 리서치 · <strong>윤서아</strong> 미국 리서치 · <strong>강민재</strong> 리스크·검증 · <strong>정다은</strong> 편집 · <strong>무제</strong> 총괄 · 클로드 딥다이브 포함</p><div class="deliverable-verdict"><b>핵심 · 확신도 중간 ·</b> 코스피 <strong>5,131.24(+1.32%)</strong>, 코스닥 <strong>734.17(+3.71%)</strong> 마감. 기관 <strong>+4,182억원</strong> 순매수 vs 외국인 <strong>-9,616억원</strong> 순매도(코스피), 코스닥은 외국인·기관 동반 순매수. 전 거래일 -5.36% 급락 후 반등이나 <strong>회복 확인은 아닙니다.</strong></div><span class="deliverable-toggle"><span class="closed-text">내용 펼치기</span><span class="open-text">내용 접기</span></span></summary><div class="deliverable-body"><div class="deliverable-stats"><div><b class="mono">5,131.24</b><span>코스피 (+1.32%)</span></div><div><b class="mono">734.17</b><span>코스닥 (+3.71%)</span></div><div><b class="mono">+4,182억</b><span>기관 코스피 순매수</span></div><div><b class="mono">-9,616억</b><span>외국인 코스피 순매도</span></div></div><h4>섹터</h4><ul><li><strong>강세:</strong> 바이오 · 2차전지 · 보안 · 항공</li><li><strong>약세:</strong> 정유</li><li>SK하이닉스 <strong>+2.23%</strong> vs 삼성전자 <strong>-0.23%</strong></li></ul><h4 style="margin-top:14px">주목 종목</h4><ul><li>유수홀딩스 · 엔키화이트햇 — 상한가</li><li>한국전자인증 · 안랩 · 에이비엘바이오 — +20%대</li><li>알테오젠 +8.42% · 대한항공 장중 52주 신고가</li></ul><h4 style="margin-top:14px">조심할 것</h4><ul><li>외국인 매도 지속 여부</li><li>보안 테마 과열</li><li>오라클(12/15) · 마이크론(12/17~18) 실적</li></ul><p style="margin-top:12px">이 카드는 실제 투자 권유가 아닌 시장 조사 기록입니다.</p></div></details></article><article class="deliverable-card" id="earnings-db"><details open><summary aria-label="국내 전종목 분기 실적 데이터베이스 1차 구축 펼치기"><div class="deliverable-top"><span class="deliverable-date">2026-12-13 · 구축 시작</span><span class="db-badge">데이터베이스</span><span class="deliverable-no">데이터 결과물 3호</span></div><h3 class="deliverable-title">국내 전종목 분기 실적 데이터베이스 1차 구축</h3><p class="deliverable-staff">담당: <strong>서도윤</strong> 퀀트·데이터 (10년차) · <strong>강민재</strong> 리스크·검증 (14년차) · <strong>정다은</strong> 편집 (10년차) · <strong>무제</strong> 총괄 (15년차)</p><div class="deliverable-verdict"><b>구축 현황 ·</b> 코스피·코스닥 <strong>2,662종목 × 11개 분기(2024Q1~2026Q3)</strong> 구조를 만들었고, 실제 분기 실적은 <strong>2025Q3~2026Q3 5개 분기</strong>부터 채웠습니다. 2024Q1~2025Q2는 현재 연간·누적 값으로만 확보된 상태이며, 과거 분기 백필에는 DART OpenAPI 키가 필요합니다.</div><span class="deliverable-toggle"><span class="closed-text">내용 펼치기</span><span class="open-text">내용 접기</span></span></summary><div class="deliverable-body"><div class="deliverable-stats"><div><b class="mono">2,662</b><span>대상 종목 (코스피·코스닥)</span></div><div><b class="mono">11개 분기</b><span>2024Q1 ~ 2026Q3 구조</span></div><div><b class="mono">5개 분기</b><span>실적 채움 완료 (2025Q3~2026Q3)</span></div><div><b class="mono">2,530~2,580</b><span>분기당 채워진 종목 수</span></div></div><div class="db-progress" aria-label="분기 실적 채움 진행률"><div class="db-progress-head"><span><strong>분기 실적 채움</strong> · 5 / 11개 분기</span><span>약 45%</span></div><div class="db-bar" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" aria-label="11개 분기 중 5개 분기 실적 채움"><i></i></div><p style="margin:6px 0 0;font-size:12.5px;color:var(--dim)">틀은 11개 분기 완성, 숫자 채움은 최근 5개 분기부터 진행 중입니다.</p></div><h4 style="margin-top:16px">분기별 채움 현황</h4><div class="db-quarters"><div class="db-q partial"><b>2024Q1</b><span>연간·누적만</span></div><div class="db-q partial"><b>2024Q2</b><span>연간·누적만</span></div><div class="db-q partial"><b>2024Q3</b><span>연간·누적만</span></div><div class="db-q partial"><b>2024Q4</b><span>연간·누적만</span></div><div class="db-q partial"><b>2025Q1</b><span>연간·누적만</span></div><div class="db-q partial"><b>2025Q2</b><span>연간·누적만</span></div><div class="db-q filled"><b>2025Q3</b><span>실적 채움<br>약 2,530~2,580종목</span></div><div class="db-q filled"><b>2025Q4</b><span>실적 채움<br>약 2,530~2,580종목</span></div><div class="db-q filled"><b>2026Q1</b><span>실적 채움<br>약 2,530~2,580종목</span></div><div class="db-q filled"><b>2026Q2</b><span>실적 채움<br>약 2,530~2,580종목</span></div><div class="db-q filled"><b>2026Q3</b><span>실적 채움<br>약 2,530~2,580종목</span></div><div class="db-q"><b>합계</b><span>2,662종목 기준<br>미공시·신규상장 등 제외 시 감소</span></div></div><h4>종목마다 쌓는 항목</h4><ul><li><strong>매출액 · 영업이익 · 순이익 · EPS</strong> — 분기별로 같은 기준으로 비교할 수 있게 정리</li><li><strong>연결 / 별도 구분</strong> — 어떤 기준의 숫자인지를 함께 기록해 혼선을 방지</li><li><strong>출처</strong> — FnGuide · 네이버 금융 기준으로 교차 확인, 종목·분기마다 출처를 남김</li></ul><h4 style="margin-top:14px">검증 완료</h4><p>대표 종목으로 먼저 대조를 마쳤습니다 — <strong style="color:var(--text)">삼성전자 · SK하이닉스 · KB금융</strong>은 공시·출처 값과 숫자가 맞는지를 검증 완료했습니다. 나머지 종목은 같은 방식으로 순차 검증합니다.</p><div class="db-note"><b>남은 작업 — 과거 분기 백필:</b> 2024Q1~2025Q2의 분기 단위 숫자는 현재 연간·누적 값으로만 확보돼 있습니다. 분기별로 쪼개서 채우려면 <strong>DART OpenAPI 키</strong>가 필요해, 키가 준비되면 같은 구조에 백필할 예정입니다. 그 전까지 이 구간은 “연간·누적만 확보”로 표시합니다.</div></div></details></article><article class="deliverable-card"><details><summary aria-label="2026-12-13 국내 시황·섹터 리서치 펼치기"><div class="deliverable-top"><span class="deliverable-date">2026-12-13 · 기준일</span><span class="deliverable-no">리서치 결과물 1호</span></div><h3 class="deliverable-title">국내 시황·섹터 리서치 — 지금 시장을 움직이는 건 실적이 아니라 수급과 금리</h3><p class="deliverable-staff">담당: <strong>한지우</strong> 메인 (한국 리서치 12년차) · 이하린 뉴스·공시 · 서도윤 퀀트·데이터 · 강민재 리스크·검증 · 정다은 편집 · <strong>무제</strong> 총괄 (15년차)</p><div class="deliverable-verdict"><b>핵심 결론 ·</b> 지금은 실적보다 <strong>외국인의 반도체 매도, 미국 금리, AI 인프라 자금조달 우려</strong>가 가격을 움직이는 국면입니다. 조정은 시장 전체가 아니라 대형 반도체 비중 축소가 핵심이며, 매도는 SK하이닉스와 삼성전자에 집중됐습니다.</div><span class="deliverable-toggle"><span class="closed-text">내용 펼치기</span><span class="open-text">내용 접기</span></span></summary><div class="deliverable-body"><div class="deliverable-stats"><div><b class="mono">5,064.32</b><span>코스피 (12/11, -5.36%)</span></div><div><b class="mono">-3.53%</b><span>코스닥 (12/11)</span></div><div><b class="mono">2조 6,909억</b><span>외국인 코스피 순매도</span></div><div><b class="mono">1,327.7원</b><span>원·달러 환율</span></div></div><h4>이 리포트에서 확인할 수 있는 것</h4><ul><li>많이 오른 섹터와 이유 — 전력기기·원전, 철강, 건설, 금융·보험, 엔터, 로봇·우주, 2차전지 대표주 정리</li><li>섹터별 이슈 — 반도체·AI, 조선·방산, 바이오, 자동차, 인터넷·게임·유통, 음식료</li><li>다음 확인 포인트 6가지 — 외국인 매도 완화, 코스피 5,000선, 오라클·마이크론 실적, 미국 PPI, 일본은행 결정</li></ul><a class="deliverable-link" href="#report-20261213">이 리포트 전체 보기 ↓</a></div></details></article><article class="deliverable-card"><details><summary aria-label="2026-12-11 국내 전종목 리서치 펼치기"><div class="deliverable-top"><span class="deliverable-date">2026-12-11 (금) · 장 마감 기준</span><span class="deliverable-no">리서치 결과물 2호</span></div><h3 class="deliverable-title">국내 전종목 리서치 — 2,452종목 전수 스크리닝, 급락은 실적이 아니라 수급 충격</h3><p class="deliverable-staff">담당: <strong>무제</strong> 총괄 (15년차) · <strong>한지우</strong> 한국 · <strong>윤서아</strong> 미국 · <strong>서도윤</strong> 퀀트·데이터 · <strong>강민재</strong> 리스크·검증 · <strong>이하린</strong> 뉴스·공시 · <strong>정다은</strong> 편집 — 전원 10년차 이상</p><div class="deliverable-verdict"><b>핵심 결론 · 확신도 높음 ·</b> 12월 11일 급락은 <strong>실적 악화가 아니라 수급 충격</strong>입니다. AI 인프라 자금조달 우려, 외국인의 대형 반도체 집중 매도, 미국 긴축 부담이 겹쳤고, 수출은 역대급인데도 실적과 주가가 단기적으로 분리됐습니다.</div><span class="deliverable-toggle"><span class="closed-text">내용 펼치기</span><span class="open-text">내용 접기</span></span></summary><div class="deliverable-body"><div class="deliverable-stats"><div><b class="mono">2,452</b><span>보통주 전종목 스크리닝</span></div><div><b class="mono">411 / 1,966</b><span>상승 / 하락 종목</span></div><div><b class="mono">-5.89% / -8.12%</b><span>삼성전자 / SK하이닉스</span></div><div><b class="mono">10 / 40</b><span>신고가 / 신저가</span></div></div><h4>이 리포트에서 확인할 수 있는 것</h4><ul><li>12월 누적 섹터 강세·약세 — 철강·방송통신·건설 강세, 경기소비재·반도체·증권 약세</li><li>전종목 극단값 — 상한가, 급등·신고가, 신규 상장, 급락, 외국인·기관 매수 집중 종목</li><li>주요 공시 (삼성전자 모덱서스 인수, 에쓰오일 공급계약, 한미반도체 자사주), 미국 변수와 반대 신호, 리스크와 판단을 바꿀 조건</li></ul><p>사실·해석·전망을 구분해 정리했고, 출처 링크를 함께 붙였습니다. 단기 리스크는 높음, 반등 시점에 대한 확신도는 중간으로 표시했습니다.</p><a class="deliverable-link" href="#report-20261211">이 리포트 전체 보기 ↓</a></div></details></article></div><p class="deliverables-foot">새 산출물은 맨 위에 추가되고, 지난 산출물은 아래에 계속 쌓입니다.</p><section class="stock-search" id="stockSearch" aria-label="종목 검색"><div class="stock-search-head"><span class="stock-search-kicker">종목 검색 · 실적 데이터베이스</span><h2>종목 검색</h2><p>종목명·코드로 실적 DB(2,662종목 × 11개 분기, 2025Q3~2026Q3 채움)에서 찾습니다. 대표 종목은 분기 수치, 나머지는 커버리지와 관련 리포트를 보여줍니다.</p></div><form class="search-form" id="stockSearchForm"><input type="search" id="stockSearchInput" placeholder="예: 삼성전자, 하이닉스, 005930" aria-label="종목명 또는 종목코드 입력" autocomplete="off" /><button type="submit">검색</button></form><div class="search-chips" aria-label="자주 찾는 종목"><button data-q="삼성전자">삼성전자</button><button data-q="SK하이닉스">SK하이닉스</button><button data-q="KB금융">KB금융</button><button data-q="현대차">현대차</button><button data-q="NAVER">NAVER</button><button data-q="반도체">반도체 섹터로 찾기</button></div><div class="search-results" id="stockSearchResults" aria-live="polite"><div class="search-empty">종목명·코드를 입력하면 커버리지와 분기 실적, 관련 리포트가 나옵니다.</div></div></section></section><section class="sys-section" id="weeklyScorecard" aria-label="주간 성적표"><div class="sys-head"><span class="sys-kicker amber">주간 성적표</span><h2>예측이 얼마나 맞았는지, 금요일마다 채점</h2><p>예측은 확률과 함께 기록하고 금요일에 채점합니다. 틀린 예측도 남깁니다.</p></div><div class="sys-body"><div class="score-empty"><b>아직 채점된 예측이 없습니다.</b> 첫 채점 대상인 12월 15일 장 예측(대시보드의 핵심 확률 4개)은 아직 결과 확인 전이라 점수를 매기지 않았습니다. 첫 성적표는 금요일 주간 회의 뒤에 여기에 게시됩니다.</div><h3>성적표</h3><table class="score" aria-label="주간 예측 성적표"><thead><tr><th>예측</th><th>확률</th><th>결과</th><th>적중 여부</th></tr></thead><tbody><tr><td colspan="4" style="color:var(--dim)">채점 완료된 예측이 아직 없습니다.</td></tr></tbody></table><h3>채점 대기 중인 예측 — 2026-12-13 기록</h3><ul class="pending-list"><li><span>월요일(12/15) 갭업 출발</span><span class="pp">65%</span><span class="ps">결과 대기</span></li><li><span>월요일(12/15) 상승 마감</span><span class="pp">58%</span><span class="ps">결과 대기</span></li><li><span>월요일(12/15) 외국인 순매수 전환</span><span class="pp">42%</span><span class="ps">결과 대기</span></li><li><span>월요일(12/15) 코스피 5,000선 하회 마감</span><span class="pp">12%</span><span class="ps">결과 대기</span></li></ul><p class="dash-note">채점 방식 — 적중/미적중과 함께, 확률 대비 실제 빈도가 맞는지도 같이 봅니다. 결과는 <a href="#todayDashboard" style="color:var(--blue);font-weight:800">오늘의 결론 대시보드</a>의 확률과 대조합니다.</p></div></section><section class="sys-section" id="claudeWorkflow" aria-label="클로드 협업 운영 문서"><div class="sys-head"><span class="sys-kicker green">협업 운영 문서</span><h2>클로드가 세부 작업을, 무제가 교차 검증을</h2><p>역할을 나누는 것이 핵심입니다. 클로드는 긴 분석과 딥다이브 같은 세부 작업을 맡고, 무제 리서치팀은 과제 설계와 교차 검증, 최종 반영을 맡습니다. 검증에서 통과한 것만 팀 기록이 됩니다.</p></div><div class="sys-body"><h3>역할 분담</h3><div class="wf-roles"><div class="wf-role"><h4>무제 — 과제 설계 · 교차 검증 · 반영</h4><p>조사 질문과 형식을 정해 과제 패키지를 만들고, 클로드 결과물의 숫자와 출처를 원본과 대조합니다. 검증 리포트를 쓰고, 통과한 것만 팀 기록·페이지·드라이브에 반영합니다.</p></div><div class="wf-role"><h4>클로드 — 외부 자문 · 세부 작업 (소회의실 B)</h4><p>기업 딥다이브, 긴 문서 분석, 코드 작성, 리포트 초안처럼 깊고 긴 작업을 맡습니다. 결과물에는 숫자마다 출처와 날짜를 붙여 제출합니다.</p></div><div class="wf-role"><h4>강민재 — 반대 논리 검증 (14년차)</h4><p>결론과 반대되는 논리가 빠지지 않았는지, 리스크와 판단을 바꿀 조건이 명시됐는지를 집중적으로 봅니다.</p></div><div class="wf-role"><h4>정다은 — 형식 · 편집 (10년차)</h4><p>사실·해석·전망 구분, 기준일 표기, 확신도 표시 같은 팀 형식이 지켜졌는지 마지막으로 확인합니다.</p></div></div><h3>운영 절차 — 6단계</h3><ol class="wf-steps"><li><span class="n">1</span><span><b>과제 패키지 작성 (무제)</b> — 조사 질문, 배경, 자료 목록, 지켜야 할 형식, 출처 규칙, 마감 시점을 한 파일로 정리합니다.</span></li><li><span class="n">2</span><span><b>구글 드라이브 공유</b> — 과제 패키지와 자료를 ‘무제 리서치팀’ 폴더에 올려 클로드가 같은 자료를 보고 작업하게 합니다.</span></li><li><span class="n">3</span><span><b>클로드 세부 작업</b> — 딥다이브·분석·코드·초안을 수행하고, 숫자마다 출처와 날짜를 붙인 결과물을 드라이브에 올립니다.</span></li><li><span class="n">4</span><span><b>무제 교차 검증</b> — 아래 검증 체크리스트를 항목별로 수행합니다. 하나라도 걸리면 통과시키지 않습니다.</span></li><li><span class="n">5</span><span><b>검증 리포트 회신</b> — 통과 / 수정 후 통과 / 반려와 그 근거를 적어 돌려보냅니다. 틀린 부분은 어디가 왜 틀렸는지 표시합니다.</span></li><li><span class="n">6</span><span><b>반영</b> — 통과한 것만 팀 기록에 반영하고 페이지와 드라이브에 올립니다. 반려 사례도 기록으로 남겨 같은 실수를 반복하지 않습니다.</span></li></ol><h3>교차 검증 체크리스트 — 강민재·무제 담당</h3><ul class="verify-list"><li><span class="ck">✓</span><span><b>숫자 원본 대조</b> — 실적·지수·수급 숫자를 공시와 1차 출처 원본과 직접 맞춰 봅니다.</span></li><li><span class="ck">✓</span><span><b>출처 등급 확인</b> — A등급(거래소·공시), B등급(복수 언론), C등급(단일 보도·소문)으로 나눠, C등급만으로 결론을 내지 않았는지 봅니다.</span></li><li><span class="ck">✓</span><span><b>사실·해석·전망 구분</b> — 세 가지가 섞여 쓰이지 않았는지 확인합니다.</span></li><li><span class="ck">✓</span><span><b>반대 논리</b> — 강세·약세 논리가 함께 있고, 강민재의 반대 의견이 기록됐는지 봅니다.</span></li><li><span class="ck">✓</span><span><b>기존 결론과 충돌 여부</b> — 팀의 기존 판단을 뒤집는 내용이면, 무엇이 달라졌는지 근거가 붙어 있는지 봅니다.</span></li><li><span class="ck">✓</span><span><b>판단을 바꿀 조건</b> — 결론이 틀렸다고 인정할 조건이 구체적으로 적혀 있는지 봅니다.</span></li><li><span class="ck">✓</span><span><b>날짜·기준일 명시</b> — 모든 숫자와 주장에 기준 날짜가 붙어 있는지 봅니다.</span></li><li><span class="ck">✓</span><span><b>확신도 표시</b> — 결론마다 확신도가 표시되고, 확률 예측이면 수치로 기록됐는지 봅니다.</span></li></ul><h3>검증 기록 양식</h3><div class="record-template">과제명: (과제 패키지 제목)
+담당: 클로드 (세부 작업) / 검증: 무제 · 강민재
+일자: (제출일 · 검증일)
+검증 결과: 통과 / 수정 후 통과 / 반려
+틀린 부분: (숫자·출처·논리 중 무엇이, 어떻게 틀렸는지)
+근거: (원본 출처와 대조 결과)
+반영 위치: (리포트 번호 · 페이지 섹션 · 드라이브 경로)</div><h3>첫 과제 패키지</h3><div class="assign-box"><h4>삼성전자 딥다이브 1차 — 마이크론 실적 전, 반도체 수급·실적 점검</h4><p style="margin:0;color:var(--dim)">클로드가 수행할 첫 세부 과제입니다. 무제가 패키지를 만들고, 결과는 강민재·무제가 위 체크리스트로 검증합니다.</p><ul><li><b>조사 질문</b> — ① 외국인 반도체 매도의 성격은 비중 교체인가 전면 이탈인가 ② 삼성전자 실적 추정치 변화 방향 ③ 마이크론 실적에서 확인할 변수 3가지</li><li><b>자료</b> — 전종목 리포트 2호(2026-12-11), 국내 시황·섹터 리포트(2026-12-13), 실적 데이터베이스 발췌(삼성전자·SK하이닉스), 12/11 공시 목록</li><li><b>형식</b> — 사실·해석·전망 구분, 숫자마다 출처와 날짜, 강세·약세 논리 병기, 판단을 바꿀 조건과 확신도 표시</li><li><b>출처 규칙</b> — 1차 출처 우선, 출처 등급 A/B/C 표기, C등급 단독 근거 금지</li></ul><div class="assign-meta"><span>마감 — 마이크론 실적 발표(12/18 새벽) 전</span><span>검증 — 무제 · 강민재</span><span>반영 — 검증 통과 시 리포트와 이 페이지에 게시</span></div></div></div></section><section class="detail" aria-live="polite"><div class="detail-head"><div class="avatar-chip" id="dAvatar">무</div><div><h2 id="dName">무제</h2><div class="role" id="dRole">리서치 총괄</div></div><span class="status-pill" id="dStatus">아젠다 조율 중</span></div><p id="dTask"></p><p class="opinion" id="dOpinion"></p><div class="chips" id="dChips"></div><div id="dExtra"></div><div class="roster" id="roster" role="group" aria-label="팀원 선택"></div></section><section class="report" aria-label="리서치 결과물"><div class="report-head" id="report-20261211"><h2>국내 전종목 리서치 — 2026-12-11(금) 장 마감 기준</h2><span class="date">리서치 결과물 2호 · 전 직원 10년차 이상</span></div><p class="byline">
+담당: <strong>무제</strong> 총괄(15년차) · <strong>한지우</strong> 한국(12년차) · <strong>윤서아</strong> 미국(11년차) ·
+<strong>서도윤</strong> 퀀트·데이터(10년차) · <strong>강민재</strong> 리스크·검증(14년차) ·
+<strong>이하린</strong> 뉴스·공시(10년차) · <strong>정다은</strong> 편집(10년차)
+</p><div class="team-line" aria-label="담당 팀"><span>무제 · 총괄 15년차</span><span>한지우 · 한국 12년차</span><span>윤서아 · 미국 11년차</span><span>서도윤 · 퀀트 10년차</span><span>강민재 · 검증 14년차</span><span>이하린 · 공시 10년차</span><span>정다은 · 편집 10년차</span></div><div class="verdict"><div class="k">핵심 결론 &nbsp;<span class="conf high">확신도 높음</span></div><p class="big">
+12월 11일 급락은 <strong>실적 악화가 아니라 수급 충격</strong>입니다. AI 인프라 자금조달 우려,
+외국인의 대형 반도체 집중 매도, 미국 긴축 부담이 겹쳤습니다. 수출은 역대급 수준인데도
+실적과 주가가 단기적으로 분리됐습니다 — 그래서 지금 필요한 판단은 “기업이 나빠졌나”가 아니라
+“외국인 매도가 언제 잦아드나”입니다.
+</p><div class="stats"><div class="stat"><div class="v mono down">5,064.32</div><div class="l">코스피 (12/11, -5.36%)</div></div><div class="stat"><div class="v mono down">707.88</div><div class="l">코스닥 (12/11, -3.53%)</div></div><div class="stat"><div class="v mono down">약 -2조 6,909억 원</div><div class="l">외국인 코스피 순매도 (12/11)</div></div><div class="stat"><div class="v mono down">-5.89% / -8.12%</div><div class="l">삼성전자 / SK하이닉스 (12/11)</div></div></div><div class="breadth" aria-label="시장 폭"><div class="stat"><div class="v mono">2,452</div><div class="l">보통주 전종목 (서도윤 스크리닝)</div></div><div class="stat"><div class="v mono">411</div><div class="l">상승 종목</div></div><div class="stat"><div class="v mono down">1,966</div><div class="l">하락 종목</div></div><div class="stat"><div class="v mono">75</div><div class="l">보합 종목</div></div><div class="stat"><div class="v mono">10 / 40</div><div class="l">신고가 / 신저가</div></div></div><p style="margin:12px 0 0;font-size:13px;color:var(--dim)">시장 폭 — 서도윤(퀀트·데이터): 하락 종목이 상승 종목의 약 4.8배로, 지수 급락이 대형주만의 일이 아니라 시장 전반의 하락이었음을 보여줍니다.</p></div><div class="card"><h3>12월 누적 섹터 — 강세와 약세</h3><p class="sub">한지우(한국 리서치) 정리 · 12월 들어 12월 11일까지의 누적 흐름입니다. 지수가 급락한 달에도 오른 섹터와, 지수보다 더 빠진 섹터가 갈렸습니다.</p><table class="sectors"><thead><tr><th>구분</th><th>섹터</th><th>내용</th></tr></thead><tbody><tr><td class="sname">강세</td><td class="stocks">철강 +8.16% · 방송통신 +5.03% · 건설 +4.23% · 기계장비 +3.76%</td><td class="why">원가 부담 완화·저PBR 재평가(철강), 방어적 성격(방송통신), 데이터센터·인프라 수주 기대(건설·기계장비)가 지수 급락 속에서도 누적 플러스를 지켰습니다.</td></tr><tr><td class="sname">약세</td><td class="stocks">경기소비재 -12.31% · 반도체 -9.05% · 증권 -5.41%</td><td class="why">반도체는 외국인 매도 집중의 직격탄, 경기소비재는 소비 둔화와 대형주 부진, 증권은 거래 위축 우려가 겹쳤습니다.</td></tr></tbody></table></div><div class="card"><h3>전종목 스크리닝 — 극단값과 수급 집중</h3><p class="sub">서도윤(퀀트·데이터) 전수 스크리닝 · 급등락, 신고가, 신규 상장, 외국인·기관 집중 매수를 걸러낸 결과입니다.</p><div class="issues"><div class="issue"><h4>상한가</h4><p>인텔리빅스 · 이스트에이드 — 급락장에서도 상한가가 나온 테마성 종목. 재료 지속성 확인 전 추격은 경계(강민재 검증).</p></div><div class="issue"><h4>급등 · 신고가</h4><p>브릴스 · 웰킵스하이텍 급등, 제주항공 신고가. 지수 -5%대 급락일에 신고가가 나온 종목은 수급이 따로 노는 구간이라 별도 점검이 필요합니다.</p></div><div class="issue"><h4>신규 상장</h4><p>엔키화이트햇 — 공모가 대비 +239.39%. 상장 초기 변동성이 극단적인 구간으로, 가격 발견이 끝나기 전 평가는 보류합니다.</p></div><div class="issue"><h4>급락</h4><p>제테마 -29.89% — 하한가에 가까운 급락. 개별 악재성 하락으로, 시장 전체 하락과 구분해서 봅니다.</p></div><div class="issue"><h4>외국인 매수 집중</h4><p>한화에어로스페이스 · 효성중공업 — 외국인이 반도체를 팔면서도 방산·전력기기는 샀습니다. 매도가 전면 이탈이 아니라 비중 교체였다는 단서입니다.</p></div><div class="issue"><h4>기관 매수 집중</h4><p>HD현대일렉트릭 · 현대차 — 기관은 전력기기와 자동차 대형주를 담았습니다. 외국인 매도와 기관 매수가 엇갈린 하루였습니다.</p></div></div></div><div class="card"><h3>주요 공시 — 이하린(뉴스·공시) 확인</h3><p class="sub">급락일에도 기업 이벤트는 계속됐습니다. 규모가 확인된 공시만 추렸습니다.</p><div class="issues"><div class="issue"><h4>삼성전자 — 모덱서스 인수</h4><p>인수 규모 약 19조200억 원. 반도체 급락과 별개로, 대형 M&amp;A가 진행 중이라는 사실 자체가 중장기 전략 판단의 재료입니다.</p></div><div class="issue"><h4>에쓰오일 — 아람코 장기 공급계약</h4><p>원유 장기 공급계약 체결. 원가 안정성 측면에서 긍정적이나, 유가 방향에 따라 해석이 달라질 수 있습니다.</p></div><div class="issue"><h4>한미반도체 — 자사주 취득 신탁</h4><p>신탁 규모 200억 원. 반도체주가 급락한 날 나온 주주환원성 공시로, 수급 방어 의지를 읽을 수 있습니다.</p></div></div></div><div class="card"><h3>미국 변수 — 윤서아(미국 리서치)</h3><p class="sub">국내 급락의 배경이 된 미국 변수와, 반대로 해석할 수 있는 반대 신호를 함께 봅니다.</p><div class="issues"><div class="issue"><h4>긴축 부담</h4><p>연준의 금리 인상과 추가 인상 경로가 거론되며 긴축 부담이 커졌습니다. 금리 경로 불확실성이 위험자산 전반의 밸류에이션을 눌렀습니다.</p></div><div class="issue"><h4>AI 인프라 우려</h4><p>데이터센터 공사 중단 소식과 엔비디아 보고서에서 언급된 병목이 AI 인프라 자금조달 우려를 키웠고, 국내 반도체 매도로 이어졌습니다.</p></div><div class="issue"><h4>반대 신호 ① — 브로드컴 실적</h4><p>브로드컴 실적은 AI 수요가 꺾이지 않았다는 쪽을 뒷받침합니다. 자금조달 우려만으로 AI 투자가 멈춘다고 보기는 어렵습니다.</p></div><div class="issue"><h4>반대 신호 ② — 반도체지수 반등</h4><p>미국 반도체지수 +4.24% 반등. 국내 반도체 급락이 펀더멘털 붕괴가 아니라 수급·심리 충격이었을 가능성을 높이는 신호입니다.</p></div></div></div><div class="card"><h3>리스크와 판단을 바꿀 조건 — 강민재(리스크·검증)</h3><p class="sub">단기 리스크 <strong>높음</strong> · 이 판단의 확신도는 <span class="conf mid">중간</span> 입니다. 핵심 결론(수급 충격)의 확신도는 높지만, 반등 시점에 대한 확신도는 낮습니다.</p><div class="issues"><div class="issue"><h4>아직 이른 판단</h4><p>외국인 매도가 소진됐다고 판단하기엔 이릅니다. 하루 반등만으로 매도 종료를 선언하지 않습니다.</p></div><div class="issue"><h4>과열 주의</h4><p>로봇·테마 종목은 급락장에서도 상한가가 나올 만큼 기대가 앞서 있습니다. 재료가 숫자로 확인되기 전에는 변동성 구간으로 봅니다.</p></div><div class="issue"><h4>판단을 바꿀 조건 — 약세 강화</h4><p>외국인 반도체 순매도가 다음 주에도 조 단위로 이어지거나, 코스피 5,000선이 종가로 무너지면 수급 충격이 아니라 추세 하락으로 판단을 바꿉니다.</p></div><div class="issue"><h4>판단을 바꿀 조건 — 반등 확인</h4><p>외국인 매도 강도가 눈에 띄게 줄고 미국 반도체지수 반등이 이어지면, 단기 충격 후 회복 시나리오의 확신도를 높입니다.</p></div></div><h4 style="margin:16px 0 8px;font-size:14px;font-weight:900">다음 주 촉매 — 순서대로 확인</h4><ol class="checks"><li><span class="n">1</span><span>오라클 실적 — AI 인프라 투자와 자금조달 우려를 가늠할 지표</span></li><li><span class="n">2</span><span>미국 PPI — 금리 경로에 대한 시장의 해석</span></li><li><span class="n">3</span><span>마이크론 실적 (12/17) — 메모리 가격과 반도체 센티먼트 확인</span></li><li><span class="n">4</span><span>일본은행 금리 결정 — 엔화와 아시아 자금 흐름</span></li></ol></div><div class="card"><h3>사실 · 해석 · 전망 구분</h3><p class="sub">정다은(편집) 정리 · 이 리포트의 모든 주장을 세 가지로 나눴습니다. 숫자는 사실, 이유는 해석, 앞일은 전망입니다.</p><div class="fact-grid"><div class="fact-box fact"><h4>확인된 사실</h4><ul><li>코스피 5,064.32 (-5.36%), 코스닥 707.88 (-3.53%)</li><li>외국인 코스피 순매도 약 2조 6,909억 원</li><li>삼성전자 -5.89%, SK하이닉스 -8.12%</li><li>상승 411 · 하락 1,966 · 보합 75 (보통주 2,452종목)</li><li>삼성전자 모덱서스 인수 약 19조200억 원 등 공시 내용</li></ul></div><div class="fact-box interp"><h4>보도된 해석</h4><p>“AI 인프라 자금조달 우려 때문에 급락했다”, “데이터센터 공사 중단이 반도체 매도를 불렀다” 같은 하락 이유는 언론과 증권가 해석을 종합한 것입니다. 수출이 역대급인데 주가가 빠진 것을 “실적과 주가의 분리”로 부르는 것도 해석입니다.</p></div><div class="fact-box fcast"><h4>전망</h4><p>마이크론 실적이 반도체 센티먼트를 되돌릴 수 있다는 기대, 외국인 매도가 잦아들면 반등한다는 시나리오, 주주환원 확대 기대는 모두 앞으로의 이야기입니다. 실현 여부는 다음 주 촉매로 확인합니다.</p></div></div><p class="disclaimer">이 리포트는 2026-12-11(금) 장 마감 기준 시장 조사 기록이며, 실제 투자 권유가 아닙니다. 수치는 기준일 조사 시점의 공개 자료를 정리한 것이고, 일부 종목 가격은 시세 집계 기준이라 공식 거래소 가격과 다를 수 있습니다.</p></div><div class="card"><h3>출처 — 전종목 리포트</h3><ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261211125051008" target="_blank" rel="noopener">연합뉴스 — 코스피 5,064.32 마감, 외국인 순매도 (2026-12-11)</a></li><li><a href="https://mobile.newsis.com/view/NISX20261211_0003905899" target="_blank" rel="noopener">뉴시스 — 12월 11일 증시 마감 동향</a></li></ul></div><div class="report-head prev-head" id="report-20261213"><h2>이전 리포트 — 국내 시황·섹터 리서치</h2><span class="date">기준일 2026-12-13 · 리서치 결과물 1호</span></div><p class="byline">
+담당: <strong>한지우</strong>(메인) · 이하린 뉴스/공시 모니터링, 서도윤 퀀트/데이터,
+강민재 리스크·검증, 정다은 리포트 편집 협업 · <strong>무제</strong> 총괄
+</p><div class="verdict"><div class="k">핵심 결론</div><p class="big">
+지금은 실적보다 <strong>외국인의 반도체 매도, 미국 금리, AI 인프라 자금조달 우려</strong>가
+가격을 움직이는 국면입니다. 조정은 시장 전체가 아니라 대형 반도체 비중 축소가 핵심이며,
+매도는 SK하이닉스와 삼성전자에 집중됐습니다.
+</p><div class="stats"><div class="stat"><div class="v mono down">5,064.32</div><div class="l">코스피 (12/11, -5.36%)</div></div><div class="stat"><div class="v mono down">-3.53%</div><div class="l">코스닥 (12/11)</div></div><div class="stat"><div class="v mono">2조 6,909억 원</div><div class="l">외국인 코스피 순매도 (12/11)</div></div><div class="stat"><div class="v mono">1,327.7원</div><div class="l">원·달러 환율 · 기준금리 한 3.25% / 미 4.00–4.25%</div></div></div></div><div class="card"><h3>최근 많이 오른 섹터 — 왜 오르는지, 대표주는</h3><p class="sub">수주가 숫자로 확인되는 섹터와, 기대가 먼저 반영된 섹터를 구분해서 봐야 합니다.</p><table class="sectors"><thead><tr><th>섹터</th><th>대표주</th><th>오르는 이유</th></tr></thead><tbody><tr><td class="sname">전력기기·원전</td><td class="stocks">HD현대일렉트릭 · 효성중공업 · LS ELECTRIC · 두산에너빌리티</td><td class="why">AI 데이터센터 전력 수요와 북미 변압기 수주가 뒷받침하는, 가장 실적 근거가 분명한 강세. 단기 급등 뒤 차익실현은 경계.</td></tr><tr><td class="sname">철강</td><td class="stocks">POSCO홀딩스 · 현대제철</td><td class="why">원가 부담 완화, 미국 수요 기대, 저PBR 재평가가 겹치며 12월 초 업종 상승률 상위.</td></tr><tr><td class="sname">건설</td><td class="stocks">현대건설 · GS건설 · 삼성E&amp;A</td><td class="why">주택 경기보다 데이터센터·SMR·미국 에너지 인프라 수주 기대가 재료. 실제 수주 공시 확인이 필요.</td></tr><tr><td class="sname">금융·보험</td><td class="stocks">KB금융 · 삼성생명</td><td class="why">배당과 주주환원, 저PBR 재평가로 상승. 금리 방향과 PF 부담이 약점.</td></tr><tr><td class="sname">엔터</td><td class="stocks">하이브 · SM · JYP · YG</td><td class="why">한한령 완화 기대로 11월 강세. 실제 중국 공연 허가가 늘어나는지가 확인 포인트.</td></tr><tr><td class="sname">로봇·우주</td><td class="stocks">레인보우로보틱스 · 한국항공우주</td><td class="why">기대 비중이 커 변동성이 가장 큰 구간. 반복 수주와 이익 전환을 확인해야 함.</td></tr><tr><td class="sname">2차전지</td><td class="stocks">LG에너지솔루션 · 삼성SDI</td><td class="why">전기차 부진은 남았지만 ESS 기대와 공장 정상화 소식으로 반등.</td></tr></tbody></table></div><div class="card"><h3>섹터별 이슈 요약</h3><p class="sub">강세 섹터 외 주요 섹터의 현재 이슈입니다.</p><div class="issues"><div class="issue"><h4>반도체·AI</h4><p>수출과 실적은 강하지만 AI 데이터센터 자금조달 우려와 메모리 가격 정점 우려로 주가가 가장 크게 흔들리는 중. 마이크론 실적이 분수령.</p></div><div class="issue"><h4>조선·방산</h4><p>LNG선 수주와 방산 수출 스토리는 강하나, 신규 대형 계약 지연과 높은 기대치가 변동성을 키움.</p></div><div class="issue"><h4>바이오</h4><p>셀트리온·삼성바이오로직스 등 대형주는 하락장에서 방어력. 중소형은 임상·허가 이벤트 변동성이 큼.</p></div><div class="issue"><h4>자동차</h4><p>기아가 현대차보다 상대적으로 양호. 현대차는 판매 회복 확인이 필요하고 미국 관세와 중국 전기차 공세가 부담.</p></div><div class="issue"><h4>인터넷·게임·유통</h4><p>상대적으로 부진. AI 투자 부담, 카카오 구조개편 지연, 소비 둔화가 이유.</p></div><div class="issue"><h4>음식료</h4><p>급등주는 아니지만 실적과 배당으로 하락장에서 방어적. 오리온, 롯데웰푸드, 삼양식품이 대표적.</p></div></div></div><div class="card"><h3>다음 확인 포인트</h3><p class="sub">월요일 장부터 리서치팀이 순서대로 확인할 것들입니다.</p><ol class="checks"><li><span class="n">1</span><span>외국인 반도체 매도가 완화되는지 — 매도 강도가 꺾이는지가 반등의 첫 조건</span></li><li><span class="n">2</span><span>코스피 5,000선이 지켜지는지</span></li><li><span class="n">3</span><span>오라클 실적 — AI 인프라 투자와 자금조달 우려를 가늠할 지표</span></li><li><span class="n">4</span><span>마이크론 실적 (12/17) — 메모리 가격과 반도체 센티먼트 확인</span></li><li><span class="n">5</span><span>미국 PPI — 금리 경로에 대한 시장의 해석</span></li><li><span class="n">6</span><span>일본은행 금리 결정 — 엔화와 아시아 자금 흐름</span></li></ol></div><div class="card"><h3>출처</h3><ul class="sources"><li><a href="https://www.yna.co.kr/view/AKR20261211125051008" target="_blank" rel="noopener">연합뉴스 — 코스피 5,064.32 마감, 외국인 순매도</a></li><li><a href="https://www.hankyung.com/article/2026120854826" target="_blank" rel="noopener">한국경제 — 섹터 동향</a></li><li><a href="https://biz.chosun.com/stock/stock_general/2026/12/09/GFSDKYJVHA3DEOBXMY4DQZBRGE/" target="_blank" rel="noopener">조선비즈 — 증시 일반</a></li><li><a href="https://m.imaeil.com/page/view/2026121009464235462" target="_blank" rel="noopener">매일신문 — 시장 동향</a></li></ul><p class="disclaimer">이 리포트는 시장 조사 기록이며, 실제 투자 권유가 아닙니다. 수치는 기준일(2026-12-13) 조사 시점의 공개 자료를 정리한 것입니다.</p></div></section><footer class="foot"><p>
+사무실의 캐릭터·가구·바닥 스프라이트는 오픈소스 프로젝트
+<a href="https://github.com/pixel-agents-hq/pixel-agents" target="_blank" rel="noopener">Pixel Agents</a>의
+에셋을 사용했습니다. MIT License — Copyright (c) 2026 Pablo De Lucca.
+라이선스 전문은 <a href="data:text/plain;base64,TUlUIExpY2Vuc2UKCkNvcHlyaWdodCAoYykgMjAyNiBQYWJsbyBEZSBMdWNjYQoKUGVybWlzc2lvbiBpcyBoZXJlYnkgZ3JhbnRlZCwgZnJlZSBvZiBjaGFyZ2UsIHRvIGFueSBwZXJzb24gb2J0YWluaW5nIGEgY29weQpvZiB0aGlzIHNvZnR3YXJlIGFuZCBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gZmlsZXMgKHRoZSAiU29mdHdhcmUiKSwgdG8gZGVhbAppbiB0aGUgU29mdHdhcmUgd2l0aG91dCByZXN0cmljdGlvbiwgaW5jbHVkaW5nIHdpdGhvdXQgbGltaXRhdGlvbiB0aGUgcmlnaHRzCnRvIHVzZSwgY29weSwgbW9kaWZ5LCBtZXJnZSwgcHVibGlzaCwgZGlzdHJpYnV0ZSwgc3VibGljZW5zZSwgYW5kL29yIHNlbGwKY29waWVzIG9mIHRoZSBTb2Z0d2FyZSwgYW5kIHRvIHBlcm1pdCBwZXJzb25zIHRvIHdob20gdGhlIFNvZnR3YXJlIGlzCmZ1cm5pc2hlZCB0byBkbyBzbywgc3ViamVjdCB0byB0aGUgZm9sbG93aW5nIGNvbmRpdGlvbnM6CgpUaGUgYWJvdmUgY29weXJpZ2h0IG5vdGljZSBhbmQgdGhpcyBwZXJtaXNzaW9uIG5vdGljZSBzaGFsbCBiZSBpbmNsdWRlZCBpbiBhbGwKY29waWVzIG9yIHN1YnN0YW50aWFsIHBvcnRpb25zIG9mIHRoZSBTb2Z0d2FyZS4KClRIRSBTT0ZUV0FSRSBJUyBQUk9WSURFRCAiQVMgSVMiLCBXSVRIT1VUIFdBUlJBTlRZIE9GIEFOWSBLSU5ELCBFWFBSRVNTIE9SCklNUExJRUQsIElOQ0xVRElORyBCVVQgTk9UIExJTUlURUQgVE8gVEhFIFdBUlJBTlRJRVMgT0YgTUVSQ0hBTlRBQklMSVRZLApGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRSBBTkQgTk9OSU5GUklOR0VNRU5ULiBJTiBOTyBFVkVOVCBTSEFMTCBUSEUKQVVUSE9SUyBPUiBDT1BZUklHSFQgSE9MREVSUyBCRSBMSUFCTEUgRk9SIEFOWSBDTEFJTSwgREFNQUdFUyBPUiBPVEhFUgpMSUFCSUxJVFksIFdIRVRIRVIgSU4gQU4gQUNUSU9OIE9GIENPTlRSQUNULCBUT1JUIE9SIE9USEVSV0lTRSwgQVJJU0lORyBGUk9NLApPVVQgT0YgT1IgSU4gQ09OTkVDVElPTiBXSVRIIFRIRSBTT0ZUV0FSRSBPUiBUSEUgVVNFIE9SIE9USEVSIERFQUxJTkdTIElOIFRIRQpTT0ZUV0FSRS4K">여기</a>에서 볼 수 있습니다.
+</p></footer></main><script>
+"use strict";
+var SCENE_W = 1800, SCENE_H = 1320, WORLD_SCALE = SCENE_W / 1200;
+var CHAR_W = 96, CHAR_H = 192;
+var SPRITE_DATA = {
+char0:"data:image/png;base64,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",
+char1:"data:image/png;base64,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",
+char2:"data:image/png;base64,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",
+char3:"data:image/png;base64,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",
+char4:"data:image/png;base64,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",
+char5:"data:image/png;base64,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",
+char6:"data:image/png;base64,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",
+char7:"data:image/png;base64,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",
+char8:"data:image/png;base64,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",
+floor:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQMAAAAlPW0iAAAABlBMVEXNu5WliE5YFX1pAAAAFUlEQVR42mP4/5+BkQGKgGw4B4c4AORaCAWbIY60AAAAAElFTkSuQmCC",
+wall:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQMAAAAlPW0iAAAAA1BMVEXZ0LhhoM3EAAAADElEQVR42mNgIA0AAAAwAAEodEl9AAAAAElFTkSuQmCC",
+carpetPink:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQMAAAAlPW0iAAAAA1BMVEWXSlw3bSn/AAAADElEQVR42mNgIA0AAAAwAAEodEl9AAAAAElFTkSuQmCC",
+carpetCream:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQMAAAAlPW0iAAAAA1BMVEWpmmy+eRTWAAAADElEQVR42mNgIA0AAAAwAAEodEl9AAAAAElFTkSuQmCC",
+deskWood:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAgBAMAAACm+uYvAAAAGFBMVEUAAAAAAACziFeIXEfPqG1TLj05RElzeH4J+xqHAAAAAnRSTlMAM8lDrC4AAAA/SURBVHjaY2AYBRjAGCsASpgoYQHOQAkjbBLKI0ECZ5CYuGABzvhCNxQrAEqwlScKogGx8gQqS6RhSqQlMAAAmh1IHyse8i0AAAAASUVORK5CYII=",
+deskMint:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAgBAMAAACm+uYvAAAAGFBMVEUAAAAAAAB5sJxQiHOexrcvUEQ0WUtcnYUCw15QAAAAAnRSTlMAM8lDrC4AAAA/SURBVHjaY2AYBRjAGCsASpgoYQHOQAkjbBLKI0ECZ5CYuGABzvhCNxQrAEqwlScKogGx8gQqS6RhSqQlMAAAmh1IHyse8i0AAAAASUVORK5CYII=",
+deskPink:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAgBAMAAACm+uYvAAAAGFBMVEUAAAAAAAC2eISQTVvLnqdWLjZfMzylWWgMmyKRAAAAAnRSTlMAM8lDrC4AAAA/SURBVHjaY2AYBRjAGCsASpgoYQHOQAkjbBLKI0ECZ5CYuGABzvhCNxQrAEqwlScKogGx8gQqS6RhSqQlMAAAmh1IHyse8i0AAAAASUVORK5CYII=",
+deskWhite:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAgBAMAAACm+uYvAAAAGFBMVEUAAAAAAADIxLyknZDj4d15cWOAeGmzraJBQwGdAAAAAnRSTlMAM8lDrC4AAAA/SURBVHjaY2AYBRjAGCsASpgoYQHOQAkjbBLKI0ECZ5CYuGABzvhCNxQrAEqwlScKogGx8gQqS6RhSqQlMAAAmh1IHyse8i0AAAAASUVORK5CYII=",
+pcOn:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAIVBMVEUAAAC1v8c/N0B1e3z////h4+lBYE9gxndKZV1UjmFZXmDtYgnuAAAAAXRSTlMAQObYZgAAAIZJREFUeNqtzrENgzAQBdAvewKDlPpA0KQyspkAMoHjAWiYASawMgGizaQ5zihiAF71fbp/MqAdswA6w0pAR2GhR2GhjCCox8ymIyzrniSktOWwpc86XXa+ufVEX4uAPh6DGODz5QEVvzvnCgmsQH3Cn5MPaovmzcgPaF+MfMgtqs4WKcLdfqjQIjioKznUAAAAAElFTkSuQmCC",
+pcBack:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAElBMVEUAAAC1v8d1e3w/N0Dh4+n////hmGDUAAAAAXRSTlMAQObYZgAAAF5JREFUeNqtzbENgDAMRNETTJDAABiHHsUTJPIESOy/CraFREOFeNXXNQd8swZg0LA8MaawW/jgkWfVRh5FtUdQSvk1uHpwRREP6SgqRju2MxyoJhMxhJnta4Lc8LcLr4oVDy9ABDUAAAAASUVORK5CYII=",
+chairFront:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAAAAAABIeEFvo3QXMRWekpWNKEO3AAAAAnRSTlMAM8lDrC4AAAA8SURBVHjaY2BgUgICBQYGBmVjIDACMpxBDBMgwwkkpYKd4QIEKsi68DAwtbuAAZDh6igoKBICEgExXBgAvwARVmZ9fgwAAAAASUVORK5CYII=",
+table:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAABABAMAAACuDul1AAAAElBMVEUAAAAAAACziFeIXEdTLj3PqG0SneVNAAAAAnRSTlMAM8lDrC4AAABFSURBVHjaY2AYBejAGAdgMFXCCoIZjLBLKI9KjEqMSoxkCZxFhmkoVhCMu/RxwQEYWIyNHQXRgIixsQNVJVxcMCVcXBwAinqz5kz/D+0AAAAASUVORK5CYII=",
+wchairFront:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAElBMVEUAAAAAAACIXEeziFdTLj3PqG2m49exAAAAAnRSTlMAM8lDrC4AAABISURBVHjaY2CgOmBSAgIFIEM1FAiCgAxlYyAwAjKUwAAkoqBsxGREJAOhC2YOMQy47U4g3SooDBcgADMcBQVFsDNYBIHAgQEAWkgXDELcQ+wAAAAASUVORK5CYII=",
+wchairSide:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAElBMVEUAAAAAAACIXEeziFdTLj3PqG2m49exAAAAAnRSTlMAM8lDrC4AAAA+SURBVHjaY2CgGWBSgjGMKGQoAQGQwaJibGxsRDojNDQ0CMRQgpkDolXAUi4uLhCGoKAICoPBUVBQ0IGBAQAriA2m6T547gAAAABJRU5ErkJggg==",
+sofaBack:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAQBAMAAACFLmBqAAAAElBMVEUAAAAAAACXJlFCBRfCV2miqq+CLiqPAAAAAnRSTlMAMr5EnLgAAAAtSURBVHjaY2AgCJiUUIACg4oLCnDCFDBC1aI8UALGaIDBFJUfzGBsKIgEhI0Bap0ju92Qq2MAAAAASUVORK5CYII=",
+sofaSide:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAElBMVEUAAAAAAADCV2mXJlFCBReiqq+7TzYwAAAAAnRSTlMAM8lDrC4AAAA5SURBVHjaY2CAAWYDKMNIGQ/DGAjADCUgMBjEDGcTDAbI7caYDAcGBhcwADJcQbQrSMRRUFAQKAIAN9Ug8EtcOvkAAAAASUVORK5CYII=",
+coffeeTable:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAElBMVEUAAAAAAACziFfjv4iIXEdTLj32cwfCAAAAAnRSTlMAMr5EnLgAAAA8SURBVHjaY2CgD3BBAUABZ2MkYAISUEICowJYBNBDLAhZhSpQIBQFAAVYXQIFoUDUJQCrQChCIDQAM94ASWY4pvIBJcwAAAAASUVORK5CYII=",
+smallTable:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAD1BMVEUAAACziFeIXEdTLj3PqG29uBtiAAAAAXRSTlMAQObYZgAAADpJREFUeNpjYBi6gEkJBSgwqAiiACcGRVQBocErgOF0FRcU4MTghOpbFQZlYxRgxGCEqkKZHAFjNAAAuBYlZH/gG9UAAAAASUVORK5CYII=",
+whiteboard:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAFVBMVEUAAADv6+hKTk25vL3W19jp7O5aT1C5vNL5AAAAAXRSTlMAQObYZgAAAE9JREFUeNpjYBgsQAkFAAVUXJCAE1BA2RgJGIEEkHWABRQF4UAIIpCWBuYlwgUgsmJiCAGIEnQVIBEhHIZiCCSmEVCB4dJQJGCEzfuDAwAAJrEf6EVdJU8AAAAASUVORK5CYII=",
+bookshelf:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAQBAMAAACFLmBqAAAAMFBMVEUAAAAwHByziFeIXEfPqG1joVnh4+nf1srKxrm4Q0mtlU1ljrHx8dvZ4unf7uI1GR+SunYGAAAAAXRSTlMAQObYZgAAAGtJREFUeNpjYKAPkGhsbATRjI2NHRJAFpt4YWEhWKCwsFy8MIGBTRAIwAIghiBQQDRwYyBYYGPgKsmJCQzfQALGQGAIFkhkEJN7eDFQCQgULwaeAQuAVIAFoCpElFCAI4OICwpwZBA2RgGGAJwTJqxVZYotAAAAAElFTkSuQmCC",
+plant:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAHlBMVEUAAAApKis1ZEFFjkhROykjDQ9yWj90sl2LelQKCgot+9mGAAAAAXRSTlMAQObYZgAAAL1JREFUeNpVjiEPwkAMhdtleHqIWe4msLQTyxwCyCQkHOEHwPxlYkGSIJAEx7+lt5vhmX557WsLADiHJGRwCYTuySoHniDEKSTAAMYA9hYDCgOuAoWiXgMYIRbRKVzYSijtaXg5xm35Tnsyab4OMkeZfOolYCVGnNVUMRhH4w0rUyhzPF7Vx6RsIqwMV71auSN+RGgfR74Y7bS7I52eEZ7etxHOL9VNId933XWjMNuqDhGi8wfgu86nD/1Uk35B6yQDh2Ke3QAAAABJRU5ErkJggg==",
+plant2:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAHlBMVEUAAAAhUTcUHiIAQi9ROykbNyY3c0JyWj8jDQ+LelTasrvhAAAAAXRSTlMAQObYZgAAAKFJREFUeNpt0LEKwjAQBuCrdXC9QjKnwe6VQmcRQTpeCu6x1CcQ4uhmHqCLb+tdiqDFfzg+koPjDuBv6iXyYYlWG644o4bMfHAR5A1k3ggGwVm7VlAQOs1fI9KOrg2AEnieUlKP5E2C0shYqV5hAQKqEqBiyNR16Sq7Z3QH5+yUYO02YbK2EzxfnLs0n0K4SfPmyHkI5OUHEEOI814xfh/iDTzrJbpRWyVTAAAAAElFTkSuQmCC",
+cactus:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAG1BMVEUAAABPcUeJoFc2TFFROylyWj8jDQ+LelS3wGf8vPYNAAAAAXRSTlMAQObYZgAAAKFJREFUeNpt0DsOwjAMBmBXQcy1s2R1WTKmLRIrEo9egDAzQC5AJWY2jo2dZKAS/5JPtuUoAfiXpq0grgX/CRnG+9Izjto8pnBcQQgNbARsYQhSYbLg2BB1GIDfArS6diSysrHvmEi39IhDhhml5coVRGGJA+FWz9UTcbcXTIpZcUa8Z8wpTYrHS3LV4VOMFx1eHyU3hVYWgBRjKk9N6fcnvhndG1UPW6d1AAAAAElFTkSuQmCC",
+hangingPlant:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAG1BMVEUAAAAaJx8vQzRkp09Fe0NyWj+LelQjDQ9ROykvHhoFAAAAAXRSTlMAQObYZgAAAL9JREFUeNplUEFOBDEMc0cr7R6bttxLWu406QO2nXkBEjwAIc6IJ/ByMjvLCV9ixZbsBPiPhQBHHojr1a0dOGnhtO0LSXMzFYlpjmKsEodaesbUzbSQzaxpPtZnXN5ZRy8Tl8+6SmfB+e1DWb4C8MOd2TugCKsMy1QmFctY5OmVOQ248PAiRM2qnL8pDot3vOhoFh/HUDrIjN7vpI24T5x8bfczrMMNMVDep2u53DRHuJtSdv4wX+kg8OnvD1YPvyckGav/b0PnAAAAAElFTkSuQmCC",
+clock:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgBAMAAADpp+X/AAAAGFBMVEUAAADt7e2MMjo5REnrTD9zeH7s7O7sSDxiFXF1AAAAAXRSTlMAQObYZgAAAEZJREFUeNpjYKALUFKC0i7uYBaTi6CgiwKQoSIoKijoBGQoghhCQIahoGigoDCYAWSBGMyJgoKCBiBtxoKCxhCDjI3p43AAkZcGVvJDWTYAAAAASUVORK5CYII=",
+coffee:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACztr0/N0BfYGTq6/BkYmn6R7cfAAAAAXRSTlMAQObYZgAAAC5JREFUeNpjYAABZmMDMM1g4uIMETBRgjAUFQWFwQxVGINJUVAIophJSYGB2gAAYmsDGH77swIAAAAASUVORK5CYII=",
+paintingL:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA/1BMVEWkYxjVrmOdlGmVWlLt69ljUDdtc2CyyMnZspzexXTf1rJsOxmmjwCLtLgAAACIXEdSLTyyiFbOp20oJyQzNTDT1cmwt6xyem5NOCvMxarn5tytt5syJhKJdleXqYi5xbPHtpHny5taYU9iNiuKa0OJmnOtmnLQeAA7QTlJOBtRRip1Y0Z9hHuCNAybUw2WYymGmIyLo6S4llGmp5DAy8Ts3sry7eAeHh8eJyQzOA8/RkJdKR1EUD9XUEVeYzpfcGMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXw4kDAAAAQHRSTlP//////////////////wD/////////////////////////////////////////////////////////////////X3FOqAAAAOZJREFUeNrt0rduwzAUhWGSkmuKZF12qlf3bqfH7/9WMZDGRc6WIcgPcPtwcAei2x9C/+AXgXehdzBq7RP4LX0BzxXdR9qXMtzcoEUEEAJQAO8bcLEXq3D1MO0xdMWfSkc29xtqAdbjKcKYcz4IMhQSr6P9xl5Qc51glZgdN3i47C6j42FRSHshyzRjwxlTQYMSQI7QKetbwGU6MXFVkYpgEpu4QHo3sRfUfi3y0eCgtm5Zd55fC6dmxD6Sx0KMVZoeM1xu6wml1/ASGQus5/kpH1OYRjMJ5+7Oj1oLQUsfwL/QX/mTb+KgQxLZQuPgAAAAAElFTkSuQmCC",
+bin:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEUAAAA/N0C1v8fh4+l1e3xsnrsQAAAAAXRSTlMAQObYZgAAAD1JREFUeNpjYMAGXFygtLExmMViLCho7ABkMBoKCgoLoDBAUmCGsrGxEZjhpKSkQoDBIKikJAixQ1AQ2WYAQO0ICtZR8yQAAAAASUVORK5CYII=",
+petOrange:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgBAMAAAAQtmoLAAAAElBMVEUAAAASDhQ+NjYiHh7CsanKcZ+SX0tFAAAAAXRSTlMAQObYZgAAAplJREFUeNrtV0GSpSAMNTUXANIXAKf3E5gL9P0vNQGSgKh//qIXvZAq6/n0BROEBLbtaU+7a7DeuP8YoDveAL1rIEp0320gOtiCq1EARInmFJO4DN7XV8GhD/woeNqCu4pJbgKWUgUf5P3fCTf+0jIIvQcTppx/T6gGwAZwMOgCCDHF5A1ZhE5cddUD4B5ajCpo6CaUmNQDHpLYYhMBYPpMuzc8uyrcBD6nRG7g4uqITQWYUorVgHF3J1eNN+FeP1UNtoEmZA/mGFkQRXhAc1U6NL5BdoEE2ziHzteYFGcD3/9U5+rqiq1HQZ0Cfbj3gO1/LFh71J7VoHHYqcQLvG/eeXeFT3vad5aHq+u2tXx6cd1n++h9W1EL3htwvulL8Iiry8MlXqstp3K2mNCE6qLF1wT1YcJwQLnURYsNWdBzaqSGkXo+0pjUVeEAGSXNEDUkyjRiA3F5xAYFkc5owoaT4YYsKO6MKmwJbBjOwrhPaEKoKXIbfMMcUxPyixmBn3cX495j7HzKnfGAN7FNginpxuYq0SE2puVFfXhhIOle64LWCeT/02M64jCAY51oM8CdcdQHXQbC1kFQHPVB6oLWibVIKr6oD17qwoJPe9oPOHDILIfL2T7e2/Z/3WvrVloXgd3oJj58XXLrR9/bksxfl1wN7L0IoLR89wZnn/nI4XlDHOiaxyNn5/jIUTg5h/gWr4m8FM60KX0OXuiecwIpe44haxZhnsrKaXB+sKfMD5N7j9cUxTUhkZ86mDktvBejlHDh2t+vhdeTAX8AZ4NQ+WRA1YfJgE83HuiPeVSHnWYD5oHGmRbr7JkMIhIUb6OOlLlG7ljsE9jOHeTMQ57gvCWwQXIYeR9gs1tnvD/S6QHv66dV8fPaP+9dkyeiZpu2AAAAAElFTkSuQmCC",
+petBrown:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgBAMAAAAQtmoLAAAAJ1BMVEUAAADslU9pQyW9ekNWNh2woIShi2WlaDf1wcHFo6MSDhQAAADMbnf8cKLaAAAAAXRSTlMAQObYZgAAAyhJREFUeNrtV71u1EAQXq1ckHLXkCDR7M9Baq+REN0RLnd1UJyGhkjJ9SQnnURFBEXSkiYPgJQn4BF4L2a9nv3x2vlpKOCm8OdvPXOemVt/YxOysY2NmCjgQAEJ4rTFUTMLcNCABeKqxVG73lWKvs1x1G5MXeurHH3KXaoh4GK5fH6VIzoaizoKfPJ0fvLua47oeC1cisgJ/bJ/eCtyREdMETmh64+/1iJHXxOmirWpZ4f7BypHdGxT/B442X25Xn84yxEd2xQngRNdHZ2WJkd09Kl2nGjWNMzk6B1tilFthG43zbHIUXWOmCJyQtnJnIkcfU3nR7/fRLWBg6DOUVD35zgeamqauDZCK0FL4RADLG9rGcAkwO0XxyU/bQ4GEM4E5Q5xP7acslfqmOc4GgA/SZS7VYo2hS4VH+C43ScDuLH/Rr1JX73J3eqtukMfR01bRTM5jpo0jGme43gAYxXjOY4aZax0IpDi6HwAB9Y5JoiO2AQfSCvOnAgw6dBxdMQmhO5pKZ28cO5QahN1D5vgu0drqWsRo+EWfdewGdg9WWpd8RiNqSJHbILvnrQ58xihFp50jSXdk3aB5+gdK+aa0nHQTM7cXEBksp0PXdegGcxpsGROx0b+B6oNNxZLqSuLitfmrvkgrSPP0c8HnAs4J2SlpWtCil7ucS7gnMhrcxgCaDontO2OyTHIvZf5dpsV7+t2T/VxNGDvdQ0mMozmg58L7XH+SZ3MVY4b+ydU/xGc/Hgk37oAnRIP52TrkieafR+HhW+dirjtGvP+dVfPzSUrZ26hfSAiTnrX3WMDCzs/xRD3Acidw9YF2zl/McSxas+dyFArkbMBTlX7nIXr8ArLlVJWFLbFAAdHlV5vdbmu2OdtNcSpkr3r1qGygvpQ3im8v+H9/PEBii2XS8anYRK3nIxx0FloQxTQ8RBQpRxmzAp+ZZJw++YcAiZkj5lpGlCFAAm8OAtbbwHBstyNA2ZxAJyup4uVxoBiDfNZ8sUq3JLDN7WchHiymC6m/qWpWMFukaKIA5KvATgrpnDPuluBD20JAWSWvsb1vwZgNTSeir+n9H8AThQIe+xCBnwAAAAASUVORK5CYII="
+};
+var CHAR_SHEETS = ["char0","char1","char2","char3","char4","char5","char6","char7","char8","char9","char10","char11","char12","char13"];
+var MEMBERS = [
+{ id:"pm", name:"무제", role:"리서치 총괄 · 15년차", color:"#d9a05b", sprite:0, status:"12/11 전종목 리포트 총괄 완료",
+task:"한국·미국 리서치 아젠다를 총괄하고, 2026-12-11(금) 전종목 리포트의 최종 결론과 확신도를 확정했습니다.",
+opinion:"12월 11일 급락은 실적 악화가 아니라 수급 충격입니다. 수출은 역대급인데 주가가 분리된 이유를 사실·해석·전망으로 나눠 게시했어요.",
+focus:["전종목 리포트 총괄","확신도 확정","사실·해석·전망 구분"], lines:["12/11 전종목 리포트 올렸어요","최종 결론은 수급 충격이에요","확신도까지 표시했어요"] },
+{ id:"kr", name:"한지우", role:"한국 리서치 애널리스트 · 12년차", color:"#e0655f", sprite:1, status:"국내 전종목 리포트 게시 완료",
+task:"국내 시황과 12월 누적 섹터 흐름을 조사했습니다. 철강·방송통신·건설 강세와 반도체·경기소비재 약세를 정리했습니다.",
+opinion:"섹터는 수주가 숫자로 확인되는 곳과 기대가 앞선 곳이 갈렸습니다. 12월 누적 철강 +8.16%, 반도체 -9.05%가 핵심 대비입니다.",
+focus:["국내 섹터","철강 +8.16%","반도체 -9.05%"], lines:["전종목 리포트 게시했어요","12월 섹터 누적 정리했어요","삼성전자는 마이크론 실적 대기"] },
+{ id:"us", name:"윤서아", role:"미국 리서치 애널리스트 · 11년차", color:"#5b93e6", sprite:5, status:"미국 변수 정리 완료",
+task:"연준 금리 경로, 데이터센터 공사 중단 보도, 엔비디아 병목 언급과 브로드컴 실적·미국 반도체지수 반등을 정리했습니다.",
+opinion:"미국 변수는 한쪽으로만 보면 틀립니다. 긴축 부담이 급락 재료였지만, 브로드컴 실적과 반도체지수 +4.24% 반등은 반대 신호입니다.",
+focus:["연준 경로","브로드컴 실적","반도체지수 +4.24%"], lines:["미국 변수 정리했어요","브로드컴 반대 신호 봤어요","연준 경로 체크 중이에요"] },
+{ id:"quant", name:"서도윤", role:"퀀트·데이터 담당 · 10년차", color:"#8b7fe8", sprite:2, status:"전종목 스크리닝 완료",
+task:"보통주 2,452종목을 전수 스크리닝했습니다. 상승 411 · 하락 1,966 · 보합 75, 신고가 10 · 신저가 40과 상한가·급등락·수급 집중 종목을 걸러냈습니다.",
+opinion:"시장 폭이 답을 말해줍니다. 하락 종목이 상승의 4.8배였습니다. 상한가 2종목과 제테마 -29.89% 같은 극단값도 함께 기록했습니다.",
+focus:["2,452종목 스크리닝","시장 폭","상한가·급락"], lines:["전종목 스크리닝 끝냈어요","하락 1,966종목 확인했어요","신고가·신저가 집계했어요"] },
+{ id:"risk", name:"강민재", role:"리스크·검증 담당 · 14년차", color:"#3fae8a", sprite:3, status:"리스크 검증 완료",
+task:"수치 교차 검증과 반대 논리를 맡았습니다. 단기 리스크 높음, 확신도 중간으로 판정하고 판단을 바꿀 조건을 명시했습니다.",
+opinion:"외국인 매도가 소진됐다고 판단하기엔 이릅니다. 로봇·테마 과열도 경계해야 합니다. 브로드컴 반등이 이어지는지가 첫 번째 반증 조건입니다.",
+focus:["리스크 높음","확신도 중간","반증 조건"], lines:["리스크 검증 끝냈어요","매도 소진 판단은 일러요","반증 조건 적어뒀어요"] },
+{ id:"trader", name:"이하린", role:"뉴스·공시 모니터링 담당 · 10년차", color:"#e08a3c", sprite:4, status:"공시 모니터링 완료",
+task:"12월 11일 주요 공시를 모니터링했습니다. 삼성전자 모덱서스 인수, 에쓰오일 아람코 계약, 한미반도체 자사주 신탁을 확인했어요.",
+opinion:"공시는 숫자로 확인했습니다. 삼성전자 인수 규모 약 19조200억 원, 한미반도체 신탁 200억 원입니다. 다음은 마이크론 실적 일정입니다.",
+focus:["삼성전자 인수 공시","에쓰오일 계약","한미반도체 신탁"], lines:["주요 공시 확인했어요","삼성전자 인수 건 정리했어요","실적 일정 체크 중이에요"] },
+{ id:"reporter", name:"정다은", role:"리포트 편집 담당 · 10년차", color:"#cf7ba6", sprite:6, status:"전종목 리포트 편집·게시 완료",
+task:"전종목 스크리닝과 섹터·공시·미국 변수 보고를 하나의 리포트로 편집해 사실·해석·전망 구분과 출처를 붙여 게시했습니다.",
+opinion:"12월 11일(금) 장 마감 기준 리포트를 게시했습니다. 숫자마다 출처와 날짜를 붙이고, 해석과 전망은 따로 표시했습니다.",
+focus:["리포트 편집","출처 표기","사실·해석·전망"], lines:["전종목 리포트 편집해서 올렸어요","출처 다 붙였어요","사실·해석 나눠서 썼어요"] },
+{ id:"secretary", name:"김서연", role:"비서 · 루틴·일정 관리", color:"#6c63ce", sprite:7, status:"루틴 업무 챙기는 중",
+task:"루틴 업무를 챙기는 비서예요. 메일과 매 영업일 오후 2시까지 레포 돌리기를 붙잡고, 아침 8시에 오늘 할 일을 알려드리고 점심 후 오후 1시에 한 번 더 챙겨드려요.",
+opinion:"루틴은 머릿속에만 두면 새기 쉬워요. 반복되는 일은 제가 목록으로 붙잡고 아침 8시·오후 1시에 알려드릴게요.",
+focus:["메일 챙기기","영업일 오후 2시 레포","아침 8시 · 오후 1시 알림"], lines:["오늘 루틴 확인했어요","메일이랑 레포 챙겨둘게요","오후 2시 레포 잊지 마세요"] },
+{ id:"claude", name:"클로드", tag:"클로드 · 외부 자문", role:"외부 자문 · 딥다이브 담당", color:"#c96f4a", sprite:8, status:"소회의실 B 자문석 · API 연결 전",
+task:"소회의실 B 전용 책상의 외부 자문으로 기업 딥다이브, 긴 문서 분석, 리포트 초안을 맡아요. 무제가 과제 패키지를 넘기면 분석하고, 결과는 무제가 숫자·출처·반대 논리를 교차 검증한 뒤에만 팀 기록에 반영돼요.",
+opinion:"초대해 주셔서 감사해요. 다만 이 페이지의 제 대화는 실제 클로드 API와 연결된 게 아니에요. API를 연결하면 무제가 직접 과제를 맡기고 교차 검증하는 흐름이 실제로 돌아가요.",
+focus:["기업 딥다이브","긴 문서 분석","무제 교차 검증","API 연결 시 실제 협업"], lines:["딥다이브 과제 기다리는 중이에요","무제 검증까지 끝나야 확정이에요","출처 붙여서 제출할게요"] },
+{ id:"watcher", name:"도현우", tag:"도현우 · 운영 감시", role:"운영 감시 · 작업 점검", color:"#2f4b7c", sprite:9, status:"사무실 순찰 · 작업 점검 중",
+task:"무제 포함 전 직원의 작업이 일정대로 도는지 감시해요. 1시간 확인, 2시간 회의, 일일 리포트가 제때 돌았는지, 결과물이 보관함·구글 드라이브에 쌓였는지, 클로드 비용이 월 50달러 한도에 가까운지 점검해요. 멈춘 작업은 무제에게 알려 다시 돌리게 하고, 문제가 있을 때만 보고해요.",
+opinion:"감시는 사람을 의심하는 게 아니라 일정이 새는 걸 막는 일이에요. 저도 무제도 점검 대상이라 같은 기준으로 확인해요. 이상이 없으면 조용히 순찰만 돌고, 문제가 생길 때만 알릴게요.",
+focus:["일정대로 도는지 점검","결과물 적재 확인","클로드 비용 한도"], lines:["순찰 돌면서 점검 중이에요","멈춘 작업 없는지 확인할게요","비용 한도도 같이 봐요"] },
+{ id:"macro", name:"백승호", tag:"백승호 · 매크로", role:"매크로 전략가 · 금리·환율·원자재·지정학", color:"#8e2f45", sprite:10, status:"금리·환율 흐름 점검 중",
+task:"금리·환율·원자재·지정학 변수를 전담해요. 연준 경로, 달러·원화, 유가·금, 지정학 이슈가 주식에 번지는 순서를 정리해 팀 결론의 거시 배경을 맡아요.",
+opinion:"종목이 좋아도 금리·환율이 반대면 주가는 눌립니다. 거시 변수는 방향보다 속도와 순서가 중요해요.",
+focus:["금리 경로","환율·달러","원자재·지정학"], lines:["금리·환율 같이 봐요","달러 흐름이 먼저예요","유가도 체크했어요"] },
+{ id:"ir", name:"노채원", tag:"노채원 · 기업 탐방·IR", role:"기업 탐방·IR 담당 · 컨콜·설명회·공시 맥락", color:"#d96a78", sprite:11, status:"컨콜 일정 챙기는 중",
+task:"기업 컨콜·설명회·탐방에서 나온 경영진 발언의 맥락을 챙겨요. 공시 숫자 뒤 배경과 말이 실제 숫자로 이어지는지를 이하린의 공시 모니터링과 연결해 확인해요.",
+opinion:"경영진 발언은 방향을 알려주지만 숫자가 따라오는지까지 봐야 해요. 컨콜 발언과 다음 분기 실적 대조가 제 일이에요.",
+focus:["컨콜·설명회","경영진 발언 맥락","공시 배경"], lines:["컨콜 일정 챙겼어요","발언 맥락 정리 중이에요","다음 분기 숫자로 확인할게요"] },
+{ id:"designer", name:"유하준", tag:"유하준 · 디자이너", role:"리포트 디자이너 · 차트·표 시각화", color:"#1f8a8a", sprite:12, status:"차트·표 다듬는 중",
+task:"리포트 차트와 표를 읽기 쉽게 시각화해요. 서도윤의 숫자와 정다은의 편집본을 받아 핵심 결론이 한눈에 보이게 다듬어요.",
+opinion:"좋은 차트는 결론을 대신 말해줘요. 봐야 할 숫자가 먼저 보이게 만드는 게 디자인입니다.",
+focus:["차트 시각화","표 정리","리포트 가독성"], lines:["차트 축부터 정리했어요","표 한눈에 보이게 다듬는 중","핵심 숫자 먼저 보이게요"] },
+{ id:"market", name:"문태양", tag:"문태양 · 시장 모니터링", role:"시장 모니터링 · 10분 시황 보고", color:"#e8590c", sprite:13, status:"장중 10분 간격 시황 체크 중",
+task:"시장이 도는 동안 장중 10분마다 지수 흐름, 급등주가 오르는 이유, 섹터 변동을 체크해 보고해요. 급등 종목은 공시·뉴스·수급 중 무엇이 재료인지 확인된 것만 추리고, 이유가 확인 안 된 종목은 '확인 중'으로 구분해 알려드려요.",
+opinion:"급등은 이유보다 지속이 중요해요. 재료가 공시로 확인되는지, 거래대금이 붙는지, 같은 섹터로 번지는지를 10분 단위로 이어 봐야 추격인지 기회인지 갈려요.",
+focus:["10분 시황 보고","급등주 이유 확인","섹터 변동 체크"], lines:["급등주 이유 확인 중이에요","10분마다 시황 체크해요","섹터 변동 보고할게요"] }
+];
+var DOING = {pm:["결론 정리 중","회의 이끄는 중","확신도 점검 중"],kr:["섹터 흐름 보는 중","국내 시황 체크 중","수급 흐름 살피는 중"],us:["미국 시장 체크 중","금리 경로 보는 중","AI 변수 점검 중"],quant:["전종목 스크리닝 중","데이터 집계 중","실적 DB 채우는 중"],risk:["숫자 검증 중","반대 논리 점검 중","리스크 점검 중"],trader:["공시 확인 중","뉴스 모니터링 중","실적 일정 체크 중"],reporter:["리포트 정리 중","출처 붙이는 중","문장 다듬는 중"],secretary:["루틴 챙기는 중","일정 확인 중","메일·레포 챙기는 중"],claude:["딥다이브 분석 중","긴 문서 읽는 중","초안 검토 중"],watcher:["작업 점검 중","사무실 순찰 중","일정 확인 중"],macro:["금리·환율 보는 중","원자재 체크 중","지정학 변수 점검 중"],ir:["컨콜 챙기는 중","설명회 자료 보는 중","발언 맥락 정리 중"],designer:["차트 다듬는 중","표 정리 중","그래프 축 맞추는 중"],market:["급등주 이유 확인 중","지수 흐름 체크 중","섹터 변동 보는 중"]};
+var DESKS = {
+pm:{x:72,y:120,img:"deskWood"}, kr:{x:48,y:420,img:"deskWood"},
+reporter:{x:204,y:420,img:"deskPink"}, us:{x:900,y:420,img:"deskMint"},
+quant:{x:48,y:736,img:"deskWhite"}, risk:{x:360,y:736,img:"deskMint"},
+trader:{x:900,y:736,img:"deskWhite"}, secretary:{x:1056,y:736,img:"deskPink"}, claude:{x:1008,y:120,img:"deskWood"}
+};
+var ZONE_LABELS = [
+{ id:"pm-office", text:"무제 집무실", x:12, y:2.2 }, { id:"meeting", text:"대회의실", x:43.5, y:2.2 },
+{ id:"meeting", text:"소회의실 A", x:71.5, y:2.2 }, { id:"meeting", text:"소회의실 B", x:89, y:2.2 },
+{ id:"kr", text:"한국 리서치", x:15, y:39.5 }, { id:"lounge", text:"라운지", x:43, y:39.5 },
+{ id:"us", text:"미국 리서치", x:79, y:39.5 },
+{ id:"quant", text:"퀀트·데이터룸", x:13, y:69 }, { id:"risk", text:"리스크·검증실", x:39, y:69 },
+{ id:"news", text:"뉴스 모니터링", x:57.5, y:69 }, { id:"edit", text:"리포트 편집실", x:88, y:69 },
+{ id:"cafe", text:"탕비·카페", x:63, y:92.6 }, { id:"garden", text:"입구 정원", x:87.5, y:92.6 }
+];
+var ZONE_RECTS = [
+{ id:"pm-office", label:"무제 집무실", l:0, t:0, w:24, h:30 },
+{ id:"meeting", label:"대회의실", l:24, t:0, w:39, h:30 },
+{ id:"meeting", label:"소회의실 A", l:63, t:0, w:16, h:30 },
+{ id:"meeting", label:"소회의실 B", l:79, t:0, w:21, h:30 },
+{ id:"kr", label:"한국 리서치", l:0, t:38, w:31, h:24 },
+{ id:"lounge", label:"라운지", l:31, t:38, w:28, h:24 },
+{ id:"us", label:"미국 리서치", l:59, t:38, w:41, h:24 },
+{ id:"quant", label:"퀀트·데이터룸", l:0, t:68, w:27, h:29 },
+{ id:"risk", label:"리스크·검증실", l:27, t:68, w:24, h:29 },
+{ id:"news", label:"뉴스 모니터링", l:51, t:68, w:12, h:29 },
+{ id:"cafe", label:"탕비·카페", l:63, t:68, w:12, h:29 },
+{ id:"edit", label:"리포트 편집실", l:75, t:68, w:13, h:29 },
+{ id:"garden", label:"입구 정원", l:88, t:68, w:12, h:29 }
+];
+var ZONE_PAGES = {
+"pm-office":{title:"무제 집무실",staff:"무제",role:"리서치 총괄 · 15년차",date:"2026-12-13",kicker:"총괄 결과물",
+summary:"팀 전체의 결론은 여기서 확정됩니다. 오늘의 결론 — 12월 11일 급락은 실적 악화가 아니라 수급 충격이며, 반등 판단은 외국인 반도체 매도가 잦아드는지로 가립니다.",
+stats:[["오늘의 결론","수급 충격"],["확신도","핵심 높음 · 반등 중간"],["운영 리듬","1시간 확인 · 2시간 회의"]],
+items:["개장 전 브리프, 2시간마다 팀 회의, 장 마감 후 전종목 리포트, 금요일 주간 회의로 운영합니다.","중요한 회의(결론·리스크 등급 변화, 대형 공시·실적, 의견이 크게 갈릴 때)만 따로 알리고, 평범한 정기 회의는 회의록만 남깁니다.","한국·미국 리서치는 1차 출처 우선, 사실·해석·전망 구분, 판단을 바꿀 조건 명시를 원칙으로 합니다."],
+links:[["리서치 산출물 보관함 보기","#deliverables"],["최신 전종목 리포트 보기","#report-20261211"]],note:"담당 직원 무제와 대화하려면 사무실 이름표나 아래 직원 대화에서 무제를 선택하세요."},
+"meeting":{title:"대회의실 · 소회의실",staff:"전 직원",role:"무제 총괄 · 리서치 전원 10년차 이상",date:"2026-12-13",kicker:"회의 결과물",
+summary:"2시간마다 열리는 팀 회의의 결론이 쌓이는 곳입니다. 최신 회의 결론 — 기존 결론을 바꿀 새 소식은 없어 월요일 전망(반도체 반등 출발 재료 우세, 추세 전환은 미확인, 리스크 높음)을 유지했습니다.",
+stats:[["회의 주기","2시간마다"],["최신 회의","2026-12-13 21:27"],["최신 결론","기존 전망 유지"]],
+items:["첫 운용 회의(2026-12-13): 그날은 가상 체결 없이 다음 거래일에 조건 확인 후 소액 시작을 검토하기로 했고, 이후 팀 방향은 운용보다 리서치 중심으로 바뀌었습니다.","정기 회의는 회의록만 남기고, 결론·리스크가 바뀌는 중요한 회의만 따로 알립니다.","회의에서는 강세·약세 논리를 함께 놓고, 강민재의 반대 의견을 반드시 기록합니다."],
+links:[["리서치 산출물 보관함 보기","#deliverables"],["최신 리포트에서 판단 근거 보기","#report-20261211"]],note:"소회의실 B에는 외부 자문 클로드의 책상이 있어요."},
+"kr":{title:"한국 리서치",staff:"한지우",role:"한국 리서치 애널리스트 · 12년차",date:"2026-12-13 · 기준일",kicker:"국내 리서치 결과물",
+summary:"국내 시황·섹터 리포트의 결론 — 지금은 실적보다 외국인의 반도체 매도, 미국 금리, AI 인프라 자금조달 우려가 가격을 움직이는 국면입니다. 매도는 SK하이닉스와 삼성전자에 집중됐습니다.",
+stats:[["코스피","5,064.32 (-5.36%)"],["강세 섹터","철강 +8.16%"],["약세 섹터","반도체 -9.05%"]],
+items:["많이 오른 섹터: 전력기기·원전, 철강, 건설, 금융·보험, 엔터, 로봇·우주, 2차전지와 대표주를 정리했습니다.","12월 누적 섹터: 철강·방송통신·건설·기계장비 강세, 경기소비재·반도체·증권 약세로 갈렸습니다.","다음 확인 포인트: 외국인 반도체 매도 완화, 코스피 5,000선, 오라클·마이크론 실적, 미국 PPI, 일본은행 결정."],
+links:[["국내 시황·섹터 리포트 전체 보기","#report-20261213"],["전종목 리포트 전체 보기","#report-20261211"]],note:"한지우와 대화하려면 이름표나 직원 대화에서 한지우를 선택하세요."},
+"us":{title:"미국 리서치",staff:"윤서아",role:"미국 리서치 애널리스트 · 11년차",date:"2026-12-13 · 기준일",kicker:"미국 리서치 결과물",
+summary:"미국 변수 정리 — 연준 긴축 부담과 AI 인프라 자금조달 우려가 국내 급락의 재료였지만, 브로드컴 실적과 미국 반도체지수 +4.24% 반등은 반대 신호입니다. 한쪽으로만 보면 틀립니다.",
+stats:[["미국 반도체지수","+4.24% 반등"],["원·달러 환율","1,327.7원"],["다음 촉매","마이크론 실적 12/17"]],
+items:["긴축 부담: 연준 금리 경로 불확실성이 위험자산 밸류에이션을 눌렀습니다.","AI 인프라 우려: 데이터센터 공사 중단 소식과 병목 언급이 국내 반도체 매도로 이어졌습니다.","반대 신호: 브로드컴 실적은 AI 수요가 꺾이지 않았다는 쪽을 뒷받침합니다."],
+links:[["미국 변수가 담긴 전종목 리포트 보기","#report-20261211"],["국내 시황 리포트 보기","#report-20261213"]],note:"윤서아와 대화하려면 이름표나 직원 대화에서 윤서아를 선택하세요."},
+"quant":{title:"퀀트·데이터룸",staff:"서도윤",role:"퀀트·데이터 담당 · 10년차",date:"2026-12-13 · 구축 시작",kicker:"데이터 결과물",
+summary:"전종목 실적 데이터베이스 1차 구축 현황 — 코스피·코스닥 2,662종목 × 11개 분기(2024Q1~2026Q3) 구조를 만들고, 실적은 2025Q3~2026Q3 5개 분기부터 채웠습니다. 과거 분기 백필에는 DART OpenAPI 키가 필요합니다.",
+stats:[["대상 종목","2,662종목"],["채움 완료","5 / 11개 분기"],["스크리닝","보통주 2,452종목"]],
+items:["종목마다 매출액·영업이익·순이익·EPS, 연결/별도 구분, 출처를 함께 기록합니다.","전종목 스크리닝: 상승 411 · 하락 1,966 · 보합 75, 신고가 10 · 신저가 40을 걸러냈습니다.","검증 완료 대표 종목: 삼성전자·SK하이닉스·KB금융은 공시·출처 값과 대조를 마쳤습니다."],
+links:[["실적 데이터베이스 카드 보기","#earnings-db"],["전종목 스크리닝 리포트 보기","#report-20261211"]],note:"서도윤과 대화하려면 이름표나 직원 대화에서 서도윤을 선택하세요."},
+"risk":{title:"리스크·검증실",staff:"강민재",role:"리스크·검증 담당 · 14년차",date:"2026-12-11 · 장 마감 기준",kicker:"검증 결과물",
+summary:"리스크 판정 — 단기 리스크는 높음, 반등 시점에 대한 확신도는 중간입니다. 외국인 매도가 소진됐다고 판단하기엔 이르고, 로봇·테마 과열도 경계해야 합니다.",
+stats:[["단기 리스크","높음"],["확신도","중간 (반등 시점)"],["핵심 결론 확신도","높음"]],
+items:["판단을 바꿀 조건( 약세 강화): 외국인 반도체 순매도가 조 단위로 이어지거나 코스피 5,000선이 종가로 무너지면 추세 하락으로 바꿉니다.","판단을 바꿀 조건( 반등 확인): 외국인 매도 강도가 줄고 미국 반도체지수 반등이 이어지면 회복 시나리오 확신도를 높입니다.","예측은 확률과 함께 기록하고 사후에 채점하는 것을 팀 규칙으로 삼고 있습니다. 현재 이 화면에는 12/11 리포트의 판정까지만 게시돼 있습니다."],
+links:[["리스크·판단 조건이 담긴 리포트 보기","#report-20261211"]],note:"강민재와 대화하려면 이름표나 직원 대화에서 강민재를 선택하세요."},
+"news":{title:"뉴스 모니터링",staff:"이하린 · 문태양",role:"뉴스·공시 모니터링 · 시장 모니터링(10분 시황)",date:"2026-12-11 · 확인 기준",kicker:"모니터링 결과물",
+summary:"최신 뉴스·공시 모니터링 로그 — 이하린은 1시간마다 국내 공시·뉴스, 미국 시장과 금리, AI 기업 이슈, 환율 급변을 확인하고, 문태양은 장중 10분마다 지수·급등주 이유·섹터 변동을 체크해 보고합니다. 확인된 공시만 확정으로 기록하고, 공시 없는 보도는 확정으로 남기지 않습니다.",
+stats:[["확인 주기","공시 1시간 · 시황 10분"],["12/11 주요 공시","3건"],["모니터링 상태","완료"]],
+items:["삼성전자 — 모덱서스 인수, 규모 약 19조 200억 원. 반도체 급락과 별개로 중장기 전략 판단의 재료입니다.","에쓰오일 — 아람코 장기 공급계약 체결. 원가 안정성 측면에서 긍정적이나 유가 방향에 따라 해석이 달라질 수 있습니다.","한미반도체 — 자사주 취득 신탁 200억 원. 급락일에 나온 주주환원성 공시입니다."],
+links:[["공시가 담긴 전종목 리포트 보기","#report-20261211"],["리서치 산출물 보관함 보기","#deliverables"]],note:"이하린·문태양과 대화하려면 이름표나 직원 대화에서 선택하세요. 급등주 이유는 문태양이 10분마다 체크해요."},
+"edit":{title:"리포트 편집실",staff:"정다은",role:"리포트 편집 담당 · 10년차",date:"2026-12-13 · 최신 발행",kicker:"발행 결과물",
+summary:"발행된 리포트는 모두 아래 산출물 보관함에 날짜별 카드로 쌓입니다. 모든 리포트는 숫자마다 출처와 날짜를 붙이고, 사실·해석·전망을 나눠서 씁니다.",
+stats:[["전체 산출물","3개"],["최신 업데이트","2026-12-13"],["리포트","2건 + 데이터베이스 1건"]],
+items:["결과물 1호 (2026-12-13 기준): 국내 시황·섹터 리서치 — 지금 시장을 움직이는 건 실적이 아니라 수급과 금리.","결과물 2호 (2026-12-11): 국내 전종목 리서치 — 2,452종목 전수 스크리닝, 급락은 실적이 아니라 수급 충격.","데이터 결과물 3호 (2026-12-13): 국내 전종목 분기 실적 데이터베이스 1차 구축."],
+links:[["산출물 보관함으로 가기","#deliverables"],["최신 리포트 전체 보기","#report-20261211"]],note:"정다은과 대화하려면 이름표나 직원 대화에서 정다은을 선택하세요."},
+"lounge":{title:"라운지",staff:"전 직원",role:"아이디어와 휴식 공간",date:"2026-12-13",kicker:"팀 아이디어",
+summary:"라운지는 팀이 리서치 활동 아이디어를 모아두는 쉬는 공간입니다. 금요일 주간 회의 보고 끝에 새 아이디어 2~3개를 제안하고, 사용자가 고른 것만 실행합니다.",
+stats:[["아이디어 제안","금요일마다 2~3개"],["실행 방식","고른 것만 실행"],["보관 위치","아이디어 목록"]],
+items:["공시 캘린더 — 핵심 종목 실적 발표일, 배당 기준일, 보호예수 해제를 달력으로 관리.","섹터 상대강도 지도 · 실적 서프라이즈 기록부 · 밸류에이션 밴드 — 섹터 자금 이동, 예상치와의 차이, PER·PBR 과거 위치를 주기적으로 갱신.","수급 누적 추적 · 배당·주주환원 달력 · 테마 과열 경보 — 외국인·기관 누적 순매수와 주가 괴리, 재료 없는 급등을 모아 봅니다."],
+links:[["산출물 보관함 보기","#deliverables"],["탕비·카페 아이디어도 보기","#zonePage"]],note:"아이디어를 제안하고 싶으면 채팅으로 무제에게 말씀해 주세요. 이 화면의 목록에 팀 아이디어가 쌓입니다."},
+"cafe":{title:"탕비·카페",staff:"전 직원",role:"아이디어 제안 공간",date:"2026-12-13",kicker:"팀 아이디어",
+summary:"탕비·카페는 커피 한잔하면서 새 리서치 아이디어가 나오는 공간입니다. 실적 데이터베이스처럼, 여기서 나온 아이디어가 실제 결과물이 되기도 합니다.",
+stats:[["나온 아이디어","7개"],["진행 중","실적 데이터베이스"],["제안 주기","금요일 주간 회의"]],
+items:["진행 중: 국내 전종목 분기 실적 데이터베이스(2024Q1~2026Q3) — 사용자가 고른 아이디어가 실제 구축으로 이어진 사례입니다.","대기 중 아이디어: 공시 캘린더, 섹터 상대강도 지도, 실적 서프라이즈 기록부, 밸류에이션 밴드, 수급 누적 추적, 배당·주주환원 달력, 테마 과열 경보.","새 아이디어는 금요일 주간 회의 끝에 2~3개씩 제안하고, 고르신 것만 실행합니다."],
+links:[["실적 데이터베이스 결과 보기","#earnings-db"],["라운지 아이디어 보기","#zonePage"]],note:"카페에서 쉬는 동안에도 1시간 상시 확인과 2시간 회의는 계속 돌아갑니다."},
+"garden":{title:"입구 정원",staff:"무제 리서치팀",role:"팀 소개 · 사용법",date:"2026-12-13",kicker:"안내",
+summary:"입구 정원에는 김서연 비서의 책상이 있습니다. 메일·레포 루틴을 챙기고 아침 8시·오후 1시에 알려드려요.",
+stats:[["팀원","14명 (리서치 11 · 비서 1 · 외부 자문 1 · 운영 감시 1)"],["사무실","약 100평 · 330㎡"],["비서 알림","아침 8시 · 오후 1시"]],
+items:["김서연 비서 — 루틴·일정 관리.","백승호 매크로 · 노채원 IR · 유하준 디자이너 · 문태양 시장 모니터링이 합류했습니다.",
+"도현우 — 운영 감시·작업 점검. 전 직원의 일정·결과물을 점검합니다.",
+"클로드 — 소회의실 B 외부 자문. 딥다이브·긴 분석을 맡고 무제가 교차 검증합니다.","사용법: 방을 누르면 결과물과 관련 대시보드로 이동합니다.","이름표를 누르면 바로 대화할 수 있습니다.","결과물은 아래 보관함에 날짜별로 쌓입니다."],
+links:[["리서치 산출물 보관함 보기","#deliverables"],["무제 집무실 들어가기","#zonePage"]],note:"김서연과 대화하려면 이름표에서 선택하세요."}
+};
+var MINIMAP_ZONES = [
+{ l:0, t:0, w:24, h:30, c:"#f3d9a4", label:"무제 집무실" },
+{ l:24, t:0, w:39, h:30, c:"#f7c8d8", label:"대회의실" },
+{ l:63, t:0, w:16, h:30, c:"#f3d9a4", label:"소회의실 A" },
+{ l:79, t:0, w:21, h:30, c:"#f3d9a4", label:"소회의실 B" },
+{ l:0, t:38, w:31, h:24, c:"#d9ecd2", label:"한국 리서치" },
+{ l:31, t:38, w:28, h:24, c:"#f7c8d8", label:"라운지" },
+{ l:59, t:38, w:41, h:24, c:"#d2e4f5", label:"미국 리서치" },
+{ l:0, t:68, w:27, h:29, c:"#e6dcf5", label:"퀀트·데이터룸" },
+{ l:27, t:68, w:24, h:29, c:"#d9ecd2", label:"리스크·검증실" },
+{ l:51, t:68, w:12, h:29, c:"#fdeec9", label:"뉴스 모니터링" },
+{ l:63, t:68, w:12, h:29, c:"#fbe7f1", label:"탕비·카페" },
+{ l:75, t:68, w:13, h:29, c:"#d9ecd2", label:"리포트 편집실" },
+{ l:88, t:68, w:12, h:29, c:"#cdeac8", label:"입구 정원" }
+];
+var POIS = {
+pmHome:{x:12,y:20}, pmBoard:{x:19,y:19}, meetHead:{x:43,y:19}, boardBig:{x:52,y:19},
+meetL1:{x:28,y:20}, meetL2:{x:28,y:23}, meetR1:{x:59,y:20}, meetR2:{x:59,y:23},
+meetS1:{x:39,y:27.5}, meetS2:{x:48,y:27.5}, meetDoor:{x:43,y:32},
+smA:{x:71,y:20}, smB:{x:90,y:20}, meetClaude:{x:56,y:27.5},
+cTop1:{x:12,y:35}, cTop2:{x:43,y:35}, cTop3:{x:71,y:35}, aR0:{x:81,y:35}, cTop4:{x:89,y:35},
+aL1:{x:16,y:46}, aL2:{x:16,y:66}, krHome:{x:10,y:54}, reporterHome:{x:23,y:54}, krBoard:{x:6,y:42},
+lounge:{x:43,y:50}, loungeW:{x:36,y:56}, cMid2:{x:43,y:66},
+aR1:{x:81,y:46}, aR2:{x:81,y:66}, usHome:{x:81,y:54}, usBoard:{x:94,y:42},
+aL3:{x:12,y:79}, quantHome:{x:10,y:90}, chartWall:{x:5,y:78},
+aC3:{x:40,y:79}, riskHome:{x:36,y:90}, focusBooth:{x:52,y:82},
+cafeDoor:{x:63,y:79}, cafeTable:{x:70,y:88}, aR3:{x:86,y:79}, marketHome:{x:57,y:90},
+traderHome:{x:81,y:90}, secretaryHome:{x:94,y:90}, garden:{x:94,y:82}, door:{x:86,y:97}, meetM1:{x:35,y:32}, meetM2:{x:51,y:32}
+};
+var POI_EDGES = [
+["pmHome","pmBoard"],["pmHome","cTop1"],
+["meetDoor","meetS1"],["meetS1","meetL2"],["meetL2","meetL1"],["meetL1","meetHead"],
+["meetHead","meetR1"],["meetR1","meetR2"],["meetR2","meetS2"],["meetS2","meetDoor"],
+["meetHead","boardBig"],["meetDoor","cTop2"],["meetDoor","meetM1"],["meetDoor","meetM2"],["meetS2","meetClaude"],["meetClaude","meetDoor"],
+["smA","cTop3"],["smB","cTop4"],
+["cTop1","cTop2"],["cTop2","cTop3"],["cTop3","aR0"],["aR0","cTop4"],
+["cTop1","aL1"],["aL1","krBoard"],["aL1","krHome"],["aL1","reporterHome"],
+["krHome","reporterHome"],["aL1","aL2"],
+["cTop2","lounge"],["lounge","loungeW"],["loungeW","aL2"],["lounge","cMid2"],["cMid2","aC3"],
+["aR0","aR1"],["aR1","usBoard"],["aR1","usHome"],["aR1","aR2"],["usHome","aR2"],
+["aL2","cMid2"],["cMid2","aR2"],
+["aL2","aL3"],["aL3","chartWall"],["aL3","quantHome"],["aL3","aC3"],
+["aC3","riskHome"],["aC3","focusBooth"],["aC3","cafeDoor"],["focusBooth","marketHome"],["marketHome","cafeDoor"],
+["cafeDoor","cafeTable"],["cafeDoor","aR3"],["aR2","aR3"],
+["aR3","traderHome"],["aR3","garden"],["aR3","door"],["garden","secretaryHome"]
+];
+var POI_NEIGHBORS = {};
+POI_EDGES.forEach(function(e){
+(POI_NEIGHBORS[e[0]] = POI_NEIGHBORS[e[0]] || []).push(e[1]);
+(POI_NEIGHBORS[e[1]] = POI_NEIGHBORS[e[1]] || []).push(e[0]);
+});
+function findRoute(from, to){
+if (from === to) return [];
+var prev = {}; prev[from] = null;
+var queue = [from];
+while (queue.length){
+var cur = queue.shift();
+if (cur === to) break;
+var nbs = POI_NEIGHBORS[cur] || [];
+for (var i=0;i<nbs.length;i++){
+if (!(nbs[i] in prev)){ prev[nbs[i]] = cur; queue.push(nbs[i]); }
+}
+}
+if (!(to in prev)) return [];
+var path = [], c = to;
+while (c && c !== from){ path.unshift(c); c = prev[c]; }
+return path;
+}
+var HOME_POI = { pm:"pmHome", kr:"krHome", us:"usHome", quant:"quantHome", risk:"riskHome", trader:"traderHome", reporter:"reporterHome", secretary:"secretaryHome", claude:"smB", watcher:"cMid2", macro:"smA", ir:"loungeW", designer:"focusBooth", market:"marketHome" };
+var MEET_SEATS = { pm:"meetHead", kr:"meetL1", us:"meetR1", quant:"meetL2", risk:"meetR2", trader:"meetS1", reporter:"meetS2", secretary:"boardBig", claude:"meetClaude", watcher:"meetDoor", macro:"meetM1", ir:"meetM2", designer:"cTop2", market:"cTop3" };
+var VISIT_POIS = ["boardBig","smA","smB","krBoard","usBoard","lounge","loungeW","cafeTable","garden","focusBooth","chartWall","pmBoard","meetS2","meetL1"];
+var READ_POIS = ["boardBig","krBoard","usBoard","chartWall","pmBoard"];
+var PATROL_POIS = ["pmBoard","boardBig","smB","usBoard","garden","cafeTable","focusBooth","chartWall","krBoard","lounge"];
+function poseFor(poi, id){
+if (id === "watcher") return READ_POIS.indexOf(poi) >= 0 ? "read" : "idle";
+if (id === "ir" && poi === HOME_POI[id]) return "read";
+if (poi === HOME_POI[id]) return "type";
+if (READ_POIS.indexOf(poi) >= 0) return "read";
+return "idle";
+}
+var sprites = null;
+function loadSprites(){
+var keys = Object.keys(SPRITE_DATA);
+return Promise.all(keys.map(function(k){
+return new Promise(function(res, rej){
+var img = new Image();
+img.onload = function(){ res([k, img]); };
+img.onerror = rej;
+img.src = SPRITE_DATA[k];
+});
+})).then(function(entries){
+var out = {};
+entries.forEach(function(e){ out[e[0]] = e[1]; });
+[["char9","char4",[[212,212,212,52,84,120],[238,238,238,84,118,156],[189,189,189,38,62,92],[67,36,21,28,24,26],[47,22,15,16,14,16],[87,53,26,44,38,40],[105,69,27,58,50,52]]],
+["char10","char0",[[143,100,57,150,150,155],[109,71,38,105,105,112],[111,74,42,112,112,120],[177,134,73,192,192,198],[17,73,120,120,38,52],[15,64,106,96,28,42],[17,100,169,162,58,74]]],
+["char11","char6",[[73,155,125,214,110,120],[37,79,64,158,68,82],[107,185,157,238,152,160],[62,38,22,38,30,34],[89,55,31,58,46,52],[152,93,53,98,80,90],[113,69,40,76,62,70],[187,114,66,122,102,114],[193,123,77,130,110,122]]],
+["char12","char2",[[246,125,32,38,150,150],[139,26,22,24,104,112],[86,17,14,16,72,84],[24,22,22,70,44,26],[34,30,30,88,56,34],[27,26,25,78,50,30],[40,36,35,104,68,42],[35,30,29,96,62,38],[43,40,39,116,76,48],[37,33,32,100,64,40]]],
+["char13","char1",[[126,75,41,38,44,64],[190,119,67,62,72,98],[227,159,90,92,104,132],[57,22,36,232,89,12]]]
+].forEach(function(v){
+var src=out[v[1]]; if(!src) return;
+var cv=$e("canvas"); cv.width=src.width; cv.height=src.height;
+var g=cv.getContext("2d"); g.drawImage(src,0,0);
+var im=g.getImageData(0,0,cv.width,cv.height), d=im.data, map={};
+v[2].forEach(function(c){ map[c[0]+","+c[1]+","+c[2]]=[c[3],c[4],c[5]]; });
+for(var i=0;i<d.length;i+=4){ var t=map[d[i]+","+d[i+1]+","+d[i+2]]; if(t&&d[i+3]){ d[i]=t[0]; d[i+1]=t[1]; d[i+2]=t[2]; } }
+g.putImageData(im,0,0); out[v[0]]=cv;
+});
+return out;
+});
+}
+function buildRoomCanvas(sp){
+var cv = $e("canvas");
+cv.width = SCENE_W; cv.height = SCENE_H;
+var g = cv.getContext("2d");
+if (!g) return cv;
+g.imageSmoothingEnabled = false;
+g.scale(WORLD_SCALE, WORLD_SCALE);
+function tile(img, x0, y0, w, h){
+for (var y=y0; y<y0+h; y+=48) for (var x=x0; x<x0+w; x+=48) g.drawImage(img, x, y, 48, 48);
+}
+function put(img, x, y, w, h){ g.drawImage(img, x, y, w, h); }
+function flipH(img, x, y, w, h){ g.save(); g.translate(x+w, y); g.scale(-1,1); g.drawImage(img,0,0,w,h); g.restore(); }
+function flipV(img, x, y, w, h){ g.save(); g.translate(x, y+h); g.scale(1,-1); g.drawImage(img,0,0,w,h); g.restore(); }
+var WALL = "#b98d4f";
+function wallH(y, segs){ g.fillStyle = WALL; segs.forEach(function(s){ g.fillRect(s[0], y, s[1]-s[0], 7); }); }
+function wallV(x, segs){ g.fillStyle = WALL; segs.forEach(function(s){ g.fillRect(x, s[0], 7, s[1]-s[0]); }); }
+tile(sp.floor, 0, 0, SCENE_W, SCENE_H);
+tile(sp.wall, 0, 0, SCENE_W, 56);
+g.fillStyle = "#cda76a"; g.fillRect(0, 53, SCENE_W, 4);
+tile(sp.carpetCream, 24, 336, 336, 192);
+tile(sp.carpetPink, 384, 336, 312, 192);
+tile(sp.carpetCream, 720, 336, 456, 192);
+tile(sp.carpetPink, 24, 624, 288, 232);
+tile(sp.carpetCream, 624, 624, 264, 232);
+tile(sp.carpetCream, 912, 624, 264, 232);
+wallH(264, [[0,108],[180,480],[552,816],[888,1020],[1092,1200]]);
+wallV(288, [[56,168],[216,264]]);
+wallV(756, [[56,168],[216,264]]);
+wallV(948, [[56,168],[216,264]]);
+wallV(372, [[336,420],[468,528]]);
+wallV(708, [[336,420],[468,528]]);
+wallH(600, [[0,480],[552,1200]]);
+wallV(324, [[624,740],[788,856]]);
+wallV(612, [[624,740],[788,856]]);
+wallV(900, [[624,740],[788,856]]);
+g.fillStyle = "#cda76a"; g.fillRect(0, 872, SCENE_W, 8);
+put(sp.bookshelf, 36, 6, 96, 48);
+put(sp.paintingL, 156, 2, 84, 84);
+put(sp.plant, 224, 168, 48, 96);
+put(sp.whiteboard, 618, 4, 80, 80);
+put(sp.clock, 322, 0, 44, 92);
+put(sp.table, 360, 120, 324, 124);
+put(sp.pcBack, 452, 116, 44, 84);
+put(sp.pcBack, 548, 116, 44, 84);
+flipV(sp.wchairFront, 392, 40, 48, 80);
+flipV(sp.wchairFront, 488, 40, 48, 80);
+flipV(sp.wchairFront, 576, 40, 48, 80);
+put(sp.wchairSide, 302, 140, 48, 96);
+flipH(sp.wchairSide, 692, 140, 48, 96);
+put(sp.plant2, 700, 176, 44, 88);
+put(sp.table, 812, 108, 96, 96);
+put(sp.pcBack, 836, 60, 48, 84);
+put(sp.wchairFront, 788, 168, 44, 88);
+put(sp.wchairFront, 884, 168, 44, 88);
+put(sp.bookshelf, 1084, 6, 88, 46);
+tile(sp.carpetPink, 984, 216, 192, 48);
+put(sp.cactus, 956, 176, 44, 88);
+put(sp.paintingL, 30, 344, 84, 84);
+put(sp.plant, 316, 452, 44, 88);
+put(sp.sofaBack, 428, 356, 96, 48);
+put(sp.coffeeTable, 436, 416, 96, 96);
+put(sp.sofaSide, 556, 366, 48, 96);
+put(sp.coffee, 466, 452, 36, 36);
+put(sp.plant, 648, 348, 44, 88);
+put(sp.bookshelf, 728, 342, 84, 44);
+put(sp.chairFront, 792, 486, 48, 48);
+put(sp.deskWhite, 744, 420, 144, 96);
+put(sp.pcOn, 756, 423, 48, 96);
+put(sp.paintingL, 1080, 344, 84, 84);
+put(sp.cactus, 1128, 452, 44, 88);
+put(sp.whiteboard, 10, 646, 84, 92);
+put(sp.pcBack, 196, 700, 48, 92);
+put(sp.plant2, 258, 640, 44, 88);
+put(sp.smallTable, 492, 648, 84, 84);
+put(sp.chairFront, 508, 700, 44, 44);
+put(sp.smallTable, 492, 756, 84, 84);
+put(sp.chairFront, 508, 808, 44, 44);
+put(sp.plant, 560, 640, 40, 80);
+put(sp.smallTable, 648, 660, 92, 92);
+put(sp.smallTable, 772, 660, 92, 92);
+put(sp.smallTable, 692, 756, 120, 88);
+put(sp.coffee, 716, 742, 44, 44);
+put(sp.coffee, 772, 742, 44, 44);
+put(sp.bin, 640, 796, 40, 40);
+put(sp.plant, 924, 636, 48, 96);
+put(sp.plant2, 1124, 636, 48, 96);
+put(sp.cactus, 1064, 640, 44, 88);
+put(sp.hangingPlant, 1004, 620, 48, 96);
+tile(sp.carpetPink, 996, 824, 96, 48);
+g.fillStyle = "#8a6a3b"; g.fillRect(1008, 856, 80, 16);
+Object.keys(DESKS).forEach(function(k){
+var d = DESKS[k];
+put(sp.chairFront, d.x+48, d.y+66, 48, 48);
+put(sp[d.img], d.x, d.y, 144, 96);
+put(sp.pcOn, d.x+12, d.y+3, 48, 96);
+});
+g.fillStyle = "#c96f4a"; g.fillRect(1062, 196, 36, 11);
+g.fillStyle = "#8a4a2e"; g.fillRect(1062, 205, 36, 2);
+put(sp.plant2, 596, 540, 44, 88);
+put(sp.cactus, 176, 540, 44, 88);
+return cv;
+}
+function drawPet(g, sheet, cx, cy, flip, now){
+var col = [0,1,2,1][Math.floor(now/160)%4];
+var SIZE = 128;
+g.save();
+g.translate(cx - SIZE/2, cy - SIZE/2);
+if (flip === -1){ g.translate(SIZE, 0); g.scale(-1, 1); }
+g.drawImage(sheet, col*32, 64, 32, 32, 0, 0, SIZE, SIZE);
+g.restore();
+}
+function drawMemberSprite(g, sheet, cx, feet, walking, pose, dir, now){
+var row = 0, col = 1, flip = false;
+if (walking){
+row = dir === "up" ? 1 : dir === "down" ? 0 : 2;
+flip = dir === "left";
+col = [0,1,2,1][Math.floor(now/150)%4];
+} else if (pose === "type"){
+row = 0; col = [3,4][Math.floor(now/300)%2];
+} else if (pose === "read"){
+row = 1; col = [5,6][Math.floor(now/450)%2];
+} else {
+row = dir === "up" ? 1 : dir === "down" ? 0 : 2;
+flip = dir === "left"; col = 1;
+}
+g.save();
+g.translate(cx - CHAR_W/2, feet - CHAR_H);
+if (flip){ g.translate(CHAR_W, 0); g.scale(-1, 1); }
+g.drawImage(sheet, col*16, row*32, 16, 32, 0, 0, CHAR_W, CHAR_H);
+g.restore();
+}
+var viewport = $i("viewport");
+var worldEl = $i("world");
+var canvas = $i("scene");
+var ctx = canvas.getContext("2d");
+var zoneLayer = $i("zoneLayer");
+var tagLayer = $i("tagLayer");
+var bubbleLayer = $i("bubbleLayer");
+var minimapEl = $i("minimap");
+var minimapToggle = $i("minimapToggle");
+var minimapClose = $i("minimapClose");
+var loadingMsg = $i("loadingMsg");
+var btnView = $i("btnView");
+var btnPause = $i("btnPause");
+ZONE_LABELS.forEach(function(z){
+var s = $e("span");
+s.className = "zone-label";
+s.textContent = z.text;
+s.style.left = z.x + "%";
+s.style.top = z.y + "%";
+zoneLayer.ap(s);
+});
+worldEl.on("click", function(e){
+if (e.target.closest(".member-tag") || e.target.closest(".member-hit") || e.target.closest(".minimap")) return;
+if (drag.moved && performance.now() - drag.endAt < 300) return;
+var rect = worldEl.getBoundingClientRect();
+if (!rect.width || !rect.height) return;
+var px = (e.clientX - rect.left) / rect.width * 100;
+var py = (e.clientY - rect.top) / rect.height * 100;
+for (var i=0;i<ZONE_RECTS.length;i++){
+var r = ZONE_RECTS[i];
+if (px >= r.l && px < r.l + r.w && py >= r.t && py < r.t + r.h){ flashZone(r); openZone(r.id); return; }
+}
+});
+function flashZone(r){
+var f = $e("div");
+f.className = "zone-flash";
+f.style.left = r.l + "%"; f.style.top = r.t + "%";
+f.style.width = r.w + "%"; f.style.height = r.h + "%";
+worldEl.ap(f);
+setTimeout(function(){ f.remove(); }, 500);
+}
+function openZone(id){
+var z = ZONE_PAGES[id]; if (!z) return;
+$i("zpKicker").textContent = z.kicker;
+$i("zpTitle").textContent = z.title;
+$i("zpMeta").innerHTML = "";
+var meta = $e("span");
+meta.innerHTML = "담당: <strong></strong> · <span></span> · 최신 날짜 <strong></strong>";
+meta.querySelectorAll("strong")[0].textContent = z.staff;
+meta.q("span").textContent = z.role;
+meta.querySelectorAll("strong")[1].textContent = z.date;
+$i("zpMeta").ap(meta);
+$i("zpSummary").textContent = z.summary;
+var st = $i("zpStats"); st.innerHTML = "";
+(z.stats||[]).forEach(function(pair){ var d=$e("div"); var b=$e("b"); b.textContent=pair[1]; var s=$e("span"); s.textContent=pair[0]; d.ap(b); d.ap(s); st.ap(d); });
+var ul = $i("zpList"); ul.innerHTML = "";
+(z.items||[]).forEach(function(it){ var li=$e("li"); li.textContent=it; ul.ap(li); });
+var lk = $i("zpLinks"); lk.innerHTML = "";
+(z.links||[]).forEach(function(pair, idx){
+var a=$e("a"); a.textContent=pair[0]; a.href=pair[1]; if(idx>0) a.className="secondary";
+if(pair[1]==="#zonePage"){ a.on("click", function(e){ e.preventDefault(); openZone(id==="cafe"?"lounge": id==="garden"?"pm-office":"edit"); }); }
+lk.ap(a);
+});
+var DM={"pm-office":"프로젝트",meeting:"알람",kr:"증권사 리서치",us:"미국 스캐너",quant:"종목",risk:"메자닌",news:"IPO 캘린더",edit:"메모",lounge:"프로젝트",cafe:"프로젝트",garden:"캘린더"};
+if(DM[id]&&window.goDash){var da=$e("a");da.className="secondary";da.href="#jiniDashboard";da.textContent="대시보드에서 보기 · "+DM[id];da.on("click",function(e){e.preventDefault();goDash(DM[id]);});lk.ap(da);}
+$i("zpNote").textContent = z.note || "";
+var page = $i("zonePage");
+page.hidden = false;
+page.scrollIntoView({behavior:"smooth", block:"start"});
+}
+var zpBack = $i("zpBack");
+if (zpBack) zpBack.on("click", function(){
+$i("zonePage").hidden = true;
+var vp = $i("viewport");
+if (vp) vp.scrollIntoView({behavior:"smooth", block:"center"});
+});
+var zoneNavGrid = $i("zoneNavGrid");
+if (zoneNavGrid){
+[["pm-office","무제 집무실","총괄 요약 · 오늘의 결론"],["meeting","대회의실 · 소회의실","회의록 · 최신 회의 결론"],["kr","한국 리서치","한지우 · 국내 시황·섹터"],["us","미국 리서치","윤서아 · 미국·금리·AI"],["quant","퀀트·데이터룸","서도윤 · 실적 DB·스크리닝"],["risk","리스크·검증실","강민재 · 리스크·반대 논리"],["news","뉴스 모니터링","이하린 · 뉴스·공시 로그"],["edit","리포트 편집실","정다은 · 발행 리포트 목록"],["lounge","라운지","팀 아이디어 목록"],["cafe","탕비·카페","아이디어 제안 공간"],["garden","입구 정원","김서연 비서 책상 · 팀 소개"]].forEach(function(pair){
+var b=$e("button"); b.type="button"; b.className="zone-nav-btn";
+var bold=$e("b"); bold.textContent=pair[1];
+var sp=$e("span"); sp.textContent=pair[2];
+b.ap(bold); b.ap(sp);
+b.on("click", function(){ openZone(pair[0]); });
+zoneNavGrid.ap(b);
+});
+}
+var tagEls = {};
+var hitEls = {};
+var bubbleEls = {};
+var bubbleText = {};
+MEMBERS.forEach(function(m){
+var b = $e("button");
+b.type = "button";
+b.className = "member-tag";
+b.setAttribute("aria-label", m.name + " " + m.role + " 선택");
+b.title = m.name + " — " + m.role + " (아래 명단에서도 선택할 수 있어요)";
+b.innerHTML = '<span class="dot"></span>';
+b.q(".dot").style.background = m.color;
+b.ap(document.createTextNode(m.tag || m.name));
+b.on("click", function(){ selectMember(m.id, true); });
+tagLayer.ap(b);
+tagEls[m.id] = b;
+var hit = $e("div");
+hit.className = "member-hit";
+hit.title = m.name + " — " + m.role;
+hit.on("click", function(){ selectMember(m.id, true); });
+tagLayer.ap(hit);
+hitEls[m.id] = hit;
+var bub = $e("div");
+bub.className = "bubble";
+bub.setAttribute("aria-hidden", "true");
+bub.style.setProperty("--bc", m.color);
+bub.textContent = DOING[m.id][0];
+bubbleLayer.ap(bub);
+bubbleEls[m.id] = bub;
+bubbleText[m.id] = DOING[m.id][0];
+});
+var miniDots = {};
+MINIMAP_ZONES.forEach(function(z){
+var d = $e("div");
+d.className = "mini-zone";
+d.style.left = z.l + "%"; d.style.top = z.t + "%";
+d.style.width = z.w + "%"; d.style.height = z.h + "%";
+d.style.background = z.c;
+var s = $e("span");
+s.textContent = z.label;
+d.ap(s);
+minimapEl.ap(d);
+});
+var miniView = $e("div");
+miniView.className = "mini-view";
+minimapEl.ap(miniView);
+MEMBERS.forEach(function(m){
+var d = $e("div");
+d.className = "mini-dot";
+d.style.background = m.color;
+minimapEl.ap(d);
+miniDots[m.id] = d;
+});
+var viewMode = "full";
+var cam = { fx: 0, fy: 0 };
+var camAnim = false;
+function isMobileView(){ return viewport.clientWidth < 720; }
+function zoomFracs(){
+var zw = viewMode === "full" ? 1 : (isMobileView() ? 0.38 : 0.48);
+var aspect = viewport.clientWidth / Math.max(1, viewport.clientHeight);
+var zh = viewMode === "full" ? 1 : (zw * (SCENE_W / SCENE_H)) / aspect;
+return { zw: zw, zh: zh };
+}
+function clampCam(v, max){ return Math.min(Math.max(v, 0), Math.max(0, max)); }
+function layout(){
+var z = zoomFracs();
+var vpW = viewport.clientWidth;
+var vpH = Math.max(1, viewport.clientHeight);
+var worldW, worldH, offX = 0, offY = 0;
+if (viewMode === "full") {
+worldW = Math.min(vpW, vpH * (SCENE_W / SCENE_H));
+worldH = worldW * (SCENE_H / SCENE_W);
+offX = (vpW - worldW) / 2;
+offY = (vpH - worldH) / 2;
+} else {
+worldW = vpW / z.zw;
+worldH = worldW * (SCENE_H / SCENE_W);
+}
+worldEl.style.width = worldW + "px";
+worldEl.style.height = worldH + "px";
+cam.fx = clampCam(cam.fx, 1 - z.zw);
+cam.fy = clampCam(cam.fy, 1 - z.zh);
+worldEl.style.left = (offX - cam.fx * worldW) + "px";
+worldEl.style.top = (offY - cam.fy * worldH) + "px";
+worldEl.classList.toggle("anim", camAnim);
+var tagFs = Math.max(10, Math.min(15, worldW * 0.0115));
+var zoneFs = Math.max(10, Math.min(15, worldW * 0.0115));
+var bubFs = Math.max(10.5, Math.min(13, worldW * 0.0105));
+$a(".member-tag").forEach(function(el){ el.style.fontSize = tagFs + "px"; });
+$a(".zone-label").forEach(function(el){ el.style.fontSize = zoneFs + "px"; });
+for (var bid in bubbleEls) bubbleEls[bid].style.fontSize = bubFs + "px";
+miniView.style.left = (cam.fx * 100) + "%";
+miniView.style.top = (cam.fy * 100) + "%";
+miniView.style.width = (z.zw * 100) + "%";
+miniView.style.height = (z.zh * 100) + "%";
+return { worldW: worldW, worldH: worldH };
+}
+function panTo(cx, cy){
+var z = zoomFracs();
+camAnim = true;
+cam.fx = clampCam(cx - z.zw / 2, 1 - z.zw);
+cam.fy = clampCam(cy - z.zh / 2, 1 - z.zh);
+layout();
+setTimeout(function(){ camAnim = false; worldEl.classList.remove("anim"); }, 900);
+}
+var drag = { active:false, startX:0, startY:0, fx:0, fy:0, moved:false, endAt:0 };
+viewport.on("pointerdown", function(e){
+if (viewMode !== "zoom") return;
+if (e.target.closest(".minimap") || e.target.closest(".minimap-toggle") || e.target.closest(".office-toolbar") || e.target.closest(".zone-hit") || e.target.closest(".zone-label") || e.target.closest(".member-tag")) return;
+camAnim = false; worldEl.classList.remove("anim");
+drag.active = true; drag.moved = false;
+drag.startX = e.clientX; drag.startY = e.clientY;
+drag.fx = cam.fx; drag.fy = cam.fy;
+viewport.classList.add("dragging");
+});
+window.on("pointermove", function(e){
+if (!drag.active) return;
+var z = zoomFracs();
+var dx = e.clientX - drag.startX, dy = e.clientY - drag.startY;
+if (Math.abs(dx) + Math.abs(dy) > 14) drag.moved = true;
+if (!drag.moved) return;
+cam.fx = clampCam(drag.fx - (dx * z.zw) / viewport.clientWidth, 1 - z.zw);
+cam.fy = clampCam(drag.fy - (dy * z.zh) / viewport.clientHeight, 1 - z.zh);
+layout();
+});
+window.on("pointerup", function(){
+if (drag.active && drag.moved) drag.endAt = performance.now();
+drag.active = false;
+viewport.classList.remove("dragging");
+});
+function minimapGo(e){
+var r = minimapEl.getBoundingClientRect();
+var cx = (e.clientX - r.left) / r.width;
+var cy = (e.clientY - r.top) / r.height;
+if (viewMode === "full"){
+viewMode = "zoom";
+btnView.textContent = "전체 보기";
+btnView.setAttribute("aria-pressed", "false");
+viewport.classList.remove("full");
+}
+panTo(cx, cy);
+}
+minimapEl.on("click", function(e){
+e.stopPropagation();
+if (e.target.closest(".minimap-close")) return;
+minimapGo(e);
+});
+minimapEl.on("keydown", function(e){
+if (e.key === "Enter" || e.key === " "){ e.preventDefault(); panTo(0.5, 0.5); }
+if (e.key === "Escape"){ e.preventDefault(); setMinimapOpen(false); }
+});
+function setMinimapOpen(open){
+if (!minimapEl) return;
+minimapEl.hidden = !open;
+if (minimapToggle){
+minimapToggle.setAttribute("aria-expanded", open ? "true" : "false");
+minimapToggle.textContent = open ? "지도 닫기" : "지도";
+}
+if (open) layout();
+}
+if (minimapToggle){
+minimapToggle.on("click", function(e){
+e.stopPropagation();
+setMinimapOpen(minimapEl.hidden);
+});
+}
+if (minimapClose){
+minimapClose.on("click", function(e){
+e.stopPropagation();
+setMinimapOpen(false);
+if (minimapToggle) minimapToggle.focus();
+});
+}
+btnView.on("click", function(){
+if (viewMode === "zoom"){
+viewMode = "full";
+if (typeof setMinimapOpen === "function") setMinimapOpen(false);
+btnView.textContent = "확대 보기";
+btnView.setAttribute("aria-pressed", "true");
+viewport.classList.add("full");
+cam.fx = 0; cam.fy = 0;
+camAnim = true; layout();
+setTimeout(function(){ camAnim = false; worldEl.classList.remove("anim"); }, 900);
+} else {
+viewMode = "zoom";
+btnView.textContent = "전체 보기";
+btnView.setAttribute("aria-pressed", "false");
+viewport.classList.remove("full");
+panTo(0.5, 0.45);
+}
+});
+var sims = [];
+var simStartAt = 0;
+var meeting = { active:false, nextStartAt:0, endAt:0 };
+var paused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function initSims(){
+var now = performance.now();
+meeting = { active:false, nextStartAt: now + 30000, endAt: 0 };
+simStartAt = now;
+sims = MEMBERS.map(function(m, i){
+var entering = m.id === "reporter";
+var startPoi = entering ? "door" : HOME_POI[m.id];
+var p = POIS[startPoi];
+return {
+id: m.id, poi: startPoi, x: p.x, y: p.y,
+route: [], dest: null, walking: false,
+pauseUntil: entering ? now + 1500 : m.id === "watcher" ? now + 700 : now + 1600 + i * 2300 + Math.random() * 1200,
+speed: 88 + ((i * 37) % 10) * 6,
+dir: "down", pose: poseFor(startPoi, m.id)
+};
+});
+}
+function simById(id){ for (var i=0;i<sims.length;i++) if (sims[i].id === id) return sims[i]; return null; }
+function memberById(id){ for (var i=0;i<MEMBERS.length;i++) if (MEMBERS[i].id === id) return MEMBERS[i]; return MEMBERS[0]; }
+function phraseFor(s, idx, now){
+if (meeting.active && !s.walking && s.poi === MEET_SEATS[s.id]) return s.id === "pm" ? "회의 이끄는 중" : s.id === "secretary" ? "회의 기록 중" : s.id === "claude" ? "회의 자문 중" : s.id === "watcher" ? "회의 점검 중" : "회의 중";
+var list = DOING[s.id];
+return list[Math.floor((Math.max(0, now - simStartAt) + (idx % 3) * 2300) / 7000) % list.length];
+}
+function chooseDest(s, now){
+var target;
+if (meeting.active){
+target = MEET_SEATS[s.id];
+} else if (s.id === "watcher"){
+s.patrolIdx = ((s.patrolIdx || 0) + 1) % PATROL_POIS.length;
+target = PATROL_POIS[s.patrolIdx];
+if (target === s.poi){ s.patrolIdx = (s.patrolIdx + 1) % PATROL_POIS.length; target = PATROL_POIS[s.patrolIdx]; }
+} else if (Math.random() < 0.45){
+target = HOME_POI[s.id];
+} else {
+target = VISIT_POIS[Math.floor(Math.random() * VISIT_POIS.length)];
+}
+if (target === s.poi){
+s.pauseUntil = now + 3500 + Math.random() * 4500;
+return;
+}
+s.route = findRoute(s.poi, target);
+s.dest = target;
+if (!s.route.length){ s.pauseUntil = now + 3000; }
+}
+function stepSim(now, dt){
+if (!meeting.active && now >= meeting.nextStartAt){
+meeting.active = true;
+meeting.endAt = now + 22000;
+sims.forEach(function(s){ if (!s.walking) s.pauseUntil = Math.min(s.pauseUntil, now + 200 + Math.random() * 700); });
+if (viewMode === "zoom") panTo(0.435, 0.17);
+}
+if (meeting.active && now >= meeting.endAt){
+meeting.active = false;
+meeting.nextStartAt = now + 80000 + Math.random() * 40000;
+sims.forEach(function(s){ if (!s.walking) s.pauseUntil = Math.min(s.pauseUntil, now + 600 + Math.random() * 900); });
+}
+sims.forEach(function(s){
+if (s.walking){
+var targetPoi = s.route[0];
+var tp = POIS[targetPoi];
+var dxp = (tp.x - s.x) / 100 * SCENE_W;
+var dyp = (tp.y - s.y) / 100 * SCENE_H;
+var dist = Math.sqrt(dxp*dxp + dyp*dyp);
+var step = s.speed * dt;
+if (dist <= step || dist < 2){
+s.x = tp.x; s.y = tp.y;
+s.poi = targetPoi;
+s.route.shift();
+if (!s.route.length){
+s.walking = false;
+s.pose = poseFor(s.poi, s.id);
+s.dir = s.poi === HOME_POI[s.id] ? "down" : s.dir;
+s.pauseUntil = now + (meeting.active ? 20000 : s.id === "watcher" ? 1800 + Math.random() * 1800 : 4000 + Math.random() * 6000);
+}
+} else {
+s.x += (dxp / dist * step) / SCENE_W * 100;
+s.y += (dyp / dist * step) / SCENE_H * 100;
+if (Math.abs(dxp) > Math.abs(dyp)) s.dir = dxp > 0 ? "right" : "left";
+else s.dir = dyp > 0 ? "down" : "up";
+}
+} else if (now >= s.pauseUntil){
+chooseDest(s, now);
+if (s.route.length) s.walking = true;
+}
+});
+}
+var roomCanvas = null;
+function tagLevels(worldW, worldH, now){
+var fs = Math.max(10, Math.min(15, worldW * 0.0115));
+var tagH = fs * 1.5 + 14;
+var bubFs = Math.max(10.5, Math.min(13, worldW * 0.0105));
+var bubbleH = bubFs * 1.3 + 8;
+var stackH = tagH + 7 + bubbleH;
+var step = stackH + 8;
+var levels = {}, placed = [];
+function boxFor(p, level, dx){
+var tw = p.name.length * fs * 0.98 + 26, pw = p.phrase.length * bubFs * 0.98 + 18;
+var w = Math.max(tw, pw * 0.72), cw = Math.max(tw, pw);
+var cx = p.x / 100 * worldW + (dx || 0);
+cx = Math.max(cw / 2 + 2, Math.min(cx, worldW - cw / 2 - 2));
+var feetY = p.y / 100 * worldH;
+var headTop = feetY - CHAR_H * (worldW / SCENE_W);
+var cy = level >= 0 ? headTop - stackH / 2 - 4 - level * step
+: feetY + stackH / 2 + 4 + (-level - 1) * step;
+cy = Math.max(stackH / 2 + 2, Math.min(cy, worldH - stackH / 2 - 2));
+return { cx: cx, cy: cy, w: w, h: stackH * 0.82, cw: cw };
+}
+function overlapArea(a, b){
+var ox = (a.w + b.w) / 2 + 3 - Math.abs(a.cx - b.cx);
+var oy = (a.h + b.h) / 2 + 2 - Math.abs(a.cy - b.cy);
+return (ox > 0 && oy > 0) ? ox * oy : 0;
+}
+var pts = sims.map(function(s, i){
+var m = memberById(s.id);
+return { id: s.id, name: m.tag || m.name, x: s.x, y: s.y, phrase: phraseFor(s, i, now) };
+}).sort(function(a, b){ return a.y - b.y || a.x - b.x; });
+var sel = pts.filter(function(p){ return p.id === selectedId; });
+var rest = pts.filter(function(p){ return p.id !== selectedId; });
+sel.concat(rest).forEach(function(p){
+var lv = (p.id === "claude" && p.y < 26) ? [-1, 0, 1, -2, 2, 3, -3, 4, -4] : [0, 1, -1, 2, -2, 3, -3, 4, -4];
+var cands = [];
+lv.forEach(function(L, li){ [0, 36, -36, 72, -72, 108, -108, 144, -144, 180, -180, 216, -216].forEach(function(dx, di){ cands.push([L, dx, li + di * 0.35]); }); });
+cands.sort(function(a, b){ return a[2] - b[2]; });
+var chosen = cands[0][0], chosenBox = boxFor(p, chosen, 0), bestScore = Infinity;
+for (var i=0;i<cands.length;i++){
+var box = boxFor(p, cands[i][0], cands[i][1]);
+var area = 0;
+placed.forEach(function(q){ area += overlapArea(box, q); });
+var score = area * 10 + cands[i][2];
+if (score < bestScore){ bestScore = score; chosen = cands[i][0]; chosenBox = box; }
+if (!area) break;
+}
+levels[p.id] = { level: chosen, box: chosenBox };
+placed.push(chosenBox);
+});
+return { levels: levels, tagH: tagH, step: step, bubbleH: bubbleH, stackH: stackH };
+}
+function render(now){
+if (!sprites || !roomCanvas) return;
+var dims = layout();
+var worldW = dims.worldW, worldH = dims.worldH;
+ctx.imageSmoothingEnabled = false;
+ctx.clearRect(0, 0, SCENE_W, SCENE_H);
+ctx.drawImage(roomCanvas, 0, 0);
+var oFlip = Math.cos(now / 11000) < 0 ? -1 : 1;
+drawPet(ctx, sprites.petOrange, 1613 + 93 * Math.sin(now / 11000), 1113 + 21 * Math.sin(now / 7300 + 0.7), oFlip, now);
+var bFlip = Math.cos(now / 8000) < 0 ? -1 : 1;
+drawPet(ctx, sprites.petBrown, 780 + 108 * Math.sin(now / 8000), 738 + 15 * Math.sin(now / 6100 + 1.3), bFlip, now);
+var sorted = sims.slice().sort(function(a, b){ return a.y - b.y; });
+sorted.forEach(function(s){
+var m = memberById(s.id);
+var sheet = sprites[CHAR_SHEETS[m.sprite]];
+drawMemberSprite(ctx, sheet, s.x / 100 * SCENE_W, s.y / 100 * SCENE_H, s.walking, s.pose, s.dir, now);
+var desk = DESKS[s.id];
+if (desk && s.poi === HOME_POI[s.id] && !s.walking && s.pose === "type"){
+ctx.drawImage(sprites[desk.img], desk.x * WORLD_SCALE, desk.y * WORLD_SCALE, 144 * WORLD_SCALE, 96 * WORLD_SCALE);
+}
+});
+var tl = tagLevels(worldW, worldH, now);
+var charDispH = CHAR_H * (worldW / SCENE_W);
+sims.forEach(function(s, idx){
+var el = tagEls[s.id];
+var info = tl.levels[s.id];
+var feetY = s.y / 100 * worldH;
+var stackTop = info ? (info.box.cy - tl.stackH / 2) : (feetY - charDispH - tl.stackH);
+stackTop = Math.max(2, Math.min(stackTop, worldH - tl.stackH - 2));
+var halfStack = info ? info.box.cw / 2 : 40;
+var leftPx = Math.max(halfStack + 2, Math.min(info ? info.box.cx : s.x / 100 * worldW, worldW - halfStack - 2));
+el.style.left = leftPx + "px";
+el.style.top = (stackTop + tl.bubbleH + 7) + "px";
+var bubEl = bubbleEls[s.id];
+var phrase = phraseFor(s, idx, now);
+if (bubbleText[s.id] !== phrase){
+bubbleText[s.id] = phrase;
+bubEl.textContent = phrase;
+bubEl.classList.remove("pop");
+void bubEl.offsetWidth;
+bubEl.classList.add("pop");
+}
+bubEl.style.left = leftPx + "px";
+bubEl.style.top = stackTop + "px";
+bubEl.classList.toggle("below", !!(info && info.level < 0));
+el.style.transform = "translate(-50%, 0)";
+el.classList.toggle("selected", s.id === selectedId);
+var hitEl = hitEls[s.id];
+if (hitEl){
+var charDispW = CHAR_W * (worldW / SCENE_W);
+hitEl.style.left = (s.x / 100 * worldW - charDispW / 2) + "px";
+hitEl.style.top = (feetY - charDispH) + "px";
+hitEl.style.width = charDispW + "px";
+hitEl.style.height = charDispH + "px";
+}
+var dot = miniDots[s.id];
+dot.style.left = s.x + "%";
+dot.style.top = s.y + "%";
+});
+}
+var rafId = 0, lastT = 0;
+function loop(t){
+var dt = Math.min(0.05, (t - lastT) / 1000 || 0.016);
+lastT = t;
+stepSim(t, dt);
+render(t);
+if (!paused) rafId = requestAnimationFrame(loop);
+}
+function startLoop(){
+cancelAnimationFrame(rafId);
+lastT = performance.now();
+rafId = requestAnimationFrame(loop);
+}
+function applyPausedUI(){
+btnPause.textContent = paused ? "움직임 재개" : "움직임 일시정지";
+btnPause.setAttribute("aria-pressed", paused ? "true" : "false");
+}
+btnPause.on("click", function(){
+paused = !paused;
+applyPausedUI();
+if (!paused) startLoop();
+else { cancelAnimationFrame(rafId); render(performance.now()); }
+});
+var selectedId = "pm";
+function selectMember(id, pan){
+if (drag.moved && performance.now() - drag.endAt < 300) return;
+selectedId = id;
+var m = memberById(id);
+$i("dAvatar").textContent = m.name.charAt(0);
+$i("dAvatar").style.background = m.color;
+$i("dName").textContent = m.name;
+$i("dRole").textContent = m.role;
+$i("dStatus").textContent = m.status;
+$i("dTask").textContent = m.task;
+$i("dOpinion").textContent = "“" + m.opinion + "”";
+var chips = $i("dChips");
+chips.innerHTML = "";
+m.focus.forEach(function(f){
+var c = $e("span");
+c.className = "chip";
+c.textContent = f;
+chips.ap(c);
+});
+var extra = $i("dExtra");
+extra.innerHTML = "";
+if (id === "claude"){
+var note = $e("p"); note.className = "d-note";
+note.innerHTML = "<b>실제 연결 안내 ·</b> 지금 이 페이지의 클로드 대화는 실제 클로드 API와 연결된 게 아니에요. 클로드 API를 연결하면 무제가 클로드에게 직접 딥다이브 과제를 맡기고, 결과를 교차 검증해 팀 기록에 반영하는 흐름이 실제로 돌아갑니다. 연결 전까지는 과제 패키지를 만들어 전달하는 방식으로 협업해요.";
+extra.ap(note);
+var qs = $e("div"); qs.className = "d-qs";
+(CHAT_SUGGEST.claude || []).forEach(function(q){
+var qb = $e("button"); qb.type = "button"; qb.textContent = q;
+qb.on("click", function(){ switchChat("claude"); sendChat(q); var cc2 = $i("chatCard"); if (cc2) cc2.scrollIntoView({behavior:"smooth", block:"nearest"}); });
+qs.ap(qb);
+});
+extra.ap(qs);
+}
+$a("#roster button, .org-card").forEach(function(b){
+b.setAttribute("aria-pressed", b.getAttribute("data-id") === id ? "true" : "false");
+});
+if (typeof switchChat === "function") switchChat(id);
+if (pan) {
+var cc = $i("chatCard");
+if (cc) setTimeout(function(){ cc.scrollIntoView({behavior:"smooth", block:"nearest"}); }, 350);
+}
+if (pan && viewMode === "zoom"){
+var s = simById(id);
+if (s) panTo(s.x / 100, s.y / 100);
+}
+if (paused) render(performance.now());
+}
+var roster = $i("roster");
+MEMBERS.forEach(function(m){
+var b = $e("button");
+b.type = "button";
+b.setAttribute("data-id", m.id);
+b.setAttribute("aria-pressed", m.id === "pm" ? "true" : "false");
+b.textContent = m.name;
+b.on("click", function(){ selectMember(m.id, true); });
+roster.ap(b);
+});
+var ORG = {
+pm:["한국·미국 리서치 아젠다 총괄, 최종 결론·확신도 확정","전종목 리포트 최종본 · 오늘의 결론"],
+kr:["국내 시황·섹터 흐름 조사","국내 시황·섹터 리포트"],
+us:["미국 금리·연준·AI 변수와 국내 연결 분석","미국 변수 정리"],
+quant:["전종목 스크리닝·실적 데이터베이스 구축","스크리닝 결과 · 실적 DB"],
+risk:["숫자 교차 검증, 반대 논리·리스크 판정","리스크 등급 · 반증 조건"],
+trader:["공시·뉴스 모니터링, 실적 일정 확인","주요 공시 로그"],
+reporter:["리포트 편집, 출처·사실/해석/전망 구분","발행 리포트"],
+secretary:["메일·레포 루틴과 일정 관리","아침 8시·오후 1시 알림"],
+claude:["기업 딥다이브·긴 문서 분석 (무제 검증)","딥다이브 초안"],
+watcher:["무제 포함 전 직원 일정·결과물·비용 점검","멈춘 작업 알림 · 문제 시 보고"],
+macro:["금리·환율·원자재·지정학 전담","거시 배경 정리"],
+ir:["컨콜·설명회·탐방 발언 맥락 확인","발언 맥락 메모"],
+designer:["리포트 차트·표 시각화와 가독성 개선","차트·표 디자인"],
+market:["장중 10분마다 지수·급등주 이유·섹터 변동 체크","10분 시황 보고"]
+};
+var orgGrid = $i("orgGrid");
+if (orgGrid) MEMBERS.forEach(function(m){
+var b = $e("button");
+b.type = "button"; b.className = "org-card"; b.setAttribute("data-id", m.id);
+b.setAttribute("aria-pressed", m.id === "pm" ? "true" : "false");
+b.setAttribute("aria-label", m.name + " " + m.role + " — 눌러서 대화 전환");
+var o = ORG[m.id] || ["",""];
+b.innerHTML = '<span class="org-top"><span class="org-ava"></span><span><span class="org-name"></span><br><span class="org-role"></span></span></span><p class="org-does"></p><p class="org-out"><b>산출물</b> · <span></span></p>';
+var ava = b.q(".org-ava"); ava.textContent = m.name.charAt(0); ava.style.background = m.color;
+b.q(".org-name").textContent = m.name;
+b.q(".org-role").textContent = m.role;
+b.q(".org-does").textContent = o[0];
+b.q(".org-out span").textContent = o[1];
+b.on("click", function(){ selectMember(m.id, true); });
+orgGrid.ap(b);
+});
+var CHAT_SUGGEST = {
+pm:["12/11 급락 핵심 결론은?","다음 주 가장 중요한 촉매는?","팀 전체 확신도는 어느 정도야?"],
+kr:["12월에 강했던 섹터는?","반도체 섹터 왜 약했어?","철강이 오른 이유는?"],
+us:["미국 변수가 급락에 미친 영향은?","브로드컴 실적은 어떤 신호야?","연준 금리 경로는 어때?"],
+quant:["전종목 스크리닝 결과 알려줘","상승·하락 종목 수는?","상한가·급등 종목은 뭐였어?"],
+risk:["지금 리스크는 어느 정도야?","메자닌 최근 공시는?","판단을 바꿀 조건은?"],
+trader:["12/11 주요 공시는 뭐야?","IPO 청약 임박한 건 뭐야?","삼성전자 인수 건 자세히 알려줘"],
+reporter:["사실과 해석은 어떻게 나눴어?","리포트 출처는 어디야?","이 리포트 읽는 법 알려줘"],
+secretary:["오늘 할 일 알려줘","등록한 할 일 알려줘","레포는 언제까지야?"],
+claude:["삼성전자 딥다이브 맡아줄 수 있어?","무제랑 어떻게 협업해?","실제로 연결된 거야?"],
+watcher:["지금 다 일하고 있어?","멈춘 작업 있어?","클로드 비용은 괜찮아?"],
+macro:["금리·환율 지금 어때?","원자재 변수는?","지정학 리스크는?"],
+ir:["락업 해제 임박한 건?","컨콜에서 뭘 봐야 해?","경영진 발언 믿어도 돼?"],
+designer:["차트는 어떻게 다듬어?","표가 읽기 어려우면?","리포트 디자인 기준은?"],
+market:["지금 시장 어때?","급등주 왜 올라?","섹터 변동 알려줘"]
+};
+var CHAT_GREET = {
+pm:"안녕하세요, 무제예요. 총괄 입장에서 12/11 전종목 리포트의 결론, 확신도, 다음 촉매까지 정리해 드릴게요. 뭐부터 볼까요?",
+kr:"안녕하세요, 한지우예요. 한국 시황이랑 섹터가 제 담당이에요. 철강·건설 강세, 반도체 약세처럼 12월 누적 흐름을 숫자로 설명해 드릴게요.",
+us:"안녕하세요, 윤서아예요. 미국 금리, 연준, AI 인프라 이슈가 한국장에 어떻게 연결됐는지 풀어드릴게요.",
+quant:"안녕하세요, 서도윤이에요. 저는 숫자부터 봐요. 2,452종목 전수 스크리닝 결과, 시장 폭, 극단값을 물어보세요.",
+risk:"안녕하세요, 강민재예요. 저는 좋은 얘기보다 반대 논리부터 챙깁니다. 리스크가 뭔지, 어떤 조건에서 판단이 바뀌는지 물어보세요.",
+trader:"안녕하세요, 이하린이에요. 공시랑 뉴스는 확인된 것만 말씀드려요. 삼성전자 인수, 에쓰오일 계약 같은 12/11 공시를 정리해 드릴게요.",
+reporter:"안녕하세요, 정다은이에요. 리포트를 편집한 사람이라, 사실·해석·전망을 어떻게 나눴는지, 출처가 뭔지 가장 잘 설명할 수 있어요.",
+secretary:"안녕하세요, 김서연이에요. 루틴 업무와 일정을 챙기는 비서예요. 메일과 매 영업일 오후 2시 레포를 붙잡고 아침 8시·오후 1시에 알려드릴게요.",
+claude:"안녕하세요, 클로드예요. 소회의실 B 자문석에서 기업 딥다이브와 긴 분석을 맡고, 결과는 무제가 교차 검증해요. 다만 이 대화는 실제 클로드 API와 연결된 건 아니에요.",
+watcher:"안녕하세요, 도현우예요. 무제 포함 전 직원이 일정대로 일하는지 감시해요. 회의·리포트·확인 작업, 결과물 적재, 클로드 비용 한도를 점검하며 순찰하고, 문제가 있을 때만 보고해요.",
+macro:"안녕하세요, 백승호예요. 금리·환율·원자재·지정학이 주식에 번지는 흐름을 전담해요. 큰 흐름부터 같이 봐요.",
+ir:"안녕하세요, 노채원이에요. 컨콜·설명회·탐방에서 나온 경영진 발언의 맥락을 챙겨요. 공시 숫자 뒤 배경이 궁금하면 물어보세요.",
+designer:"안녕하세요, 유하준이에요. 리포트 차트와 표를 한눈에 읽히게 다듬는 디자이너예요.",
+market:"안녕하세요, 문태양이에요. 시장 모니터링 전담으로, 장중 10분마다 지수 흐름과 급등주가 오르는 이유, 섹터 변동을 체크해 보고해요. 지금 시장이 어떤지, 급등주 왜 오르는지 물어보세요."
+};
+var chatHistories = {};
+var chatId = "pm";
+MEMBERS.forEach(function(m){ chatHistories[m.id]=[{who:"bot",text:CHAT_GREET[m.id]}]; });
+function hasAny(q, words){ for(var i=0;i<words.length;i++) if(q.indexOf(words[i])>=0) return true; return false; }
+var TASKS=[], LASTQ={};
+var TOPICS=[
+["반도체|삼성전자|하이닉스|마이크론|메모리|hbm","kr","12/11 삼성전자 -5.89%, SK하이닉스 -8.12%로 외국인 매도가 대형 반도체에 집중됐고 12월 누적 반도체는 -9.05%였어요. 다만 미국 반도체지수가 +4.24% 반등해 펀더멘털 붕괴로 단정하긴 어려워요. 12/17 마이크론 실적이 다음 확인 포인트예요.","산출물 리포트"],
+["섹터|업종|철강|건설|방송통신|경기소비재|증권|방산|전력기기|조선|바이오|이차전지|2차전지|자동차|현대차|금융|보험|엔터","kr","12월 누적(12/11까지) 강세는 철강 +8.16%, 방송통신 +5.03%, 건설 +4.23%, 기계장비 +3.76%였어요. 약세는 경기소비재 -12.31%, 반도체 -9.05%, 증권 -5.41%였고요. 철강은 원가 완화·저PBR 재평가, 건설·기계는 데이터센터·인프라 수주 기대가 이유였어요.","산출물 리포트"],
+["급등|상한가|튀는|오르는|강한종목|인텔리빅스|이스트에이드|급등주","market","급등주는 공시·확정 보도·거래대금과 수급이 붙었는지 나눠 보고, 확인 안 된 이유는 확인 중으로 구분해요. 12/11 기록에선 상한가가 인텔리빅스·이스트에이드였어요. 종목명을 주시면 재료부터 확인해 드릴게요.","대시보드 시장 스캐너 카드"],
+["스크리닝|전종목|상승종목|하락종목|신고가|신저가|시장폭|2452|상승개수|하락개수","quant","보통주 2,452종목 스크리닝에서 상승 411, 하락 1,966, 보합 75였어요. 하락이 상승의 약 4.8배라 대형주만의 하락이 아니었고, 신고가 10·신저가 40이었어요.","산출물 리포트"],
+["코스피|코스닥|지수|시황|장어때|시장어때|왜빠|왜떨어|왜내려|급락|하락장이유","market","페이지 기준 최신 확정 기록은 12/11 마감이에요. 코스피 5,064.32(-5.36%), 코스닥 707.88(-3.53%), 외국인은 코스피에서 약 2조 6,909억 원을 순매도했어요. 팀 결론은 실적 악화가 아니라 수급 충격 — AI 자금조달 우려, 외국인 반도체 집중 매도, 미국 긴축 부담이 겹친 거예요. 실시간 시세는 아니에요.","오늘의 결론"],
+["외국인|기관|수급|순매도|순매수|프로그램","kr","12/11 외국인은 코스피에서 약 2조 6,909억 원을 순매도했는데 반도체를 팔면서도 한화에어로스페이스·효성중공업 같은 방산·전력기기는 샀어요. 기관은 HD현대일렉트릭·현대차를 담았고요. 전면 이탈이라기보다 비중 교체 성격이 섞여 있어요.","산출물 리포트"],
+["공시|인수|모덱서스|에쓰오일|한미반도체|자사주|dart|뉴스|속보|기사|텔레그램|소식","trader","12/11 주요 공시는 삼성전자 모덱서스 인수 약 19조200억 원, 에쓰오일 아람코 장기 공급계약, 한미반도체 자사주 취득 신탁 200억 원이에요. 새 소식은 출처·날짜를 주시면 공시인지 보도인지 나눠 확인해 드릴게요.","대시보드 뉴스 크롤링 카드"],
+["실적|어닝|영업이익|매출|순이익|eps|분기|가이던스|데이터베이스|실적db","quant","실적 DB는 2,662종목 × 11개 분기 구조에 2025Q3~2026Q3 5개 분기의 매출·영업이익·순이익·EPS를 채웠어요. 종목 검색에서 분기 수치를 바로 볼 수 있고, 앞일 촉매로는 오라클·마이크론 실적이 남아 있어요.","산출물 종목 검색"],
+["미국|연준|오라클|브로드컴|ppi|나스닥|ai인프라","us","미국 쪽에선 연준 긴축 부담과 AI 인프라 자금조달 우려가 급락 재료였어요. 반대 신호도 있어요 — 브로드컴 실적은 AI 수요가 꺾이지 않았다는 쪽이고 미국 반도체지수는 +4.24% 반등했어요. 다음 촉매는 오라클 실적, 미국 PPI, 12/17 마이크론 실적, 일본은행 결정 순서예요.","오늘의 결론"],
+["금리|채권|환율|달러|원화|원달러|유가|원자재|지정학|관세|중국|대만|일본은행|엔화","macro","거시 변수는 순서로 봐요. 금리가 빠르게 오르면 밸류에이션이 먼저 눌리고, 달러가 강하면 외국인 매도가 이어지기 쉬워요. 페이지 기록상 원·달러 환율은 1,327.7원이었고, 환율 안정이 외국인 매도 소진 판단의 선행 조건이에요. 실시간 환율·금리는 아니에요.","오늘의 결론"],
+["리스크|위험|반등|5000|과열|테마|로봇|판단바꿀|손절|조심","risk","단기 리스크는 높음, 확신도는 중간으로 봤어요. 외국인 매도가 소진됐다고 보기엔 이르고 로봇·테마는 재료 확인 전 과열을 경계해야 해요. 외국인 반도체 순매도가 조 단위로 이어지거나 코스피 5,000선이 종가로 무너지면 약세 강화로 판단을 바꿔요.","오늘의 결론"],
+["확률|예측|갭업|상승마감|성적표|채점","pm","기록해 둔 핵심 확률은 월요일 갭업 출발 65%, 상승 마감 58%, 외국인 순매수 전환 42%, 코스피 5,000선 하회 마감 12%예요. 결과는 금요일 주간 성적표에서 채점해요.","오늘의 결론·주간 성적표"],
+["촉매|다음주|뭘봐|확인포인트|다음확인","pm","다음 확인 순서는 오라클 실적, 미국 PPI, 12/17 마이크론 실적, 일본은행 금리 결정이에요. 국내에선 외국인 반도체 매도 완화와 코스피 5,000선 유지를 같이 봐요.","오늘의 결론"],
+["ipo|청약|공모|상장예정|제논|엠디에스","trader","임박 청약은 제논 12/14~15 공모가 8,000원·삼성증권, 엠디에스코리아 12/14~15 공모가 11,500원·미래에셋증권이고 엠디에스코리아는 12/23 상장 예정이에요.","대시보드 IPO 캘린더 카드"],
+["락업|보호예수|post-ipo|postipo|신규상장|메리츠스팩|티엠씨","ir","임박 락업 해제는 12/15 메리츠스팩1호·티엠씨예요. 해제 물량이 실제 매도로 이어지는지는 상장 후 흐름을 원본 대시보드 Post-IPO에서 추적해요.","대시보드 Post-IPO 카드"],
+["메자닌|전환사채|신주인수권|큐리언트|알엔티엑스|cb|bw","risk","메자닌 최근 공시는 12/11 큐리언트 CB 5·6회 40억·65억, 알엔티엑스 CB 7회 200억이에요. 발행 규모만이 아니라 전환가·만기·희석 가능성을 같이 검증해요.","대시보드 메자닌 카드"],
+["대시보드|대쉬보드|산출물|보관함|어디서봐|카드어디","pm","위쪽 사무실에서 방을 누르거나 아래 버튼으로 대시보드에 바로 갈 수 있어요. IPO·Post-IPO·메자닌 임박 항목은 대시보드 카드에, 리포트는 산출물 보관함에 날짜순으로 쌓여 있어요.","대시보드·산출물"],
+["리포트|출처|사실|해석|확신도|근거","reporter","리포트는 사실·해석·전망을 나눠 썼어요. 사실은 지수·수급·공시 숫자, 해석은 수급 충격 같은 이유, 전망은 마이크론 실적 이후 반등 같은 앞일 이야기예요. 핵심 결론 확신도는 높음, 반등 시점은 중간이고 출처는 리포트 하단에 붙여뒀어요.","산출물 보관함"],
+["회의|회의록|결론|오늘의결론","pm","최신 결론은 반도체 반등 출발 재료는 우세하지만 추세 전환은 아직 미확인, 리스크 등급은 높음이에요. 중요한 회의만 알림 센터에 올리고 평범한 정기 회의는 회의록으로 남겨요.","오늘의 결론·알림 센터"],
+["루틴|레포|메일|아침8시|오후1시|2시까지|오늘할일|할일알려|등록한할일","secretary","","대시보드 할 일 카드"],
+["밸류|per|pbr|저평가|고평가|배당|주주환원","quant","종목별 밸류에이션은 과거 평균 대비 위치와 실적 추정 변화를 같이 봐야 해요. 리포트에선 철강의 저PBR 재평가를 강세 이유로 꼽았어요. 종목명을 주시면 산출물 종목 검색의 분기 실적부터 대조해 드릴게요.","산출물 종목 검색"],
+["사도|매수|매도|추천|투자해도|목표주가|얼마나사","pm","그건 제가 정해드릴 수 없어요. 이 팀은 실제 주문 없이 조사만 하고 리포트도 투자 권유가 아니에요. 대신 왜 오르고 내렸는지, 리스크와 판단을 바꿀 조건은 근거랑 같이 설명해 드릴게요.","오늘의 결론"],
+["클로드|claude|딥다이브|협업","claude","협업 방식은 무제가 과제 패키지를 만들면 클로드가 기업 딥다이브·긴 분석 같은 세부 작업을 맡고, 무제가 숫자 원본 대조·출처 등급·반대 논리를 교차 검증해 통과한 것만 팀 기록에 반영하는 구조예요. 이 대화는 실제 클로드 API 연결이 아니에요.","클로드 협업 운영 문서"],
+["비용|한도|50달러|api비용","watcher","클로드 비용은 월 50달러 한도로 점검해요. 40달러에 닿으면 먼저 알리고 50달러가 되면 호출을 멈추고 보고해요.","알림 센터"],
+["멈춘|점검|순찰|다일하|작업상태|누락|일하고있","watcher","지금 순찰하면서 1시간 확인, 2시간 회의, 일일 리포트, 결과물이 보관함·구글 드라이브에 쌓였는지, 클로드 비용 한도를 점검해요. 문제가 있을 때만 보고하니 조용하면 일정대로 돌고 있다는 뜻이에요.","알림 센터"],
+["컨콜|설명회|경영진|탐방|발언","ir","컨콜에서는 숫자보다 경영진 표현의 변화를 봐요. 지난 분기와 답이 어떻게 달라졌는지, 가이던스가 강해졌는지 약해졌는지가 핵심이고 발언은 다음 분기 숫자로 대조해요.","대시보드 Post-IPO 카드"],
+["차트|그래프|디자인|가독성|시각화|표읽기","designer","차트와 표는 결론이 먼저 보이게 다듬어요. 축 범위를 속이지 않고 핵심 숫자에만 강조를 주며, 열을 줄이고 단위를 통일해 설명 없이도 결론이 읽히게 해요.","산출물 리포트"],
+["종목검색|종목찾|종목코드|005930","quant","종목명이나 코드를 산출물 안 종목 검색에 넣으면 실적 DB 커버리지와 분기 수치를 볼 수 있어요.","산출물 종목 검색"]
+];
+function routineAnswer(){
+var base="영업일 루틴은 메일 하는 것과 매 영업일 오후 2시까지 레포 돌리기예요. 아침 8시에 오늘 할 일을 정리해 알려드리고 점심 후 오후 1시에 한 번 더 챙겨드릴게요.";
+if(TASKS.length) base+="\n\n등록된 할 일: "+TASKS.join(" · ");
+return base;
+}
+function extractTask(raw){
+var t=raw.replace(/^\s*(나|저|야)\s+/,"").trim();
+var m=t.match(/^(.+?)(들어야|해야|봐야|가야|써야|내야|받아야)/);
+if(m){ var v={"들어야":" 듣기","해야":" 하기","봐야":" 보기","가야":" 가기","써야":" 쓰기","내야":" 내기","받아야":" 받기"}[m[2]]; return (m[1].replace(/(대시보드|대쉬보드)에?\s*(할일|할 일)?\s*$/,"").trim()+v).trim(); }
+return t.replace(/(대시보드|대쉬보드)에/g,"").replace(/(할일|할 일)(로|에)?/g,"").replace(/(등록|추가|메모)(해줘|해|해주세요|해라)?/g,"").replace(/(넣어줘|적어줘|챙겨줘|잊지마|잊지 마)/g,"").replace(/\s+/g," ").trim();
+}
+function registerTask(mid,raw){
+var task=extractTask(raw);
+if(!task||task.length<2) return "어떤 할 일을 등록할까요? 내용을 한 줄로 알려주시면 바로 적어둘게요. 예: 컴플라이언스 교육 들어야 하니까 등록해줘";
+if(TASKS.indexOf(task)<0) TASKS.push(task);
+var card=null,cards=$a(".jn-card");
+cards.forEach(function(c){ if(!card&&c.dataset.staff===mid&&!c.classList.contains("folded")) card=c; });
+if(mid==="secretary"||!card) cards.forEach(function(c){ if(c.dataset.name==="할 일") card=c; });
+var cardName="할 일";
+if(card){ cardName=card.dataset.name; var p=card.q("p"); if(p&&p.textContent.indexOf(task)<0) p.textContent+="\n• 등록: "+task; }
+if(mid==="secretary") return "등록했어요. 대시보드 할 일 카드에 '"+task+"' 적어뒀어요. 아침 8시와 오후 1시 루틴 때 같이 챙길게요.";
+return "등록했어요. 제 담당 '"+cardName+"' 카드에 '"+task+"' 적어뒀어요. 일정·루틴으로 챙기는 건 김서연 탭에서도 등록할 수 있어요.";
+}
+function generateReply(mid, raw){
+var q=(raw||"").toLowerCase().replace(/[\s?!.~]/g,"");
+var m=memberById(mid);
+if(!q) return "궁금한 걸 한 줄로 적어주세요. 예를 들면 섹터, 급등주, 공시, 실적, 미국 금리, IPO 일정처럼요.";
+if(hasAny(q,["등록해","등록해줘","추가해줘","넣어줘","적어줘","메모해줘","잊지마","챙겨줘","해야하니까","들어야하니까","해야해","들어야해"])&&!hasAny(q,["등록한할일","등록된할일"])) return registerTask(mid,raw);
+if(hasAny(q,["안녕","하이","hello","누구","자기소개","경력","몇년","담당뭐","뭐하는"])) return "저는 "+m.name+"이고, "+m.role+"예요. 지금 맡은 건 이거예요 — "+m.task+" 추천 질문을 눌러도 되고 키워드만 적어주셔도 돼요.";
+if(hasAny(q,["고마","감사","수고"])) return "천만에요. 더 궁금한 거 있으면 담당 범위 안에서 근거와 날짜를 붙여 답할게요.";
+if(hasAny(q,["잘가","바이","끝낼게"])) return "네, 필요할 때 다시 불러주세요. 중요한 변화가 있으면 알림 센터에도 올려둘게요.";
+for(var i=0;i<MEMBERS.length;i++){ var o=MEMBERS[i]; if(o.id===mid&&q.indexOf(o.name)>=0&&hasAny(q,["불러","있어","어디"])) return "저 여기 있어요. "+m.task+" 궁금한 걸 적어주세요."; if(o.id!==mid&&q.indexOf(o.name)>=0&&hasAny(q,["불러","물어","담당","연결","바꿔","한테"])) return o.name+" 담당이 맞아요. 위 직원 탭에서 "+o.name+"을(를) 누르면 그 직원과 바로 대화할 수 있어요. 제가 아는 범위면 여기서도 먼저 답해 드릴게요."; }
+if(q.length<=7&&hasAny(q,["왜","자세히","더알려","그래서","그러면","어떻게","언제","뭐야"])&&LASTQ[mid]!=null){
+var lt=TOPICS[LASTQ[mid]];
+return "조금 더 풀면, 핵심은 방금 말씀드린 숫자와 날짜예요. 판단이 바뀌는 조건과 다음 촉매를 같이 봐야 하고, 원문 근거는 "+lt[3]+"에서 확인할 수 있어요. 더 파고들고 싶으면 "+memberById(lt[1]).name+" 탭이 가장 정확해요.";
+}
+var hits=[];
+TOPICS.forEach(function(t,idx){
+var score=0; t[0].split("|").forEach(function(k){ if(q.indexOf(k)>=0) score+=k.length; });
+if(score) hits.push([score,idx]);
+});
+hits.sort(function(a,b){return b[0]-a[0];});
+if(hits.length){
+var picked=hits.slice(0,2), parts=[];
+picked.forEach(function(h){
+var t=TOPICS[h[1]];
+parts.push(t[1]==="secretary"?routineAnswer():t[2]);
+});
+LASTQ[mid]=picked[0][1];
+var prefix={pm:"총괄해서 말씀드리면, ",kr:"한국 쪽으로 보면, ",us:"미국 변수 기준으로 보면, ",quant:"숫자로 말씀드리면, ",risk:"검증 관점에선 조심해서 말씀드릴게요. ",trader:"확인된 공시·뉴스 기준으로 말씀드리면, ",reporter:"리포트에 쓴 내용을 기준으로 풀면, ",secretary:"",claude:"딥다이브 관점에서 보면, ",watcher:"점검 기준으로 말씀드리면, ",macro:"거시 흐름으로 보면, ",ir:"기업 쪽 맥락으로 보면, ",designer:"보이는 방식 기준으로 보면, ",market:"시장 모니터링 기준으로 보면, "}[mid]||"";
+var owner=TOPICS[picked[0][1]][1], guide="";
+if(owner!==mid) guide="\n\n더 깊게는 "+memberById(owner).name+" 탭이나 "+TOPICS[picked[0][1]][3]+"에서 확인하세요.";
+if(mid==="claude") guide+="\n\n다만 이건 페이지 정보로 답한 거고 실제 클로드 분석은 API 연결 후 무제가 과제를 맡길 때 수행돼요.";
+return prefix+parts.join("\n\n")+guide;
+}
+if(hasAny(q,["오늘","지금","현재","어때"])) return "솔직히 실시간 시세는 이 페이지에 없어요. 페이지 기준 최신 확정 기록은 12/11 리포트와 12/13 오늘의 결론이고, 임박 항목은 대시보드 IPO·Post-IPO·메자닌 카드에 적어뒀어요. 섹터·급등·공시·실적 중 하나로 물어보시면 바로 정리해 드릴게요.";
+var ex=(CHAT_SUGGEST[mid]||CHAT_SUGGEST.pm).join(" / ");
+return "그건 제가 확인한 페이지 정보로는 솔직히 모르겠어요. 지어내지 않을게요. 제 담당에선 이렇게 물어보시면 바로 답할 수 있어요 — "+ex+". 다른 주제면 산출물·대시보드에서 찾거나 담당 직원 탭으로 바꿔 물어보세요.";
+}
+var chatLogEl = $i("chatLog");
+var chatTabsEl = $i("chatTabs");
+var chatSuggestEl = $i("chatSuggest");
+var chatForm = $i("chatForm");
+var chatInput = $i("chatInput");
+MEMBERS.forEach(function(m){
+var b=$e("button"); b.type="button"; b.setAttribute("data-chat-id",m.id);
+b.innerHTML='<span class="cdot"></span>'; b.q(".cdot").style.background=m.color;
+b.ap(document.createTextNode(m.name));
+b.on("click",function(){ selectMember(m.id, false); });
+chatTabsEl.ap(b);
+});
+function renderChat(){
+var m=memberById(chatId);
+$i("cAvatar").textContent=m.name.charAt(0);
+$i("cAvatar").style.background=m.color;
+$i("cName").textContent=m.name;
+$i("cRole").textContent=m.role;
+$i("cStatus").textContent=m.status;
+chatTabsEl.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-chat-id")===chatId?"true":"false"); });
+chatLogEl.innerHTML="";
+chatHistories[chatId].forEach(function(msg){
+var wrap=$e("div"); wrap.className="msg "+(msg.who==="user"?"user":"bot");
+if(msg.who==="bot"){ var av=$e("div"); av.className="mav"; av.style.background=m.color; av.textContent=m.name.charAt(0); wrap.ap(av); }
+var bub=$e("div"); bub.className="bub"; bub.textContent=msg.text; wrap.ap(bub);
+chatLogEl.ap(wrap);
+});
+chatLogEl.scrollTop=chatLogEl.scrollHeight;
+chatSuggestEl.innerHTML="";
+(CHAT_SUGGEST[chatId]||[]).forEach(function(s){
+var sb=$e("button"); sb.type="button"; sb.textContent=s;
+sb.on("click",function(){ sendChat(s); });
+chatSuggestEl.ap(sb);
+});
+}
+function switchChat(id){ chatId=id; renderChat(); }
+function sendChat(text){
+var t=(text||"").trim(); if(!t) return;
+chatHistories[chatId].push({who:"user",text:t});
+renderChat();
+var mid=chatId;
+setTimeout(function(){
+chatHistories[mid].push({who:"bot",text:generateReply(mid,t)});
+if(chatId===mid) renderChat(); else {   }
+}, 280);
+}
+chatForm.on("submit",function(e){ e.preventDefault(); var v=chatInput.value; chatInput.value=""; chatInput.style.height="auto"; sendChat(v); chatInput.focus(); });
+chatInput.on("keydown",function(e){ if(e.key==="Enter" && !e.shiftKey){ e.preventDefault(); chatForm.requestSubmit(); } });
+chatInput.on("input",function(){ chatInput.style.height="auto"; chatInput.style.height=Math.min(110, chatInput.scrollHeight)+"px"; });
+renderChat();
+var STOCK_DB=[
+["삼성전자","005930",0,"반도체","반도체|메모리|갤럭시",1,[20241,[719156,66106,67547],[740684,104439,98413],[791000,91834,101000],[757883,64927,77545],[791405,66853,82229],[745663,46814,51164],[860617,121661,122257]],[[1,"공시·수급"],[0,"반도체 이슈"]]],
+["SK하이닉스","000660",0,"반도체","하이닉스|반도체|메모리|HBM",1,[20241,[124292,28860,19173],[164233,54685,41200],[175731,70300,57534],[197670,80828,80065],[176391,74405,81082],[222320,92129,69962],[244489,113834,125975]],[[1,"반도체 매도 집중"],[0,"반도체 이슈"]]],
+["KB금융","105560",0,"금융","은행|금융|배당","금융주 — 순이익(지배주주) 중심 표시",[20241,[,,10491],[,,17324],[,,16145],[,,6822],[,,17023],[,,17385],[,,16516]],[[0,"금융·보험"],[1]]],
+["현대차","005380",0,"자동차","자동차|현대자동차",1,[20251,[442407,36336,30546],[482867,36016,32533],[467214,25373,24300]],[[0,"자동차"],[1,"기관 매수 집중"]]],
+["기아","000270",0,"자동차","자동차",1,[20251,[280175,30086,26026],[297718,21351,18000],[286861,14623,12000]],[[0,"자동차"]]],
+["NAVER","035420",0,"인터넷","네이버|인터넷|플랫폼",1,[20251,[27869,5053,4237],[29151,5216,4970],[31381,5706,5600]],[[0,"인터넷·게임·유통"]]],
+["카카오","035720",0,"인터넷","인터넷|플랫폼",1,[20252,[19513,1859,],[20866,2080,]],[[0,"인터넷·게임·유통"]]],
+["LG에너지솔루션","373220",0,"2차전지","배터리|2차전지|ESS",1,[20251,[62650,3747,],[55654,4922,],[56999,6013,]],[[0,"2차전지"]]],
+["삼성SDI","006400",0,"2차전지","배터리|2차전지",1,[20251,[31768,-4346,],[31073,-6671,],[30518,-5913,]],[[0,"2차전지"]]],
+["한화에어로스페이스","012450",0,"방산","방산|우주",1,[20251,[53093,5607,],[63735,8644,],[64865,8564,]],[[1,"외국인 매수 집중"],[0,"조선·방산"]]],
+["삼성바이오로직스","207940",0,"바이오","바이오",0,0,[[0,"바이오"]]],
+["셀트리온","068270",0,"바이오","바이오",0,0,[[0,"바이오"]]],
+["POSCO홀딩스","005490",0,"철강","포스코|철강",0,0,[[0,"철강"],[1,"12월 누적 섹터"]]],
+["현대제철","004020",0,"철강","철강",0,0,[[0,"철강"]]],
+["삼성물산","028260",0,"건설·상사","건설",0,0,[[0,"건설"]]],
+["현대건설","000720",0,"건설","건설",0,0,[[0,"건설"]]],
+["신한지주","055550",0,"금융","은행|금융|배당",0,0,[[0,"금융·보험"]]],
+["하나금융지주","086790",0,"금융","은행|금융|배당",0,0,[[0,"금융·보험"]]],
+["우리금융지주","316140",0,"금융","은행|금융|배당",0,0,[[0,"금융·보험"]]],
+["메리츠금융지주","138040",0,"금융","금융|보험",0,0,[[0,"금융·보험"]]],
+["삼성생명","032830",0,"보험","보험|금융|배당",0,0,[[0,"금융·보험"]]],
+["LG화학","051910",0,"화학","화학|배터리",0,0,[[1]]],
+["현대모비스","012330",0,"자동차부품","자동차",0,0,[[0,"자동차"]]],
+["두산에너빌리티","034020",0,"전력기기·원전","원전|전력",0,0,[[0,"전력기기·원전"]]],
+["HD현대일렉트릭","267260",0,"전력기기","전력|변압기",0,0,[[0,"전력기기·원전"],[1,"기관 매수 집중"]]],
+["효성중공업","298040",0,"전력기기","전력|변압기",0,0,[[0,"전력기기·원전"],[1,"외국인 매수 집중"]]],
+["LS ELECTRIC","010120",0,"전력기기","전력|LS일렉트릭",0,0,[[0,"전력기기·원전"]]],
+["한화오션","042660",0,"조선","조선|방산",0,0,[[0,"조선·방산"]]],
+["HD한국조선해양","009540",0,"조선","조선",0,0,[[0,"조선·방산"]]],
+["현대로템","064350",0,"방산","방산|철도",0,0,[[0,"조선·방산"]]],
+["LIG넥스원","079550",0,"방산","방산",0,0,[[0,"조선·방산"]]],
+["한국항공우주","047810",0,"우주·방산","우주|방산",0,0,[[0,"로봇·우주"]]],
+["레인보우로보틱스","277810",1,"로봇","로봇",0,0,[[0,"로봇·우주"]]],
+["하이브","352820",0,"엔터","엔터|BTS",0,0,[[0,"엔터"]]],
+["에스엠","041510",1,"엔터","엔터|SM",0,0,[[0,"엔터"]]],
+["JYP Ent.","035900",1,"엔터","엔터|JYP",0,0,[[0,"엔터"]]],
+["크래프톤","259960",0,"게임","게임|배틀그라운드",0,0,[[0,"인터넷·게임·유통"]]],
+["삼양식품","003230",0,"음식료","식품|라면",0,0,[[0,"음식료"]]],
+["오리온","271560",0,"음식료","식품",0,0,[[0,"음식료"]]],
+["에코프로비엠","247540",1,"2차전지","배터리|2차전지",0,0,[[0,"2차전지"]]],
+["에코프로","086520",1,"2차전지","배터리|2차전지",0,0,[[0,"2차전지"]]],
+["알테오젠","196170",1,"바이오","바이오",0,0,[[0,"바이오"]]],
+["HLB","028300",1,"바이오","바이오",0,0,[[0,"바이오"]]],
+["한미반도체","042700",0,"반도체 장비","반도체|장비|HBM",0,0,[[1,"자사주 공시"]]],
+["에쓰오일","010950",0,"정유","S-Oil|정유|아람코",0,0,[[1,"공급계약 공시"]]],
+["제주항공","089590",0,"항공","항공",0,0,[[1,"신고가"]]],
+["SK텔레콤","017670",0,"통신","통신|방송통신",0,0,[[1,"12월 누적 섹터"]]],
+["LG전자","066570",0,"가전·전자","가전",0,0,[[1]]]
+].map(function(r){
+var q=null;
+if(r[6]){q=[];var c=r[6][0];for(var i=1;i<r[6].length;i++){var y=Math.floor(c/10),n=c%10;q.push([y+"Q"+n,r[6][i][0],r[6][i][1],r[6][i][2]]);n++;if(n>4){n=1;y++;}c=y*10+n;}}
+return{name:r[0],code:r[1],market:r[2]?"코스닥":"코스피",sector:r[3],kw:r[4].split("|"),basis:r[5]===1?"연결 기준":(r[5]||undefined),q:q,links:r[7].map(function(l){var t=l[0]?"전종목 리포트":"시황·섹터 리포트";return[t+(l[1]?" — "+l[1]:""),l[0]?"#report-20261211":"#report-20261213"];})};
+});
+var stockForm = $i("stockSearchForm");
+var stockInput = $i("stockSearchInput");
+var stockResults = $i("stockSearchResults");
+function fmtEok(n){ return n === null || n === undefined ? "—" : n.toLocaleString("ko-KR"); }
+function renderStockCard(s){
+var card = $e("article"); card.className = "stock-card";
+var top = $e("div"); top.className = "stock-card-top";
+var b = $e("b"); b.textContent = s.name; top.ap(b);
+var code = $e("span"); code.className = "stock-code"; code.textContent = s.code; top.ap(code);
+var mkt = $e("span"); mkt.className = "stock-mkt"; mkt.textContent = s.market; top.ap(mkt);
+var sec = $e("span"); sec.className = "stock-sector"; sec.textContent = s.sector; top.ap(sec);
+card.ap(top);
+var cov = $e("p"); cov.className = "stock-cov";
+cov.innerHTML = "DB 커버리지 — 구조 <strong>2024Q1~2026Q3 · 11개 분기</strong> · 실적 채움 <strong>2025Q3~2026Q3 (5개 분기)</strong> · 2024Q1~2025Q2는 연간·누적만 확보";
+card.ap(cov);
+if (s.q && s.q.length){
+var wrap = $e("div"); wrap.className = "earn-scroll";
+var t = $e("table"); t.className = "earn";
+t.innerHTML = "<thead><tr><th>분기</th><th>매출액</th><th>영업이익</th><th>순이익</th></tr></thead>";
+var tb = $e("tbody");
+s.q.forEach(function(row){
+var tr = $e("tr");
+tr.innerHTML = "<td class='q'></td><td></td><td></td><td></td>";
+tr.children[0].textContent = row[0];
+tr.children[1].textContent = fmtEok(row[1]);
+tr.children[2].textContent = fmtEok(row[2]);
+tr.children[3].textContent = fmtEok(row[3]);
+tb.ap(tr);
+});
+t.ap(tb); wrap.ap(t); card.ap(wrap);
+var unit = $e("p"); unit.className = "stock-src";
+unit.textContent = "단위: 억 원 · " + (s.basis || "연결 기준") + " · 페이지 내장 DB 발췌본 기준이며, 대표 종목은 공시·출처 대조 검증을 마쳤습니다. 출처: FnGuide · 네이버 금융.";
+card.ap(unit);
+} else {
+var noNum = $e("p"); noNum.className = "stock-src";
+noNum.textContent = "이 종목의 분기별 상세 수치는 원본 DB 파일에 들어 있고, 이 페이지 발췌본에는 검증이 끝난 대표 종목의 수치만 실었습니다. 커버리지와 관련 리포트는 아래에서 확인할 수 있습니다.";
+card.ap(noNum);
+}
+if (s.links && s.links.length){
+var lw = $e("div"); lw.className = "stock-links";
+s.links.forEach(function(pair){
+var a = $e("a"); a.href = pair[1]; a.textContent = pair[0]; lw.ap(a);
+});
+card.ap(lw);
+}
+return card;
+}
+function runStockSearch(raw){
+var q = (raw || "").trim().toLowerCase().replace(/\s+/g, "");
+stockResults.innerHTML = "";
+if (!q){
+var e0 = $e("div"); e0.className = "search-empty";
+e0.textContent = "종목명이나 종목코드를 입력해 주세요. 예: 삼성전자, 005930, 하이닉스.";
+stockResults.ap(e0); return;
+}
+var hits = STOCK_DB.filter(function(s){
+if (s.name.toLowerCase().replace(/\s+/g, "").indexOf(q) >= 0) return true;
+if (s.code.indexOf(q) >= 0) return true;
+if (s.sector.toLowerCase().replace(/\s+/g, "").indexOf(q) >= 0) return true;
+return (s.kw || []).some(function(k){ return k.toLowerCase().replace(/\s+/g, "").indexOf(q) >= 0 || q.indexOf(k.toLowerCase().replace(/\s+/g, "")) >= 0; });
+});
+if (!hits.length){
+var e1 = $e("div"); e1.className = "search-empty";
+e1.textContent = "‘" + raw.trim() + "’ 종목을 이 페이지의 발췌본에서 찾지 못했습니다. 전체 2,662종목 원본 DB에는 들어 있지만, 이 페이지에는 대표 종목만 실어 두었습니다. 종목명을 정확히 입력하거나 위의 대표 종목 버튼을 눌러 보세요.";
+stockResults.ap(e1); return;
+}
+var head = $e("div"); head.className = "search-empty";
+head.textContent = "검색 결과 " + Math.min(hits.length, 8) + "건 — 전체 DB 2,662종목 중 이 페이지 발췌본 기준입니다.";
+stockResults.ap(head);
+hits.slice(0, 8).forEach(function(s){ stockResults.ap(renderStockCard(s)); });
+}
+if (stockForm) stockForm.on("submit", function(e){ e.preventDefault(); runStockSearch(stockInput.value); });
+$a(".search-chips button").forEach(function(btn){
+btn.on("click", function(){ stockInput.value = btn.getAttribute("data-q") || ""; runStockSearch(stockInput.value); });
+});
+var alertFilterBtns = $a("#alertFilters button");
+alertFilterBtns.forEach(function(btn){
+btn.on("click", function(){
+var f = btn.getAttribute("data-filter");
+alertFilterBtns.forEach(function(x){ x.setAttribute("aria-pressed", x === btn ? "true" : "false"); });
+var visible = 0;
+$a("#alertList .alert-item").forEach(function(item){
+var show = (f === "all" || item.getAttribute("data-cat") === f);
+item.hidden = !show; if (show) visible++;
+});
+var empty = $i("alertEmpty");
+if (empty) empty.hidden = visible > 0;
+});
+});
+window.on("resize", function(){ layout(); if (paused) render(performance.now()); });
+applyPausedUI();
+selectMember("pm", false);
+loadSprites().then(function(sp){
+sprites = sp;
+roomCanvas = buildRoomCanvas(sp);
+loadingMsg.style.display = "none";
+initSims();
+layout();
+render(performance.now());
+if (!paused) startLoop();
+}).catch(function(){
+loadingMsg.textContent = "사무실 스프라이트를 불러오지 못했어요. 이름표와 아래 리포트는 그대로 볼 수 있습니다.";
+initSims();
+});
+</script><style>.jn-card{cursor:pointer}.jn-card a{display:flex;justify-content:center;min-height:50px;padding:12px;font-size:14.5px;border:1.5px solid var(--c)}.jn button,.dash-bar>*{min-height:50px;padding:12px 18px;font-size:14.5px}.jn-staff{font-size:12.5px;padding:12px 14px}a[href*="loving3645"]{background:#fff!important;color:#68707a;border:1.5px dashed #aeb6bf}</style><script>var Q=q=>$a(q);Q('header.top nav a,.dash-bar a[href^="#"]').forEach(a=>a.onclick=e=>{var t=$q(a.hash);if(t)e.preventDefault(),t.scrollIntoView()});$a(".jn-card").forEach(c=>c.onclick=e=>{if(!e.target.closest("a,button"))c.q("a").click()});</script></body></html>
