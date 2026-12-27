@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:21:24+09:00",
+  "generated_at": "2026-12-27T13:06:02+09:00",
   "window_days": 14,
-  "total": 458,
+  "total": 399,
   "keywords": [
     {
       "name": "투자유치",
@@ -21,7 +21,7 @@
     {
       "name": "인수합병",
       "origin": "default",
-      "count": 30
+      "count": 0
     },
     {
       "name": "M&A",
@@ -36,7 +36,7 @@
     {
       "name": "무상증자",
       "origin": "default",
-      "count": 14
+      "count": 15
     },
     {
       "name": "자사주",
@@ -46,7 +46,7 @@
     {
       "name": "전환사채",
       "origin": "default",
-      "count": 30
+      "count": 0
     },
     {
       "name": "합병",
@@ -66,12 +66,12 @@
     {
       "name": "실적발표",
       "origin": "default",
-      "count": 28
+      "count": 22
     },
     {
       "name": "어닝서프라이즈",
       "origin": "default",
-      "count": 10
+      "count": 9
     },
     {
       "name": "매각",
@@ -88,7 +88,7 @@
     {
       "name": "더벨",
       "query": "site:thebell.co.kr",
-      "count": 6
+      "count": 8
     },
     {
       "name": "인베스트조선",
@@ -98,7 +98,7 @@
     {
       "name": "딜사이트",
       "query": "site:dealsite.co.kr",
-      "count": 14
+      "count": 13
     },
     {
       "name": "마켓인사이트",
@@ -114,33 +114,415 @@
   "per_source_cap": 20,
   "articles": [
     {
-      "title": "UAE 투자자, 트럼프 일가 암호화폐 은행 지분 49% 매각 - IDNFinancials",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVlZFd2pOcm5naVI2dHYwMXE5eGkxaWtJaHc1SU5EMEM0ZWtQMXFqbEtocUZmWkdIR1BpbzRaVmtLZGY1T2dmQTlqaFUzeTVuNUtYQjJ3NmI5ODQ0WW9Rdm1hUlBsLWFBREk4aWptMmpGbVpsLXFsOVFHUkxRQkh0V3pWdVRHSGhaQS1md09ULU9scnZvbWZONEZGNVdENUJkbW5QWl96N2xtanlLYU56RVJmZzBYWHJRbk9XdHpKal9PV0d6OWd1d29qYVdYQmh6Z19nNHMxTndnd1gtcUREWGhOS2RCS0M5Tk93a0Uwb21RLVY2VEdGOTZJLUMxTEZGQ0V6SndETURpYy11d2hDQ29LQmE4eWJERV9Lb19Ob2picEdzSmxJTFJtU3dPVXRMelFUdkJUd05zNjctU29mNw?oc=5",
-      "source": "IDNFinancials",
-      "published": "2026-12-26T21:00:00+09:00",
-      "summary": "UAE 투자자, 트럼프 일가 암호화폐 은행 지분 49% 매각 IDNFinancials",
+      "title": "대구 민선 9기 출범 반년, 투자유치 1조원 육박…신규 일자리 1700개 창출 기대 - 아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMLVJzUmhIb1gzZFI4SjRES1pJV1VKYzJJMjhVcFdVMnNPdU1zLUtRaVFkMDhpcHpoaGtZREhfcVRac1FkbHQtN0ZkOWh6QjFVSGZ0S1c1LW5GbzU5YnZsS3VqaDdBVG9JV1BzZnpoTlJVSGNW?oc=5",
+      "source": "아시아뉴스통신",
+      "published": "2026-12-27T12:47:27+09:00",
+      "summary": "대구 민선 9기 출범 반년, 투자유치 1조원 육박…신규 일자리 1700개 창출 기대 아시아뉴스통신",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "장흥군, 대덕천 일원에 9홀 파크골프장 조성…민간투자 유치 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xb0VRejBqSGtBbGNfSWRTZHR5WXBOU0JHUWY4SkVDSUN0UGRvOFJUQjNBSnRuX25maGU1VDl0TmY1Tnc5WDlwbmNFcFJlR0pYVGY3ODJiSnhhY3JRR0hNWDJ1VFl1OUZDaGJYWThlbTg?oc=5",
+      "source": "신아일보",
+      "published": "2026-12-27T12:40:25+09:00",
+      "summary": "장흥군, 대덕천 일원에 9홀 파크골프장 조성…민간투자 유치 신아일보",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "맨체스터 유나이티드 매각 결정 현명했다…빌라서도 8연속 명단 제외, ‘임대 조기 종료’ 요구 - 포포투",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40UVF2UlBFYU5meUFyM2owbkYyaW1jMjRSMW1tTVdZaTMwUUlJVHpHRDJNMy1oSThqOTl3ZHhGUTlHTWE2MGRsdnZaTWVRbVNEYW5pTGdKMU9hdTNuc1czeHkwQi0yOHI1SVM3UlNpa1hfQQ?oc=5",
+      "source": "포포투",
+      "published": "2026-12-27T12:22:42+09:00",
+      "summary": "맨체스터 유나이티드 매각 결정 현명했다…빌라서도 8연속 명단 제외, ‘임대 조기 종료’ 요구 포포투",
       "keywords": [
         "매각"
+      ]
+    },
+    {
+      "title": "인천항만공사, 내항 재개발·골든하버 투자유치 전담 조직 신설 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4a2Q1UVppOHZ3cktuQ3hVR3dfcy02dVRnZEhDaVNWbUF0Q2pZYURDUHhka0JaNFVDSk1PSm5vbm0xdElOaE8tQ3FXa25WNFNydzRLaQ?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-27T12:21:50+09:00",
+      "summary": "인천항만공사, 내항 재개발·골든하버 투자유치 전담 조직 신설 뉴스1",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "50억원 미만 ETF 1년 새 2.3배…금융당국, 상장폐지 간소화 검토 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42c0djTlNNNmVtOHVRLXVLZjVhSXNuWDROQ05QU296SEZ4TmljWUJrS1kzWUh3Ylc1ZFdlSVJyRVhGSFVuNE5OdXhVWnphUTk2eEtiR2hOa2JGN212NDN1UG1XcWE?oc=5",
+      "source": "매일일보",
+      "published": "2026-12-27T12:17:52+09:00",
+      "summary": "50억원 미만 ETF 1년 새 2.3배…금융당국, 상장폐지 간소화 검토 매일일보",
+      "keywords": [
+        "상장"
+      ]
+    },
+    {
+      "title": "빚 1조 육박·현금창출력 뒷걸음질…MBK, 골프존카운티 매각 전 또 배당 - 뉴스락",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zTjVDUVQ2eVNlZDRyUkZNTHlFTG5UZGtjMW4tR3NBb05HV3VZWFpCWWo0VkpLcXJmV2xUaVB1Vk50Z2RhdjdJVXJXQWtudk93b1MyNzJaWGlQZHFla0htR2lSMk9vYnpPZGN2SQ?oc=5",
+      "source": "뉴스락",
+      "published": "2026-12-27T12:03:36+09:00",
+      "summary": "빚 1조 육박·현금창출력 뒷걸음질…MBK, 골프존카운티 매각 전 또 배당 뉴스락",
+      "keywords": [
+        "매각"
+      ]
+    },
+    {
+      "title": "김해 식품기술 기업 휴밀, 40억 원 투자 유치 - 경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nYk5aT3pGNnhqUGtMakNoU3hwVVBPYVl5ZkI0NjNuUWU4Vllxa25uQ2NJTG5qX2g3anFaMVJQM2F5OFhZNFVUNW5xWDJzTGRZWEd2eFpucUFGdw?oc=5",
+      "source": "경남신문",
+      "published": "2026-12-27T11:58:53+09:00",
+      "summary": "김해 식품기술 기업 휴밀, 40억 원 투자 유치 경남신문",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "기업 규제 걷어내니… 대구시, 민선 9기 반년 만에 투자 유치 1조 육박 - 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHTGVZb3dDTzVZQUp6d0ZUV0k5cWNfaWk1LTNLemtOaWFUMGhQXzBsYll3WGJKbkNjV1ZzUzJZTk9BTDgwQWpidUJuT2hYaE9m?oc=5",
+      "source": "문화일보",
+      "published": "2026-12-27T11:28:46+09:00",
+      "summary": "기업 규제 걷어내니… 대구시, 민선 9기 반년 만에 투자 유치 1조 육박 문화일보",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "인천경제청, 올해 FDI(외국인직접투자) 유치 저조 - 인천in 시민의 손으로 만드는 인터넷신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FNWhRdV80ek9oMGdyODJPRFBJSFhfbjFMQzA5X2labVBCbzgzSWtYTlhWZ0JpQjZaT0dFMmluS0UzbFl0blB6Ym5yUUJlTFUwY3hGQjYtcWxVb2tYYXZkT0lxXzRpUGtfektVbw?oc=5",
+      "source": "인천in 시민의 손으로 만드는 인터넷신문",
+      "published": "2026-12-27T11:28:10+09:00",
+      "summary": "인천경제청, 올해 FDI(외국인직접투자) 유치 저조 인천in 시민의 손으로 만드는 인터넷신문",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "제조 자동화 전문기업 디엑스알, 5억 규모 투자유치 성공 - 기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JNWV2THVJM3J6SHR5enNrZUFZMW4wejBJc1NqU0tCS0FGTmM2SThEXzdweUZXWXU0N1lZRi1KR3phV01nY2JqV0Y2MDNMYTdnYVJmcGNNYXFwZkt5ZHRZQUt3d2JEVXg5UHNuLVhIYw?oc=5",
+      "source": "기호일보",
+      "published": "2026-12-27T11:09:01+09:00",
+      "summary": "제조 자동화 전문기업 디엑스알, 5억 규모 투자유치 성공 기호일보",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "\"식어버린 K-어묵\"…상장 첫날 3배 뛰었던 삼진식품[급등주 지금은] - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16U1otdm81RHV5dzRWblZxeWZBMWlNRm85ell4MzdhNmVnMzVGM25uV1daLWJtZ3NKLUx5VmRpUElFa0dCdXF4Q3FvMXpEeVM5dllPT0JvaXkzQUwyVzJwT9IBeEFVX3lxTFBCcHI5MHdHTVRZS0dMemR4REhtaS1aXzE2MUdEVHpwQTQ3LWdwczhEaTVOdGU4RzBtaVI5RWNQMUpHUFJsWmkxMkhLQlhLM0Yzc3dqOGFDSXhHdDVHQ0kwanJvRW82cG9UMTVyZ3ZkeC1fbzFWUjBhYw?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-27T11:00:00+09:00",
+      "summary": "\"식어버린 K-어묵\"…상장 첫날 3배 뛰었던 삼진식품[급등주 지금은] 뉴시스",
+      "keywords": [
+        "상장"
+      ]
+    },
+    {
+      "title": "무상증자 검토 공시만 보고 산 주식, 미공개중요정보일까 - 로톡",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mVk5MdjdBOTZSd2VfdEpjVS1ZNl9rcGw3Nm1GX3dleE1iSXJUVWVOcW1MZ25VVy11dkpXSVNmYkZUenhLazVDS0haRWdGZG8?oc=5",
+      "source": "로톡",
+      "published": "2026-12-27T10:51:55+09:00",
+      "summary": "무상증자 검토 공시만 보고 산 주식, 미공개중요정보일까 로톡",
+      "keywords": [
+        "무상증자"
+      ]
+    },
+    {
+      "title": "구준엽·故서희원 타이베이 펜트하우스, 매입가보다 8억원 낮춰 매각 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yVE1Hd3V4NEVNU250WkV3ZGdvTXFTRlp2TWp6c2thZlMzVU9wNWZVc1l0Z3FMaWdXTzFKWUp5dUlGT0pvNGtoWTJYUXdpZEJfM0o2RkF1UFk5S3hyX212dGJMMXg0eXNNSkgxRUtqalIzdVnSAWZBVV95cUxNNmxWdXBKaXhVU3RzU3U0Ni0wel9TRUxyY2VGNkpLZ1BnYU5FTHVHa3pfeEg3aGdpZTBsc2hFVldrdGExa0UzU2ttQktTVHVrV0ZxUmdLU2pBTTIwVXItMVNQSHNCLWc?oc=5",
+      "source": "동아일보",
+      "published": "2026-12-27T10:51:47+09:00",
+      "summary": "구준엽·故서희원 타이베이 펜트하우스, 매입가보다 8억원 낮춰 매각 동아일보",
+      "keywords": [
+        "매각"
+      ]
+    },
+    {
+      "title": "이재용, 내달 2일 삼성 사장단 만찬…새해 경영 키워드 주목 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWVySGh3RHBjaGpuYTF1QW5BVF9YZEdNUDU3LWhSNkxRa2loenFpTG04QUVLcDZWTHZjUUlNX3FCVHZLZzFKUzNuQkk0T3hsMEp6UUM3cXNjazJBel95cEVjN2l2ZGpXRzJ5c1ZfNDE3UEpZelpPTmxXSlpIdVBVOA?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-27T10:19:08+09:00",
+      "summary": "이재용, 내달 2일 삼성 사장단 만찬…새해 경영 키워드 주목 이데일리",
+      "keywords": [
+        "신사업"
+      ]
+    },
+    {
+      "title": "美선 44% 더 비싼 SK하이닉스…ADR 상장에도 본주와 격차 여전 [마켓시그널] - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UNTZNVFFLM2wxdl9QSVoybldrLXp4Rm5NLVNZN0lpQmVMX3VvTGV3czIxRE1HcmZJOEFJc0ZQOTBkSk9tclQtaFM5U3JKdHNFdkHSAVNBVV95cUxOZUhBX1lfM05nQUJNQ1Y5WU1MRHZjZkxOUVNZQl82TVJxb0tka2k2cHozNUg4YmtQMjBrWi1pcnZXQmZqYklQcVpkMGdTNVpMRVROaw?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-27T10:07:47+09:00",
+      "summary": "美선 44% 더 비싼 SK하이닉스…ADR 상장에도 본주와 격차 여전 [마켓시그널] 서울경제",
+      "keywords": [
+        "상장"
+      ]
+    },
+    {
+      "title": "구준엽·故 서희원 신혼집 138억에 매각…매입가보다 8억 낮아 - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04ak1wNzg2QXRmWVAya1NTUFJaVWw2S2Uzbk1QZ2xmWm42N2Q5RmRhRHZ4ODRKUFludVVxOXc2ZHpra2owVGpsNFdXbmdYdmNrVi00VHBDbUZOa25wSHo1Vg?oc=5",
+      "source": "아시아경제",
+      "published": "2026-12-27T10:05:40+09:00",
+      "summary": "구준엽·故 서희원 신혼집 138억에 매각…매입가보다 8억 낮아 아시아경제",
+      "keywords": [
+        "매각"
+      ]
+    },
+    {
+      "title": "올해 암호화폐 업계 최대 M&A는 '18억弗' 마스터카드·BVNK - 블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KU3B6aUd6SGRLLUZsYXlTNHVkSXJXcV9rTU90SHdqZm43WkotdVI5ZGd2eFRJOUNrVlJCbFN4MkRrOHJ6T0k5ZkVUSmNYSElT?oc=5",
+      "source": "블루밍비트",
+      "published": "2026-12-27T10:02:23+09:00",
+      "summary": "올해 암호화폐 업계 최대 M&A는 '18억弗' 마스터카드·BVNK 블루밍비트",
+      "keywords": [
+        "M&A"
+      ]
+    },
+    {
+      "title": "MBK, 골프존카운티 매각 전 추가 배당금 받나 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LanBsRkN4a1ZiV3JnX3R3YVkwNUxhdTBxQ05MalI3Wk1tQ1BVQUJ6OWhrdVJoZ3M2Q0hUX3oxaDJaMXYyODBJSUVFMTV5M1N1VkdyZjB3?oc=5",
+      "source": "지디넷코리아",
+      "published": "2026-12-27T09:53:28+09:00",
+      "summary": "MBK, 골프존카운티 매각 전 추가 배당금 받나 지디넷코리아",
+      "keywords": [
+        "매각"
+      ]
+    },
+    {
+      "title": "피클 1000억 투자 유치…이용자 늘수록 커지는 '비용 덫' - 동행일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zYzdQeDVkcFVQNXpEUnBZekpTaHk5ZUV3NXR6Q00wTTVmVDc0anJyVDlaU09iOHlDNGRSUi1JV3Y0X2Fwbzd0bmVCLXBCR0lLZWt0MkhqUHdmZi1lOGtyM0JjVnpxUnhN?oc=5",
+      "source": "동행일보",
+      "published": "2026-12-27T09:37:00+09:00",
+      "summary": "피클 1000억 투자 유치…이용자 늘수록 커지는 '비용 덫' 동행일보",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "이재용, 새해 첫 사장단 소집 … 삼성의 새 경영 화두는 - 뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kUnEyYUwwdkZFQnBqVkVHWlF3d01GNGVJMlVMTEcxcEZXRFZnV05VemFNdXVFaEpmdXdxV01PQlA4VVZTMmd2bFJiN255ZkcxUXNfR3lhR3pZemsyWGE0eUNNQm5zS24yVmFOS1NXVXRxZEltUHFOUnNqVdIBgAFBVV95cUxPWWFfdjJKUjM1S3RqWDEzTDNYUERyOHB6ajNYbFk5b053THlaN0wxM2hUblY4TnJ6djBZZlVUdkF0aVJOOUhBZUtZXzhFb0xMZGRIa3AwOWFoN3o1QW5UYzd0bTlqcjlSbTFRcUNMbUZsV0dMblJlRjR4WUEzX3h0Wg?oc=5",
+      "source": "뉴데일리 경제",
+      "published": "2026-12-27T09:31:48+09:00",
+      "summary": "이재용, 새해 첫 사장단 소집 … 삼성의 새 경영 화두는 뉴데일리 경제",
+      "keywords": [
+        "신사업"
+      ]
+    },
+    {
+      "title": "[AI위클리] AI 비서 경쟁 가열…흥행·투자·서비스중단 '희비' - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ja1l1YnhZZUN4WUl0RFlyQmpFcWpyb3ZCOGZnUHFsLU56QXV6VTIzZVFvbzZMMzBOOWxMQlR6ZG9USHEzeWdjLS1yNDdFTjdPT0ltMjlGaWc5LUXSAWBBVV95cUxPd0QwdFl5MlJnTWZhQmQ0TjFCUEctbUNVNkM2cU5zdkpJcGFzUVR4UW9Yek9ldzRreXlwYjhFN2hfclJaMWtjb2JISlpVWHI1SE5LdGlsQWVFNjhLMjlmVWU?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-27T09:30:01+09:00",
+      "summary": "[AI위클리] AI 비서 경쟁 가열…흥행·투자·서비스중단 '희비' 연합뉴스",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "추경호 취임 반년, 달라진 대구…기업이 투자하고 싶은 도시로 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zeUFnS01GTlR3YjhkRG5zX2YtQ0RVWDFnT3VGN1FheHdXUHBlQS1DS1ktZy1ockFGSTdsOW81ZXU0ZnU5bGJMbURqQjF5eEVLSVdMdEprUFdBM0VBWkE?oc=5",
+      "source": "뉴스투데이",
+      "published": "2026-12-27T09:10:00+09:00",
+      "summary": "추경호 취임 반년, 달라진 대구…기업이 투자하고 싶은 도시로 뉴스투데이",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "김제시, 전북 투자유치 평가 '첫' 최우수상…5년 만에 우수상 넘어 - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EX3ByTnpJUlduaG9qaTBDWVlqYmVpQm9peTQtODBKUGRDZllqWkZsY0gwZk5taktITzdveW9Pc0F5NDZGNEVvWUxqLTI1UXRXRGFRUUttVlQyYjRPZ1VCUWEwTFhpWjZHbjhkRFVR?oc=5",
+      "source": "국제뉴스",
+      "published": "2026-12-27T09:05:55+09:00",
+      "summary": "김제시, 전북 투자유치 평가 '첫' 최우수상…5년 만에 우수상 넘어 국제뉴스",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
+      "title": "구준엽, 故서희원과의 대만 신혼집 매각…8억원 손해 - 일간스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zemdadlkxVkR3ZnJpZGM1cGk3TnFhbHdpSVNZM1c0azdQZjNhSzRaT1NvUm94WWRpbjZRXzJpWFpjV25IRERuN3EtMTdWREJvbUxrV01sZ3Z5R0U?oc=5",
+      "source": "일간스포츠",
+      "published": "2026-12-27T08:21:00+09:00",
+      "summary": "구준엽, 故서희원과의 대만 신혼집 매각…8억원 손해 일간스포츠",
+      "keywords": [
+        "매각"
+      ]
+    },
+    {
+      "title": "아리바이오, 6조원대 치매약 판권 계약 확정…루닛, 경영진 지분 매각에 급락 [바이오 주간 결산] - 팜이데일리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80WUFPcS1wTU9IVXAxWlEtRUtmN3pYc041UTQ4ZEZBOWpWQWdTalBPYTkyQzgwMll1NFAzVjlfR2NBeUJQbUJUT1oxQ2l0Q3ZDRTV4VmJoWkViVldyRTNlUGUwWUZFOS1COFFJTlBn?oc=5",
+      "source": "팜이데일리",
+      "published": "2026-12-27T08:00:18+09:00",
+      "summary": "아리바이오, 6조원대 치매약 판권 계약 확정…루닛, 경영진 지분 매각에 급락 [바이오 주간 결산] 팜이데일리",
+      "keywords": [
+        "매각"
+      ]
+    },
+    {
+      "title": "[글로벌 바이오워치]美 바이오 IPO 부활…5년만에 최대 - 비즈워치",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RLWNmdlI4SEc4N01pVUpPOWl6aHY0Y3ZuS3VjbHJscV9SVXh5WmtNd2pJNElmU2NXLVhxV19HdG1nREtZZGstRlpBZlFpdGxXcDJqbVlhX1BhVVBZSXF1R21UN2VfTjhSdTc4UXY4dw?oc=5",
+      "source": "비즈워치",
+      "published": "2026-12-27T08:00:03+09:00",
+      "summary": "[글로벌 바이오워치]美 바이오 IPO 부활…5년만에 최대 비즈워치",
+      "keywords": [
+        "상장",
+        "IPO"
+      ]
+    },
+    {
+      "title": "[글로벌 제약사 성장 코드] BMS, M&A로 블록버스터 계보 잇는다 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE55VGJnb0o0QzB0blZEMTJ5anMtUTBPV3hxaUl4QzhMWllFUXB0d3JJV2ZEOW1feGpnb2M4a3I1V0oyREIyVDFwUTNjSmxVUi1pWDVRZWxZMjFuZEhfTHdIOGNmWE9DSTdQbWk5TVNKT3hYczV4QWFDMXg4cmhLRk9kTlc?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-27T08:00:00+09:00",
+      "summary": "[글로벌 제약사 성장 코드] BMS, M&A로 블록버스터 계보 잇는다 글로벌이코노믹",
+      "keywords": [
+        "M&A"
+      ]
+    },
+    {
+      "title": "규제 풀어도 자사주 안 산다…'하락장 13% 방어' 알짜 종목 6곳[주末머니] - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LMURoZ0hReGpWSy1od2lOelY5VF9fMFh2YTlNQVFFN1BXMlZzNHlyWnc0d2dQbTkwTlRlZ2txcnVCU05wMHkxOWVRQmI2amg2bVhLTzRBMEdWZk1vOUx0UG9n?oc=5",
+      "source": "아시아경제",
+      "published": "2026-12-27T07:21:00+09:00",
+      "summary": "규제 풀어도 자사주 안 산다…'하락장 13% 방어' 알짜 종목 6곳[주末머니] 아시아경제",
+      "keywords": [
+        "자사주"
+      ]
+    },
+    {
+      "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTHpPUEc3VVVHRnA2TWR4aWpGOWVOTjlQYnR0anVFNGxtanNkSW81ckY0TVdrX19TUTlsZFAzWERlbDItdVFDUERFY0EyRWxXNTRFTnNySFhzM3fSAWBBVV95cUxPakc5LV9PNkNWZkhnLVZ0cmZURFhkMTNXeW5Ncm5sbl9CcGxWNFJRVFhKNncyUVZZaVRqOVV6RWVCZ3prZFRrS2xfX3pWMDBWNnVXVWVHY1hReUJvLTFKOEk?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-27T07:02:09+09:00",
+      "summary": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐 연합뉴스",
+      "keywords": [
+        "상장",
+        "IPO"
+      ]
+    },
+    {
+      "title": "[2027 전망]⑪ ‘정수기 시장 포화’…렌털 3사, 신성장 동력 ‘로봇 구독’으로 돌파구 찾기 본격화 - CEO스코어데일리",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15bFJlTzFaRWFoOG11MG0yWllPTTNmOEZ2NjZxdWdYSGtNeGlmWTByTk9SRVNYSHZlTTY1NGRjRFB4c0JjU3AwRkJfWGdwX1dHNGRzblJrVmwwTjF0MnFhcXZCa2FGaUtF?oc=5",
+      "source": "CEO스코어데일리",
+      "published": "2026-12-27T07:00:00+09:00",
+      "summary": "[2027 전망]⑪ ‘정수기 시장 포화’…렌털 3사, 신성장 동력 ‘로봇 구독’으로 돌파구 찾기 본격화 CEO스코어데일리",
+      "keywords": [
+        "신사업"
+      ]
+    },
+    {
+      "title": "[이주의 상장코인] 디아·젠레이어·디그리드에이아이·낫코인·테더골드 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NcHVmWGNJVkF6bXM4cUMybmcyLUJjM19wUUg2MkZydUV3T0J0U05ibm9EaXJRNmtwUTBsaXc4WDhFR0xESmZMS0dzVXZUX1hpM3h6eXg4UFNtaU9pQmlPSWpSQ0xnSkVOcGJWYkNjbFLSAXRBVV95cUxOa3B2ZHRHNkdqeTNNLUdfNkhvWXlXSTVuSW91aXlSTkxCeHVwV29KMTd6ZEoxYnJoSUZWYXAxMl9WdDEtNFRjM3F2ek0wZV9WSzJzeUM2TzI4Nk53dnRoamZ6dVNaVzRkSHRLd091eTVHVkVOXw?oc=5",
+      "source": "IT조선",
+      "published": "2026-12-27T06:20:00+09:00",
+      "summary": "[이주의 상장코인] 디아·젠레이어·디그리드에이아이·낫코인·테더골드 IT조선",
+      "keywords": [
+        "상장"
+      ]
+    },
+    {
+      "title": "[과제 남긴 보험사 2026②] 기본자본 50% 규제 앞둬…엇갈린 자본확충 전략 - 뉴스저널리즘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGU0NLQnpqMlA2WEt2WlhXSWFRV3FPYjY4RGo2enBZeXBaakY2ZmtnTFJQb1lFX0NwVU5aZ0llc0YyT0JsTDRoRF9lT1pBdzF4SllSQW0wNHJqV0ZCTi1iSWU3QWNhUFpJSjI4?oc=5",
+      "source": "뉴스저널리즘",
+      "published": "2026-12-27T06:10:00+09:00",
+      "summary": "[과제 남긴 보험사 2026②] 기본자본 50% 규제 앞둬…엇갈린 자본확충 전략 뉴스저널리즘",
+      "keywords": [
+        "유상증자"
+      ]
+    },
+    {
+      "title": "[과제 남긴 보험사 2026①] M&A 잇따른 1년…엇갈린 새 주인 찾기 - 뉴스저널리즘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MTXdvV21yZUNaOTh2RGlTbERicVhxU21VemI0SGlmNnRuSVZQSUE3cTVCVTU0VFlpd01GYmpTYVc5Y3VoWVpKVllON3ZIRjBUSEpmUkVILXRyX29aQnlPTXhYSC1iRkdKTnY4?oc=5",
+      "source": "뉴스저널리즘",
+      "published": "2026-12-27T06:05:00+09:00",
+      "summary": "[과제 남긴 보험사 2026①] M&A 잇따른 1년…엇갈린 새 주인 찾기 뉴스저널리즘",
+      "keywords": [
+        "M&A"
+      ]
+    },
+    {
+      "title": "반도체 쏠림에 빚투까지 뛰어든 개미들…상장폐지 위기 몰린 레버리지 ETF - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51eU1ZT0w2RnlGc1pjRHZ5NDRVenhtc0s2bXJXS1BDQ1NlcWlaUk1uTE1NNVJkUG41UXhobTFYRzFqblhIcG9qOU41RkQyOW5LNHJXclVvWnVKN21qZFF3?oc=5",
+      "source": "조세일보",
+      "published": "2026-12-27T06:00:00+09:00",
+      "summary": "반도체 쏠림에 빚투까지 뛰어든 개미들…상장폐지 위기 몰린 레버리지 ETF 조세일보",
+      "keywords": [
+        "상장"
+      ]
+    },
+    {
+      "title": "[경제 포커스] 외국인 韓 투자액 역대 최대라는데…공장 짓는 대신 M&A만 늘었다 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJ0WTVrRFA1aG5MbEl1QnFCT3pUR0hNX0JISS1HTkY1d1J4WUdkZGxrTzY4MlpZdmdXM2dKbTNKNWVhSVpZUlJGclk2QkNUZGJ2T1dXaWZkMlJzdDd4Z0JQZ3JjczA2Tjh2bjBvX2swR0xrMnhDVnR4enUwS1dGSXpNMVh6QdIBmgFBVV95cUxNQ2x4WHVsYmtnUFBCUWJkMEpkdUgtYTZoT1dzUGxUMk1JUzRoMjVFZkdUMk82RE9pTkt4ODhFa0hORk5xR0tuai1uSUl5YUNwN0xVdGxBVjY3OERDVUZBVVZzYl9mM1hkXzdNNEk1azhpeW9QajhOVnFLOGU5QkVvdjB6UEF4SHhPM015dkVyS0tyYUlTajhBc2x3?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-27T06:00:00+09:00",
+      "summary": "[경제 포커스] 외국인 韓 투자액 역대 최대라는데…공장 짓는 대신 M&A만 늘었다 Chosunbiz",
+      "keywords": [
+        "M&A"
+      ]
+    },
+    {
+      "title": "[부광우의 정곡] 골프존홀딩스의 골프존카운티 매각 전말, 이사회는 소액주주 위해 싸웠나 - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzTU9SVWdhejlDN0lHTm40OVpiR3loOWY5WTJYeHM4alRlN0IybXZjcHE3VDVwdzgyUXZVRXB0LTJGU1ZoeHg4aTRVRzNCOGZUZkROWlhjZ3RreFk3SS1aUFFnVU1Hb29oQmxEdjZWeW8zMEk?oc=5",
+      "source": "비즈니스포스트",
+      "published": "2026-12-27T06:00:00+09:00",
+      "summary": "[부광우의 정곡] 골프존홀딩스의 골프존카운티 매각 전말, 이사회는 소액주주 위해 싸웠나 비즈니스포스트",
+      "keywords": [
+        "매각"
+      ]
+    },
+    {
+      "title": "팔콘파이낸스(FF), 첫 언락 이틀 앞두고 ‘3개월 분할 해제’ 표결…3개 지갑 5,500만 표 찬성 - 제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5NDQ2Yjh2emJJSjkwOUlqZjdDSGFhTEctSkhyWTFVUUZqWG84U3dTOVpoSWc3NVZYYWVvREZrdUxpTmxHSFZPbkJrTjVPSGtGYlVGTXNvOGs5X0NqZVZXTzdFdHJjTVU?oc=5",
+      "source": "제민일보",
+      "published": "2026-12-27T05:23:12+09:00",
+      "summary": "팔콘파이낸스(FF), 첫 언락 이틀 앞두고 ‘3개월 분할 해제’ 표결…3개 지갑 5,500만 표 찬성 제민일보",
+      "keywords": [
+        "분할"
+      ]
+    },
+    {
+      "title": "상장폐지 겪은 싱글맘, 10년 만에 6억 모아 '배당생활자' 되기까지… - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wbVNBUUIwNEczamM1X04xTG5MNUhNR0NiNzViYVFleXEtQm1SQ1FMREZySTVWS0UzNHJPYVRZeE9VUnVkWEY3WFBRV3ItMGl1SWlJY0VzTzF2UWlmRHVLddIBeEFVX3lxTE91YkN1NjBSRUYzbHA3aHplZjJtQi1DaHdoaEhFcWxhZWV4UTNxbVhjTS1pdUdORWROZ3VFU0tlYlpiaU1hM1d1cmFWcnMwWFNmS1RIa21iUlFRT3pHYzZKdUpkLWp1MkpZME52MWZqclhVT2hGZzhFNA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-27T00:00:00+09:00",
+      "summary": "상장폐지 겪은 싱글맘, 10년 만에 6억 모아 '배당생활자' 되기까지… 뉴시스",
+      "keywords": [
+        "상장"
+      ]
+    },
+    {
+      "title": "‘회원수 회복’ 롯데카드, 업황 부진 속 매각 장기화 - 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OeDNtaDFJQkZpNW8xd2NRNWVOMm42bWhidXJJWl9lOUJvWnBWOUZGVG5CZ20tRXEtYmQ3SW4yUFdQS3M5dkpjQWQtRHgzVXpFQ2VzUEtyeGprcHc?oc=5",
+      "source": "에너지경제신문",
+      "published": "2026-12-26T21:34:14+09:00",
+      "summary": "‘회원수 회복’ 롯데카드, 업황 부진 속 매각 장기화 에너지경제신문",
+      "keywords": [
+        "매각"
+      ]
+    },
+    {
+      "title": "초코파이로 번 돈, 이번엔 '김'에…수협 손잡은 오리온 신사업 통할까 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wMnBKOVo0bVZjQXZDb0NZRkYxSllCZ0s5MUlDS2huZE9VSFJjMlBfbUNEME1VY2htYWJEcXBVY0JINUYtOHEyU2tFZ3VGX0ViVVFjdXVqUjFyeFktWHZaMNIBeEFVX3lxTE0wV3pLOXlHVy1NWGx3QU9zZ28yS3JkejRhclpQQUs0aWY5TGl3MDRiNmNUT0pOMGU4N2lYOEljcjZfb0l4OFhNV1lUWlRrQjVTNGdiNlFYS2cybWNtLV9pTkc4a1RNNzdVTHNybUtvRVBKQkZZd2d2dA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-26T21:24:00+09:00",
+      "summary": "초코파이로 번 돈, 이번엔 '김'에…수협 손잡은 오리온 신사업 통할까 뉴시스",
+      "keywords": [
+        "신사업"
       ]
     },
     {
       "title": "[데스틴파워 IPO] 공모가 3배 찍고 8670원 마감…데뷔일 롤러코스터 : 네이버 블로그 - Naver Blog",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGpmMGtUX1hqNmx2dW05eWkyUGRrQlJyV1NPcW1YNjZLbHE0ZUtmQmVsVTJqODEwdDE1c0J2V19vRldvNldyaWJONVlSWjNvWF9JZE9sT2xWQk1ZZXNlMU5mUjdHLXJlbHZNWC1PQnNJb0hZN3dpNHI2M1NJTGNEcDdsRmdmR1ZUUE9kMHVWaw?oc=5",
       "source": "Naver Blog",
-      "published": "2026-12-26T20:55:57+09:00",
+      "published": "2026-12-26T20:58:57+09:00",
       "summary": "[데스틴파워 IPO] 공모가 3배 찍고 8670원 마감…데뷔일 롤러코스터 : 네이버 블로그 Naver Blog",
       "keywords": [
         "IPO"
-      ]
-    },
-    {
-      "title": "주제 무리뉴, 1월 선수 매각 반대…레알 마드리드 현 선수단 그대로 간다 - 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tS0JTSDRRck5Yc0xTWGstdW5iOGc1cVlBazd0MFFhSWxrc1pPR05aeTJEN0JtRFUwY09udGl0aGUwYk96M2JPZ1JMeld2dGU5R3hWYktZZ0lSUEJHOHEzY1RRNUk3RGs?oc=5",
-      "source": "제민일보",
-      "published": "2026-12-26T19:56:22+09:00",
-      "summary": "주제 무리뉴, 1월 선수 매각 반대…레알 마드리드 현 선수단 그대로 간다 제민일보",
-      "keywords": [
-        "매각"
       ]
     },
     {
@@ -151,16 +533,6 @@
       "summary": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져 AI타임스",
       "keywords": [
         "상장"
-      ]
-    },
-    {
-      "title": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈 - 전남일보|진일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tendMVjNST0RMTmxmYVR1WWxfZjI5eGF1dkg0UENsOHc4N0YyMUF0Q3dRaXoxbThWVGNWdVNBZXBhZExCTDRrZ2JTWjM2QkJhejhlV3hvVjhiLTU5VGxoazZ4bmU5Tl9ITGhhclRENA?oc=5",
-      "source": "전남일보|진일보",
-      "published": "2026-12-26T18:04:07+09:00",
-      "summary": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈 전남일보|진일보",
-      "keywords": [
-        "자사주"
       ]
     },
     {
@@ -184,6 +556,16 @@
       ]
     },
     {
+      "title": "기아차, 2018년 3분기 경영실적 발표 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fa3ZWNEpRcUY4YTJoc2xtaEpLZVloaDdpMGVmU2tNNWtSaDlOaS1aVHNNVVgwbEhlU2MwaWtKTFFHQ2U3dW5iemh3QjV1Njk3ZlhUREVONENoX0x5S2c?oc=5",
+      "source": "다나와 자동차",
+      "published": "2026-12-26T17:28:18+09:00",
+      "summary": "기아차, 2018년 3분기 경영실적 발표 다나와 자동차",
+      "keywords": [
+        "실적발표"
+      ]
+    },
+    {
       "title": "코히어, 독일 '알레프 알파' 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생 - 인공지능신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTdjFPNlBuMkxrdDdoU0hsblBBZEdCRWlVUUdUVG90aS1GOF9RQ0d4R1l1dHdSVVlkUjc2RlNHX21EaFF1MXNaWXBxU2VaSGU0anF2MVQtWksxMm1iSldUMURZcWFDeGs?oc=5",
       "source": "인공지능신문",
@@ -191,17 +573,6 @@
       "summary": "코히어, 독일 '알레프 알파' 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생 인공지능신문",
       "keywords": [
         "합병"
-      ]
-    },
-    {
-      "title": "WSJ \"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\" - 조세금융신문",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBid3NpeFdmVFNOWFJVSk1QUzM2ZEhXSWxnbnRHYVNGTmpmWVBqRWN5U0lmR1VhM0JmaV82b01TcEF2dUVQZ2l5bnR3ZzJZNUZjcHJoZTFfU2tBUlUyUDBkTFJSTQ?oc=5",
-      "source": "조세금융신문",
-      "published": "2026-12-26T16:54:26+09:00",
-      "summary": "WSJ \"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\" 조세금융신문",
-      "keywords": [
-        "인수합병",
-        "M&A"
       ]
     },
     {
@@ -245,84 +616,53 @@
       ]
     },
     {
-      "title": "AI 냉각기업에 몰린 35조 뭉칫돈…삼성은 왜 19조 베팅 했나[biz-플러스] - 서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hcHBlTWZIQVJqUzJjdFdGUjEyVzhLTnJ2WmF6dURLQV9JOUJ5SnBsUXJJaWxmaHNtLU45U2hvUTBjZ2ZfX3VvV3k5U2pIbzFLWkHSAVNBVV95cUxOY3hMYVJkMlB6ME1laUY0MExlWVdrcU1KR2l1X2c0RVlmSXdldDRjb2FveU5UZGk3RUM2bUVxT0pTTlprSF9Qbl9fVFdBTGV3RWtFWQ?oc=5",
-      "source": "서울경제",
-      "published": "2026-12-26T14:00:00+09:00",
-      "summary": "AI 냉각기업에 몰린 35조 뭉칫돈…삼성은 왜 19조 베팅 했나[biz-플러스] 서울경제",
+      "title": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TWwtejBPTk43a3NmYXZkUFQ5WlJBNnc2NVF6SWVtbjdCR1pIWjA5M2lya21EZU9zTDV0TTJISXlPTmRtcF8xU01yeXp2a0Q5V2JDSEJvcTJ6QQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-26T15:00:02+09:00",
+      "summary": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인] 한국경제",
       "keywords": [
-        "인수합병"
+        "상장"
       ]
     },
     {
-      "title": "WSJ 올해 애플 선전한 건 AI투자 절제·주주환원 덕분 - SBS Biz",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9URWZIbmNzNXJfeTVaVmxHUlotN19Gb0E2OXZjSmtrMl9za2FVdGZsb0JJbzB0SUtDVjl0V00xT2hzZmp5eWt6QnZsYmpNSXRiRWVZ0gFYQVVfeXFMTV9ZOExYdnhXQ04yQXBST3ZIX1cyNkI5OGEwS0JMbjgyQi11Q1BaemFwcjZ2Y1JJTEFSNHR0VzdzV3d1aE9Jc2NuSC1XQjhZSHVEVnZ2d0ZDTg?oc=5",
-      "source": "SBS Biz",
-      "published": "2026-12-26T13:58:00+09:00",
-      "summary": "WSJ 올해 애플 선전한 건 AI투자 절제·주주환원 덕분 SBS Biz",
+      "title": "실적 발표를 앞두고 투자자들은 AppLovin(APP)의 AI 광고 성장세에 어떻게 반응하고 있을까 - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFN0V2dsQm94Yk1kNE1FTVZFU0s1blBYUU5UMGZzbGlkcURxdU5SOTZla1ZtOUgydktYdmc4alJIUXFLWUdhSFpneVlQMDBUNC1GWFdGZWtBaTJJcU9PWHpicFlqelFzZnZlTENXVWJXaHpVUXJaV2lVcUVtODF3bUNnRTUzRl91aUE?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-12-26T14:11:42+09:00",
+      "summary": "실적 발표를 앞두고 투자자들은 AppLovin(APP)의 AI 광고 성장세에 어떻게 반응하고 있을까 Simply Wall St",
       "keywords": [
-        "인수합병"
+        "실적발표"
       ]
     },
     {
       "title": "위기마다 M&A 승부수로 판 뒤집은 한화, 방산·태양광 세계 정상 우뚝 By FinancialPost - Investing.com 한국어",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZEx3UlZtZ1ZMV2xIWHc4ZWRkd3Iwcm1zYzNiSXZLUTcxdXE5RURlMkY4d0ZWajMzem9rV0g0UGhKUXQ3X0VITW5OM1hreVN5YmFoTWV2NEdnTXJkVFBkVTllaFdpWjQxQ01mWWlzZjE?oc=5",
       "source": "Investing.com 한국어",
-      "published": "2026-12-26T13:49:23+09:00",
+      "published": "2026-12-26T13:32:00+09:00",
       "summary": "위기마다 M&A 승부수로 판 뒤집은 한화, 방산·태양광 세계 정상 우뚝 By FinancialPost Investing.com 한국어",
       "keywords": [
-        "인수합병",
         "M&A"
       ]
     },
     {
-      "title": "[단독]에코프로비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔 '해당사항 없음' - 더트래커",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4TVNwNjE2UXJwdjM4cmdEbzBfTU92ZVNOZUlMc2pNcXlISjlTZmhDUDBsUlBfREotTnU5ZnB1WkFrbi0tWkhYQTBNckNaNy1IcDQwUmY5ZTI?oc=5",
-      "source": "더트래커",
-      "published": "2026-12-26T13:34:38+09:00",
-      "summary": "[단독]에코프로비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔 '해당사항 없음' 더트래커",
-      "keywords": [
-        "유상증자"
-      ]
-    },
-    {
-      "title": "日 도쿄전력, 비트코인(BTC) 채굴 자회사 매각…온천 가스로 재도전 - 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVTRaWTVxSVkxM3VOTzJlMHNqdlItU0N0amJMSGd4aG1abEoyNlVnOF91YnJRbVhycmRfVERXa2FvRThHZERWTUppRV9DT2NhbWpIcVEtMDZ3amM1LWRUVjhSQnNPZw?oc=5",
-      "source": "제민일보",
-      "published": "2026-12-26T12:12:48+09:00",
-      "summary": "日 도쿄전력, 비트코인(BTC) 채굴 자회사 매각…온천 가스로 재도전 제민일보",
-      "keywords": [
-        "매각"
-      ]
-    },
-    {
-      "title": "日 도쿄전력, 비트코인 채굴 자회사 매각…설립 4년 만 - 블루밍비트",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OYWJTY3JSTUdjUTNoNS1ja2VJRnBDZW5ReVNveDhXS3JOREplRTNaUmhYbFhPWWFmYy1sZjFlbWZoN0hZTmxnaDN2Sy1SbHNk?oc=5",
-      "source": "블루밍비트",
-      "published": "2026-12-26T11:31:14+09:00",
-      "summary": "日 도쿄전력, 비트코인 채굴 자회사 매각…설립 4년 만 블루밍비트",
-      "keywords": [
-        "매각"
-      ]
-    },
-    {
-      "title": "M&A 준비 기업, 온라인 공개 정보 정비가 먼저 - 유스연합",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMWhWdGlpOGNtbHB1RzVJa2RMa1ZtY0NlUUJfRkVmTzBKWm55M1huQnZsVmlES1BjUVZKZ3U2a0JkTnNjcHJKZmVRSXhLZVppbEI0?oc=5",
-      "source": "유스연합",
-      "published": "2026-12-26T11:10:14+09:00",
-      "summary": "M&A 준비 기업, 온라인 공개 정보 정비가 먼저 유스연합",
+      "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-26T11:02:25+09:00",
+      "summary": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\" 연합뉴스",
       "keywords": [
         "M&A"
       ]
     },
     {
-      "title": "비트맥스, 비트코인 전량 매각에 주가 급등…DAT 사업 모델 한계 부각 - 산경투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtakNmNWgzOGxWRXZETUE2UW04YWstX3M1OTNDODktRHZVTGl0eEZBX3BUNnc0T1VXanVYMmpQZVB0cUhtY2t3NkI2STAwZ3dTanJYeFZ6U3UzSF9XczhxQmhlTG5UOFl0VDlZR2tWRXnSAXRBVV95cUxPWDBXYVFqODJaQTNibmQ2Z0NiR19SeERqX3pLN0VKRERoUHVFWDJpTjRiUDhwSkRiYVNBUzVwbXZDaE40R0FrUVB6N2hDeWkzUWotM0pUR25oaEU5VU5LWk53d0ViTHFnYndLbXFaOGJBUzNyOQ?oc=5",
-      "source": "산경투데이",
-      "published": "2026-12-26T10:53:24+09:00",
-      "summary": "비트맥스, 비트코인 전량 매각에 주가 급등…DAT 사업 모델 한계 부각 산경투데이",
+      "title": "셰플러 그룹, 1분기 실적 발표… 전년 대비 10.4% 증가 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5OTJFeDZYRVowZXJNbFJzV0sxMVVIUWYwNXZ1bnNDMEZ2TjkteWxEa2N2VW1tSXA2eXBUWkFKZ3VocnY4MnVoWllWWGc4a0Q4TVpOWl91RUpPWlUyWEE?oc=5",
+      "source": "다나와 자동차",
+      "published": "2026-12-26T10:37:26+09:00",
+      "summary": "셰플러 그룹, 1분기 실적 발표… 전년 대비 10.4% 증가 다나와 자동차",
       "keywords": [
-        "매각"
+        "실적발표"
       ]
     },
     {
@@ -333,26 +673,6 @@
       "summary": "혼다, 닛산 지분 인수 검토…전기차 배터리 협력 조건 서울경제TV",
       "keywords": [
         "지분인수"
-      ]
-    },
-    {
-      "title": "이익 10억 내면 시총 미달해도 상장 유지…새해 달라지는 증시 제도 - 마켓잉크",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaEkwWThRWjZ1XzV1VFhKOUM3U3BpQmdwVVlTSzFORjE3WjlLdTVua3NFOUY4OE1lYVV4eGhPS2F3aVl0VTR0WEx4el96NXAxdGZ0S1FxWjIzUFRERjJSWXF4RC03ZVN3M1RIeHlGNA?oc=5",
-      "source": "마켓잉크",
-      "published": "2026-12-26T10:11:17+09:00",
-      "summary": "이익 10억 내면 시총 미달해도 상장 유지…새해 달라지는 증시 제도 마켓잉크",
-      "keywords": [
-        "상장"
-      ]
-    },
-    {
-      "title": "SI 적자 함정 깬 제논…반복 매출로 코스닥 흑자 상장 - 동행일보",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13QTE0UHFqNWJKeVprd2NybDR3aFh3YzRBSnVMemtZZlZjaU85NVJ4V0JrVVN2bmFlWTgyTndNUEczY0pLNk9YcHFWVjRIcG1EeWZxdllmMmttNy1TTDcwUWpUc3VDaGdz?oc=5",
-      "source": "동행일보",
-      "published": "2026-12-26T10:07:00+09:00",
-      "summary": "SI 적자 함정 깬 제논…반복 매출로 코스닥 흑자 상장 동행일보",
-      "keywords": [
-        "상장"
       ]
     },
     {
@@ -372,46 +692,6 @@
       "published": "2026-12-26T10:00:01+09:00",
       "summary": "13년 만에 최악의 성적 낸 금…월가 \"내년 4500달러 회복\" 한국경제",
       "keywords": []
-    },
-    {
-      "title": "[NPL NEWS] 금융위, 대부업권 NPL 매입 쿼터제 도입…새도약기금 매입가격 상향·1조원 추가 매각 추진 - https://www.thedailyeconomy.kr/",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xT25oM2ZqN0lYNmJ1YXU3dzNyOHA0QjZjNWI2SFQ5NEZZdllWUWtRZmk1UFhnSVJTb3VYZkFsdkhQT21YVTh4TjhLUE5Vem5NNldIVFpYcEtvQTBDTXNWSXQwNUFQaXpTakxxRDdJd0Q?oc=5",
-      "source": "https://www.thedailyeconomy.kr/",
-      "published": "2026-12-26T09:45:00+09:00",
-      "summary": "[NPL NEWS] 금융위, 대부업권 NPL 매입 쿼터제 도입…새도약기금 매입가격 상향·1조원 추가 매각 추진 https://www.thedailyeconomy.kr/",
-      "keywords": [
-        "매각"
-      ]
-    },
-    {
-      "title": "살처분에 막힌 국내 대신 해외 뚫은 바이오드…34억 투자 유치 - 동행일보",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQUVrZFB0am55aFV0ZTdhSWI0UHJieWpTOS1RRVpqdE1tdklSTkdpTEZJQVlCRjJSLXBUcWkxQWhDd0ZvWXRCbXR6aWJQMzdzWTJvR1M4YmFqLWJzNFBCaGVobUVsT0JU?oc=5",
-      "source": "동행일보",
-      "published": "2026-12-26T09:32:00+09:00",
-      "summary": "살처분에 막힌 국내 대신 해외 뚫은 바이오드…34억 투자 유치 동행일보",
-      "keywords": [
-        "투자유치"
-      ]
-    },
-    {
-      "title": "공공기관 지방 이전, \"수도권 알짜 부지 민간매각 금지해야\" > 뉴스 - 지데일리",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1QzdDY1hwZ1BSVVlPOGNvZ2VwcFBtTnpodTA0RVNWcDVLaElranlRbzhaTnIxckZ4VnhWOG80ZjMwOW9RWW1waVpiLUNYRmRtVkpObzlTOTdjZkg1YS00UHdyU0tiR1d3NnZBVg?oc=5",
-      "source": "지데일리",
-      "published": "2026-12-26T09:32:00+09:00",
-      "summary": "공공기관 지방 이전, \"수도권 알짜 부지 민간매각 금지해야\" > 뉴스 지데일리",
-      "keywords": [
-        "매각"
-      ]
-    },
-    {
-      "title": "JPYC, 美 VC 투자 유치…누적 66억엔 조달 - 블루밍비트",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBidjlpejhtVUFGNGsxVmZkd0hKYWtJOVNkOTNxRmdOTnNsYi0yNVBqNWlSQTZIUzdQVjU5MFlKUFF6M0RWSDZnbnpqMlIxN1Qz?oc=5",
-      "source": "블루밍비트",
-      "published": "2026-12-26T09:15:35+09:00",
-      "summary": "JPYC, 美 VC 투자 유치…누적 66억엔 조달 블루밍비트",
-      "keywords": [
-        "투자유치"
-      ]
     },
     {
       "title": "손정의의 700조원 AI 승부수 '삐끗'…자회사 상장 보류 - 한국경제",
@@ -434,16 +714,6 @@
       ]
     },
     {
-      "title": "흑자 돌아선 '국민 내비' 티맵 매각…6000억원에 팔린 미래 경쟁력 - 월요신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GZmRLT241QUhKUUdGVFVRMDRpZkNBZWVDbU4xaDlHRkZwTGFITU55Y3Nzcmhma0Q5bFBCVFJkOHB2ek9kbFVWZGpwcEY5UVFZUENUM1BPYzVCZU9KWHFUSWJOMURhLTg1ZVE?oc=5",
-      "source": "월요신문",
-      "published": "2026-12-26T08:20:06+09:00",
-      "summary": "흑자 돌아선 '국민 내비' 티맵 매각…6000억원에 팔린 미래 경쟁력 월요신문",
-      "keywords": [
-        "매각"
-      ]
-    },
-    {
       "title": "한화證 \"자사주 매입 한도 풀어도 신규공시 제자리…내년초 소각 주목\" - 연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMHh1dEROd3NrR0JiMkFaNzZKV3JGMGtpQkdjMXRWeTdvS1ZmVHJSTXlWM0xOR0hzU3VVZlJsR1Npc1BPYWRaRjRpRGZTd3VldEViNHBVWDNyUnplbVlZWlYwVEtYZ0o5SlR1OTlTckk?oc=5",
       "source": "연합인포맥스",
@@ -454,54 +724,13 @@
       ]
     },
     {
-      "title": "[금주의 관심인물] '영원한 카우보이' 이스트우드·'세기의 재산분할' 최태원 - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRXzVJSGVOVlJxMHdXT3FfYVhBOFUwZWhxb2t5WTNxelZkNFlWSkF3V3c4SHBtRlJPU3EyeWM4dTlTMi1zNzJUcHc2WjdfdG91Qmc?oc=5",
-      "source": "매일경제 마켓",
-      "published": "2026-12-26T08:00:14+09:00",
-      "summary": "[금주의 관심인물] '영원한 카우보이' 이스트우드·'세기의 재산분할' 최태원 매일경제 마켓",
-      "keywords": [
-        "분할"
-      ]
-    },
-    {
-      "title": "[ETF워치]상장된 건 1200개, 거래는 50개 종목에 87% 집중 - 비즈워치",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oZ01Ya2xjUU54bEVIR0EyVy1Qak1BQ2lDOEJfUlZmOXZVbms2M05mMFY0Ui0xbGIza2EtQ1kwaHRnVWlULWhVUnZLa0h3dDcwdTBOVFF6NWdjdXJwYTJGR08xQmtZalRoVGc?oc=5",
-      "source": "비즈워치",
-      "published": "2026-12-26T08:00:03+09:00",
-      "summary": "[ETF워치]상장된 건 1200개, 거래는 50개 종목에 87% 집중 비즈워치",
-      "keywords": [
-        "상장"
-      ]
-    },
-    {
-      "title": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급 IPO'까지 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjVUtsUXAwWFBMNDV3NktHbG5YTWhlaHI0V014LXRHQU9RNkR4ZFpOcFBGVFZxNVFXRVpRblVNODRDRi12MGY1bkRiMTNZQQ?oc=5",
-      "source": "전자신문",
-      "published": "2026-12-26T08:00:00+09:00",
-      "summary": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급 IPO'까지 전자신문",
-      "keywords": [
-        "IPO"
-      ]
-    },
-    {
       "title": "고객 쟁탈전부터 M&A까지…K-뷰티 성장에 제조사 몸값도 '껑충' [뷰티풀위크] - 조세일보",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jTmVGU0RPUS03RV9fZ3ZZLWhrOW8weV9HdUdBSXNhbWhuYUtNSEpuRVBWeGNZSDlna1VKOGJzVGJTdU5kbkp0Tks3S0lLd090VUxxYk1PQ1dhTEF4VnJj?oc=5",
       "source": "조세일보",
       "published": "2026-12-26T08:00:00+09:00",
       "summary": "고객 쟁탈전부터 M&A까지…K-뷰티 성장에 제조사 몸값도 '껑충' [뷰티풀위크] 조세일보",
       "keywords": [
-        "인수합병",
         "M&A"
-      ]
-    },
-    {
-      "title": "영업익 두 배 넘는 자사주 매입…한샘, 자진 상폐설은 부인 - 더퍼블릭",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrLW9mQ0lCT2ZkeWduMzI4Qm1kc1ZiWjI2dVBhTC10bmVUV3N1cUo0UlZmOVMwRW5zbU40M0VZUk1OU0pLWl81M0toQWZuYlY5Z2FKeFU3bHRQeHpkeEtTdWI4bS1tN2otWXY40gFvQVVfeXFMTW5nVjJKLWtTcmN6eVRkSks1N1QtOEhpU0hXY1AxVXBKRmhkSDBjcU5jRGNMZnB3SEFkUXBtcF9MNlBvck1pdEloQm53Tlhnb0tzMDdmZTc3U2JBbWQ2STVUTzlLV0dBRmhyODQ5UkNV?oc=5",
-      "source": "더퍼블릭",
-      "published": "2026-12-26T07:49:19+09:00",
-      "summary": "영업익 두 배 넘는 자사주 매입…한샘, 자진 상폐설은 부인 더퍼블릭",
-      "keywords": [
-        "자사주"
       ]
     },
     {
@@ -516,26 +745,6 @@
       ]
     },
     {
-      "title": "▒종합 경제정보 미디어 - 이데일리IR▒ - ir.edaily.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uZXFFNUJ4dmk1c0d2SUxqM2dsYnV6NTFSeHkzS2p5NWROZ2wzN2V3RkxDaVhNUFQyTDVVUUQyU1gtVHd2RHBJemlHYzVwd21aaWJoQm9VT0c2RklBcDZ1ZDJXVQ?oc=5",
-      "source": "ir.edaily.co.kr",
-      "published": "2026-12-26T07:21:02+09:00",
-      "summary": "▒종합 경제정보 미디어 - 이데일리IR▒ ir.edaily.co.kr",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
-      "title": "상장주식 840만주인데 하루 거래량 6500만주···'회전율'의 의미 - 뉴스웨이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0d0xTVWNqaktjcE5RVHRoX19wQWsyZTJnZGNRNEhjQTB1N01MdzRnMHJuXzFGS2c5eVBwV2ZvXy1CRFVSaFUzMmhPUGVjd0xySWZXaDBRaHRPVjl4UWlGRnA5TjJETXVxY2c?oc=5",
-      "source": "뉴스웨이",
-      "published": "2026-12-26T07:03:45+09:00",
-      "summary": "상장주식 840만주인데 하루 거래량 6500만주···'회전율'의 의미 뉴스웨이",
-      "keywords": [
-        "상장"
-      ]
-    },
-    {
       "title": "[2026 IPO 결산②] IPO 주관 순위 지각변동…삼성證 1위·KB證 6위 - 뉴시안",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sRjR1Wk84ZTdOTFMydHE1bnhFNUxoZWRnQjJXenlCQmZ1MnJ4QkYzTVB1M0QtbUVDaTYwc003cU1HRDZWZUNYQkw0MkFPcEZFQ2hiUTNCQnlBeW9HVkRkSnZjYmdNcFdjQmFtSw?oc=5",
       "source": "뉴시안",
@@ -543,46 +752,6 @@
       "summary": "[2026 IPO 결산②] IPO 주관 순위 지각변동…삼성證 1위·KB證 6위 뉴시안",
       "keywords": [
         "IPO"
-      ]
-    },
-    {
-      "title": "코히어 알레프알파 합병 완료, 캐나다·독일 주권형 AI 한 회사 됐다…직원 1000명 넘는다 - 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TQ2RrUjFBTW8yOEFSaE4wNkFRdnRTeFJYQW52cmRUTEZiN3ppRzhOYUdsZkhEWFNhMlR3ZnVudEtQU0hGdXpiVlRrMWh4Vl9iTjBJOGVrNW1uNGQzWkUxdE4tOVhaQVU?oc=5",
-      "source": "제민일보",
-      "published": "2026-12-26T05:58:12+09:00",
-      "summary": "코히어 알레프알파 합병 완료, 캐나다·독일 주권형 AI 한 회사 됐다…직원 1000명 넘는다 제민일보",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
-      "title": "\"SK 주식도 분할\"...'가문 후광' 아닌 '기여도'가 결정 - YTN",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2NTVnTlQ4d1RHVXM2bzdyaHRhLU9mcVBydDM2STlRVFZUZlI2bjRUZC0waEVGZWFTRHo5WHUtMXhPWHhUMWZaNE4xSGVBWHk2T0VVOVpudDA3Sm1tMXVnNmJxYU9iNG5mU2UxUUMyRQ?oc=5",
-      "source": "YTN",
-      "published": "2026-12-26T05:43:00+09:00",
-      "summary": "\"SK 주식도 분할\"...'가문 후광' 아닌 '기여도'가 결정 YTN",
-      "keywords": [
-        "분할"
-      ]
-    },
-    {
-      "title": "손정의의 5000억달러 AI 데이터센터, 자금 조달 난관…자회사 상장 보류 - 디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zUG9sU1dpQ2kzVUxUY2gxSGQwZHF0NVYtTUVxUEEwQ1JULXd4dmlCNG1iLWpjc21ma2hUWnN3TFpfMXRSODNxR2dKUUtnUjZVd0RIYnN5YUIySldUQVlJRFo4NWo?oc=5",
-      "source": "디지털데일리",
-      "published": "2026-12-26T04:35:31+09:00",
-      "summary": "손정의의 5000억달러 AI 데이터센터, 자금 조달 난관…자회사 상장 보류 디지털데일리",
-      "keywords": [
-        "상장"
-      ]
-    },
-    {
-      "title": "혼다, 닛산 지분 '수%' 인수 검토…전기차 배터리 협력 조건 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laHFRREx3ang5WFNPTmFDUGk5bVBBQTBZNkVwSzI5cVVrYW9TazhnZ1c0Z0FfTnYyS0N3V3EtZEplQVhpYkowQmhKYUdDanRpcjFiOWV4THBaN01TUWc?oc=5",
-      "source": "뉴스1",
-      "published": "2026-12-26T02:55:53+09:00",
-      "summary": "혼다, 닛산 지분 '수%' 인수 검토…전기차 배터리 협력 조건 뉴스1",
-      "keywords": [
-        "지분인수"
       ]
     },
     {
@@ -606,26 +775,6 @@
       ]
     },
     {
-      "title": "전환사채를 대표 가족에게 싸게 발행하면 배임인가요 - 로톡",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95eS1RX19vYVZSUXBoNDl3c3RCM3JTajhCYUpPS3ZYZ3VEUlR0TXlmOFFBNlVBN1E2UFRJd09aVUxuQjZTbVA5VnRHSHlFLVk?oc=5",
-      "source": "로톡",
-      "published": "2026-12-25T23:48:26+09:00",
-      "summary": "전환사채를 대표 가족에게 싸게 발행하면 배임인가요 로톡",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "앤트로픽 상장 후 최고가 157달러… 스페이스X와 시총 격차 80억달러 - 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lWlNuaXlpek9uMFR3ZXUzU2F5ZnRybFJRVnd6WjM1R0tRdkgtblBpZF9UYnFwMHMzbDRXRnUzTXVzU2s3bENTWXROUmt4bEdFYUpPbjNpNGxXZjJqckFGWFEwajFXN3hQV3c?oc=5",
-      "source": "천지일보",
-      "published": "2026-12-25T23:21:55+09:00",
-      "summary": "앤트로픽 상장 후 최고가 157달러… 스페이스X와 시총 격차 80억달러 천지일보",
-      "keywords": [
-        "상장"
-      ]
-    },
-    {
       "title": "지역은행 흡수 합병 우려에도 경남 정치권은 무관심 - KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4ZzJ6X1RDOEVSS0VSV3lXaGpxVTllSllsOUR0N3Z1N1R4ZFcxNlJnMGhkQU02TVhnUTlsSTlPSTI4UzFSQzQxbmtualI1bTQ0enJNWGk5MWVFWW8?oc=5",
       "source": "KBS 뉴스",
@@ -633,16 +782,6 @@
       "summary": "지역은행 흡수 합병 우려에도 경남 정치권은 무관심 KBS 뉴스",
       "keywords": [
         "합병"
-      ]
-    },
-    {
-      "title": "공모액 44% 줄어든 IPO 시장···새해 첫 주부터 재도전 - 뉴스웨이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOM2xwQVJkRjllTFNfdnYydzNUd3hiLUE1bGVHdVhnM1pOVXk1WE83OXdBM0U0NEFoV0JXaTlNZXZzYXNqLWhJLUd3WDlCaFhYeUNoR0NCcGRtTkQyLVVaUEpBUkVyNml0d3c?oc=5",
-      "source": "뉴스웨이",
-      "published": "2026-12-25T21:35:35+09:00",
-      "summary": "공모액 44% 줄어든 IPO 시장···새해 첫 주부터 재도전 뉴스웨이",
-      "keywords": [
-        "IPO"
       ]
     },
     {
@@ -666,13 +805,31 @@
       ]
     },
     {
-      "title": "미래에셋컨설팅, 디지털엑스 305억 유상증자 철회…지분율 97.84% 그대로 - 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wTUJuM0tycFF4S1lYQ1Vaams0aXhjS2lVamxid29fd2QtV0hpd3R0WnN6WllLZ3lYZlZVVG93MTc2YXhYR3E3ckExbGVKMG1aZWRqN3JkREpEbS1WN09LUXBmb1JhbDA?oc=5",
-      "source": "제민일보",
-      "published": "2026-12-25T19:13:12+09:00",
-      "summary": "미래에셋컨설팅, 디지털엑스 305억 유상증자 철회…지분율 97.84% 그대로 제민일보",
+      "title": "[심층] ‘박현주 미래사업’ 디지털엑스 305억원 유증 철회…코인 급락·지분 규제 겹쳤다 - 알파경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFT3NscHhIYlRYSnlEektRQTJlVS1EOHl4dm5oYWVacmZ2U3FQMklmQUU1cWpRWE9MeEtZaFZqYlBteXNUczRnZnhSVkE4YjJiSzFTNkE2VGRKMVc5d1JtTW9KX3BwdnFmdk5sbUhR?oc=5",
+      "source": "알파경제",
+      "published": "2026-12-25T17:12:07+09:00",
+      "summary": "[심층] ‘박현주 미래사업’ 디지털엑스 305억원 유증 철회…코인 급락·지분 규제 겹쳤다 알파경제",
       "keywords": [
         "유상증자"
+      ]
+    },
+    {
+      "title": "“돈 되는 기업만 생존”…2027년 전망과 투자전략〔JP모간 분석〕 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JRVdJT0VmdElsNV9YbnRRYWdlWEFCa0xqUVNQdUdvRnFSbG5pTTdOTHdKZWJ4R2pKY1A0WWQ3UTdmVGJPN3VPM1BPVVUyMzloc2RPUnZYQXRuUQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-25T17:00:00+09:00",
+      "summary": "“돈 되는 기업만 생존”…2027년 전망과 투자전략〔JP모간 분석〕 한국경제",
+      "keywords": []
+    },
+    {
+      "title": "890억 배당받았던 MBK, 골프존카운티 매각 전 추가 회수하나 - 한국금융신문",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80R25qY3hPQVpNVDVzUGVpT05lU2hYV1htZFJmMTdDMXZQd1lhcU4wWXpLWkxqU3Jzd2tTQkk2SkJqQjVxRWhHN3VkR2xCcFEzOHIxY2V0OVFwenJ3MkZna1B0RTNBUVlnZDQ3cURWN0w1UkJVWEhPRElSMA?oc=5",
+      "source": "한국금융신문",
+      "published": "2026-12-25T16:25:34+09:00",
+      "summary": "890억 배당받았던 MBK, 골프존카운티 매각 전 추가 회수하나 한국금융신문",
+      "keywords": [
+        "매각"
       ]
     },
     {
@@ -691,26 +848,6 @@
       "summary": "골드만삭스, 티맵모빌리티 지분 81.5% 6천억원에 인수 천지일보",
       "keywords": [
         "지분인수"
-      ]
-    },
-    {
-      "title": "\"배당보다 자사주 소각이 100번 낫다\"…주가 상승에 유리한 이유 - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZVUkwYV9BU0Z1ZnpoLXZQWkNZYlhFcld6TndhZ2ZyZUMwcWpGcVFKaFVxNTZYeGhGMGpxY3VlYlJVRWdqQ3NvRllXR0RfOTFvZHU4VWFwRjZJZw?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": "2026-12-25T15:51:39+09:00",
-      "summary": "\"배당보다 자사주 소각이 100번 낫다\"…주가 상승에 유리한 이유 파이낸셜뉴스",
-      "keywords": [
-        "자사주"
-      ]
-    },
-    {
-      "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류 - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFhOV2EyWmJlVE9sdGViNUphcEZuVkY1SFZ4RFVfWXhCQ0NFeVc4OXFLeDZRb3Y1aVpCa1RBLXlmWnlwWks0M1JVVjBTeXE1V09zRmFyUGtOZU53azdyY191eW5rc1U2TFU1QWFQNm5pQ3U1ZVRFcjV4eTlZa0hJcA?oc=5",
-      "source": "이데일리",
-      "published": "2026-12-25T15:36:18+09:00",
-      "summary": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류 이데일리",
-      "keywords": [
-        "상장"
       ]
     },
     {
@@ -734,23 +871,13 @@
       ]
     },
     {
-      "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ObmJDNHIxTHlnWnY1NXFCSm5OQ3J1NzVfWjAyVFlEUXJlSFRVOHcycUFIRlZzOEVacV9XaldMX1I0S1JIY0VHVnl1Mk5FSWV2emQ2UjVacXdDQQ?oc=5",
-      "source": "한국경제",
-      "published": "2026-12-25T15:00:53+09:00",
-      "summary": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격 한국경제",
+      "title": "[네오위즈 리빌드]③ 자사주 100억 소각하고도…197만주 남긴 셈법 - Daum",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQMVp3Yl9kckJrR2g2WUozdk1adEh0bGttaTNRWk44TU5sY1lXNG5DUmlJNnlGemEtVUxsWTJCZjNYSmZGdzRhQ2pUQQ?oc=5",
+      "source": "Daum",
+      "published": "2026-12-25T14:41:14+09:00",
+      "summary": "[네오위즈 리빌드]③ 자사주 100억 소각하고도…197만주 남긴 셈법 Daum",
       "keywords": [
-        "상장"
-      ]
-    },
-    {
-      "title": "제품 다 만들었는데 판로 '막막'…다른 창업자에 팔아볼까 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5meldEU0laaXQ3RnR4MHF4X1Z1UTZnN2dPRV91Z1VYZWZpcEJVc25xNnlXbnVwSTRueDRtOUh3Y2pCckltLWxfS283X1dOMWNPNjdfRDFfcnRpZw?oc=5",
-      "source": "한국경제",
-      "published": "2026-12-25T14:46:51+09:00",
-      "summary": "제품 다 만들었는데 판로 '막막'…다른 창업자에 팔아볼까 한국경제",
-      "keywords": [
-        "인수합병"
+        "자사주"
       ]
     },
     {
@@ -764,24 +891,13 @@
       ]
     },
     {
-      "title": "케이뱅크가 가른 증권사 IPO 성적표…내년 대어 출격에 판도 바뀔까 - 데일리한국",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0c0l2SWhYTmt0LVRRUWw0b2pSZ1lEd3dHQXRZak1zOTFicURxV080Y3cyRERLeEZTSUJvb0RlcF9uSFF2Z3pNbVhFcDJPODFtQVpXeHF2M0JjcHgyNENRbVFJTmIyVzlFVkJfZUtCNNIBc0FVX3lxTE9EVzlPUmZWYlM1eGpWMEFoZURKOHFBSi0xOU1DWmFlSUdUbHJhb3NCYmJRQ2J0MGFNWUlfY085Y3BGRU15X3A3VXh0SzkyR3V5YmhpTVJHQl9JcTR4YjRMbHJvQncwWFNwa09zck1wSm0tRHc?oc=5",
-      "source": "데일리한국",
-      "published": "2026-12-25T14:00:00+09:00",
-      "summary": "케이뱅크가 가른 증권사 IPO 성적표…내년 대어 출격에 판도 바뀔까 데일리한국",
+      "title": "올해 S&P500 자사주 매입 1조2000억달러 역대급…AI 수혜주 주도 - www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1INmJZRUZUZWhkVm1UVGZtajBYeE42MXhlYmJQX3lKeGJTNHc4NTZvd3hyMmpoZ1pFNHNYTGJuY1p0ZXVKRDJCajE2TTBZVlhrNUo4UkpUUmdxUllWR0JNM01RRGhNUzla?oc=5",
+      "source": "www.ebn.co.kr",
+      "published": "2026-12-25T13:43:06+09:00",
+      "summary": "올해 S&P500 자사주 매입 1조2000억달러 역대급…AI 수혜주 주도 www.ebn.co.kr",
       "keywords": [
-        "상장",
-        "IPO"
-      ]
-    },
-    {
-      "title": "테슬라 3분기 실적 발표 후 주가 10% 급등 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQjd2elJyMm1BbEUydTQ5OUs0V3dmQVdHcFhONHFnRmowNGswdVppeGV4clRZZG1uUmpyZFk2THRtMFF0eWJWMEpzUG8wLUNMSVB6LVZkZXNndXN5S2c?oc=5",
-      "source": "다나와 자동차",
-      "published": "2026-12-25T13:32:36+09:00",
-      "summary": "테슬라 3분기 실적 발표 후 주가 10% 급등 다나와 자동차",
-      "keywords": [
-        "실적발표"
+        "자사주"
       ]
     },
     {
@@ -841,8 +957,17 @@
       "published": "2026-12-25T11:00:00+09:00",
       "summary": "[딜 브레이커] 거래 구조 따라 달라지는 영업계약 승계, 미리 점검해야 블로터",
       "keywords": [
-        "인수합병",
         "합병"
+      ]
+    },
+    {
+      "title": "골드만삭스, 티맵모빌리티 지분 81.5% 6000억에 인수 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QcUc5VlV3TXd0RjhlcWNCQ2pWTDd4M0RBV1VmQWhzb2U1bmU5TVVrMEV0ckVJRHBWSjJGcWxTVFNPUWRTWjY4MzFva2J6enBQN0HSAVNBVV95cUxNaFkxNjJRalJoX0xmRzZSZjlsOFVfYTRpU01JWmhVbWJTejBOSkpUZFFNSU02aFpJWTR1azQweUQtSWJNLU5aeURQcDZhX3pwX2I4cw?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-25T11:00:00+09:00",
+      "summary": "골드만삭스, 티맵모빌리티 지분 81.5% 6000억에 인수 서울경제",
+      "keywords": [
+        "지분인수"
       ]
     },
     {
@@ -853,6 +978,26 @@
       "summary": "피렐리, 가상 센서 스타트업 라이드센스 지분 인수하며 사이버 타이어 고도화 추진 다나와 자동차",
       "keywords": [
         "지분인수"
+      ]
+    },
+    {
+      "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jdFVBOGppelNINzVjY05fdHBITU9ZcXBWWE42SmhxR1h0ek5PY0tJSC1OMVhvU2N3NXZoajFva3JUNWRRWE9qREp6ZGQ0QQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-25T10:34:26+09:00",
+      "summary": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격 전자신문",
+      "keywords": [
+        "상장"
+      ]
+    },
+    {
+      "title": "美 S&P 500 자사주 매입 사상 최대 전망…빅테크 줄이고 AI 공급망 늘려 - 위키리크스한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0MEZRaGRGX29PTmVRcktOWDdmdnJiUE5GU0pmZFNBMXEtdGY0U3lOeF9uQkZIX2pVNEJoc3Fqb1cwcE1JWXRXeDdKdXpBQXVhNWc5WXhpWVpxLWsxZ3AtbXoxN3lPQTdDNzRCMXNjVi0?oc=5",
+      "source": "위키리크스한국",
+      "published": "2026-12-25T10:32:00+09:00",
+      "summary": "美 S&P 500 자사주 매입 사상 최대 전망…빅테크 줄이고 AI 공급망 늘려 위키리크스한국",
+      "keywords": [
+        "자사주"
       ]
     },
     {
@@ -877,7 +1022,7 @@
     },
     {
       "title": "수 조원 매출을 달성한 한국 중견 게임사들, 전략적 M&A에 비결이 있다 ﻿[게임 인더스트리] - 동아일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85UU42MVl5SHBuMFU5V1lQdW1LU2Qta24tOUt1bmhEaERORlkxa0otYUdzR1l0SnJXaFBDM3Y0M0N6R09BZ1BldW5oX3VPUWc0SElwa1ozZlVYVWpPYjB6MlJRd2RGd9IBZkFVX3lxTE85UU42MVl5SHBuMFU5V1lQdW1LU2Qta24tOUt1bmhEaERORlkxa0otYUdzR1l0SnJXaFBDM3Y0M0N6R09BZ1BldW5oX3VPUWc0SElwa1ozZlVYVWpPYjB6MlJRd2RGdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PZy00N19penRrTG1KZDlqdEoxTVRWMHRaTkFMMGhhNUdXeDBRQzVSUS1DQWFmTDJyVXdHTmNVcVJJM2FsemM0bWl1S0dldmM4YVM4ZDVvbzlFSlRlMjBqSXhWc3FwU0phcnByMjJRRdIBZkFVX3lxTE85UU42MVl5SHBuMFU5V1lQdW1LU2Qta24tOUt1bmhEaERORlkxa0otYUdzR1l0SnJXaFBDM3Y0M0N6R09BZ1BldW5oX3VPUWc0SElwa1ozZlVYVWpPYjB6MlJRd2RGdw?oc=5",
       "source": "동아일보",
       "published": "2026-12-25T10:00:00+09:00",
       "summary": "수 조원 매출을 달성한 한국 중견 게임사들, 전략적 M&A에 비결이 있다 ﻿[게임 인더스트리] 동아일보",
@@ -896,11 +1041,11 @@
       ]
     },
     {
-      "title": "[네오위즈 리빌드]③ 자사주 100억 소각하고도…197만주 남긴 셈법 - 블로터",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tZ294akMzdm1WeGxkNkVaakFRcnd5STZfVWJNNlZ6b2d6VFpaZFF1V21adHUteHI2dDBpcTF4dW00YUJ4TE5ISnBETXp4MzNadUxHR25YS1gxTTZmejQwdDBGT2VLTHMw0gFsQVVfeXFMUERoZ3lCNlFaWEVZOVBPcHVGOW1EaFVXZDl6amJZXzBrNHBOTi1fLV93OE5NUFVOUHpUYkJOUkFVT3Z0WElJNHhKeFhCNnhVN3loT2M5YzJ4Qm04VF9QUWxiZmd1dG4zYXRqeWww?oc=5",
-      "source": "블로터",
-      "published": "2026-12-25T09:30:00+09:00",
-      "summary": "[네오위즈 리빌드]③ 자사주 100억 소각하고도…197만주 남긴 셈법 블로터",
+      "title": "올해 S&P500 기업 자사주 매입 1.2조달러…사상 최대 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nQzBJaDFnX3BCMlBNMXExdXRlU3dDQk1KWERTMXVSMmY5bXB0Q0Z2bWgzVmkwOGZhb3IzNFN5RVpaV3RKa0llQTZ6WHFNd3cyN0ZuOA?oc=5",
+      "source": "이투데이",
+      "published": "2026-12-25T09:21:00+09:00",
+      "summary": "올해 S&P500 기업 자사주 매입 1.2조달러…사상 최대 이투데이",
       "keywords": [
         "자사주"
       ]
@@ -916,13 +1061,31 @@
       ]
     },
     {
-      "title": "포르쉐 AG, 1분기 실적 발표... 전년 동기 대비 12% 감소 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxQlFtaEl5MEh1VWVUTUFTMDhudnNHUXRmMzRlVk1QcjYyZmtRSlNOUUlleVg3TGpJbzFNWi0wa1RBOVdOeXlPYXhHS3NteXVfa2FGZTRUWTJwS2l0R2c?oc=5",
-      "source": "다나와 자동차",
-      "published": "2026-12-25T09:11:28+09:00",
-      "summary": "포르쉐 AG, 1분기 실적 발표... 전년 동기 대비 12% 감소 다나와 자동차",
+      "title": "올해 S&P500 기업 자사주 매입 1600조원 전망… 역대 최대 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdjMzajQtLVU5RzUwbmVxNk5EdlhhWTBWN0stQWxPOGxCRDBVLU5Mb1VMWkRtcnUzNVJxWGtRa1h2a1ZzcEVCbGdHdDZsa3YwdUFHY20zZGJJTVhBRFhyVnBoa2N4VVhnWnVNdC1QblVFaWNMR3BtaUE5SG5nYkhYQmZaSmtMbzNoTjlMaTNmWm5FTXNVd2tQOUV0NVpsd9IBsgFBVV95cUxNVENsZW5DM2xkQU9pNldrMTBWZEh6a2Y2ZVZjWlNId25xUlAzRGV6djJoSEdnUUc4YVdrRkRGMTR1OEh3dFlRaG5JVWxHd0JidG4weFB0RG1xQWZRVmlhWVNqZWdWV2pzc3ZqeUpUWlVrZGxLYUcwaUVCMFM4LU5hOEdlVV9YMS1nekppN2RUdm1xb2RiaDNoS1pMT0hKWWdTS1YxVk5ncW5Xa2ZKdGdJMlFR?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-25T09:18:00+09:00",
+      "summary": "올해 S&P500 기업 자사주 매입 1600조원 전망… 역대 최대 Chosunbiz美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어 한국경제엔비디아·샌디스크의 통 큰 베팅…美 자사주 매입 신기록 전망 파이낸셜뉴스",
       "keywords": [
-        "실적발표"
+        "자사주"
+      ]
+    },
+    {
+      "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80VE5vZjIya1ozQzB0RUNOMGFhemtZb25WZG01OGx2YTZJN0ZqUlJHTGRra3B5U0pvMVl0S1NzQ2tKY0Jub19Lbm5MREVXWUJvTnBPRHNJREVLUQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-25T09:00:04+09:00",
+      "summary": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X] 한국경제",
+      "keywords": []
+    },
+    {
+      "title": "[9440억 재산분할 확정] 배우자가 물려받은 재산도 이혼할 때 나눌 수 있을까? - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWZKMG1sazBidjhxUEtwNjNsajl1TXVwQ21OTlRGUTNCZnJlaTk3Um1UXzR1TXhmdktPNF92VTQ2dkdlNkdqTlNoWGtma1R5YU1XV1dDZ0Q4bkxzYmYtZHJjOG1KSFI5dzBqNUVCWG1hLWhzQzZSVGJZQzVwOEhCOUdLbHhrbDg?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2026-12-25T09:00:00+09:00",
+      "summary": "[9440억 재산분할 확정] 배우자가 물려받은 재산도 이혼할 때 나눌 수 있을까? 네이버 프리미엄콘텐츠",
+      "keywords": [
+        "분할"
       ]
     },
     {
@@ -948,9 +1111,19 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ed3IwN2k0aHhrNi1Qd1lHTWEwT0QtMWI2UmZVaE85RFdzTTE4NHNTWVZvSXV0SkZNSzlqNExGVF9pSmxENFQ3U1pZb3hrR21kaTVNVXdXR25MVTDSAWBBVV95cUxOdUxpb2lkMVRWSldYZGpNWVBVVnZoSDk0aUc3dm42Wkx3TVBfQVo4cllnc1Ztc1ZKVXkxZ1QxLVZkVVIxUXh5bzVveFpPZ0Y5ZTZ0Vko0cHpwRGVTZTAyYm8?oc=5",
       "source": "연합뉴스",
       "published": "2026-12-25T08:28:56+09:00",
-      "summary": "올해 S&P500 기업 자사주 매입 1.2조달러…사상 최대 연합뉴스올해 S&P500 기업 자사주 매입 1600조원 전망… 역대 최대 Chosunbiz美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어 한국경제",
+      "summary": "올해 S&P500 기업 자사주 매입 1.2조달러…사상 최대 연합뉴스",
       "keywords": [
         "자사주"
+      ]
+    },
+    {
+      "title": "Lunit and MBD Diverge Amid Overhang Concerns: Lunit Plunges 24% as MBD Reclaims IPO Price[K-Bio P... - 팜이데일리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44RUpaU0VjMUh5Y1NWUjJSejluYWJnTi1HeXZJMlY1UHMycTR0TlEtY3pib2lySndJbHBiUlJUU1lRMElFcVFhNmcxQklpemtWLXpWVmhRVFNzelVCTF9ReTJnZlVuNEZsYjZLRFVB?oc=5",
+      "source": "팜이데일리",
+      "published": "2026-12-25T08:20:04+09:00",
+      "summary": "Lunit and MBD Diverge Amid Overhang Concerns: Lunit Plunges 24% as MBD Reclaims IPO Price[K-Bio P... 팜이데일리",
+      "keywords": [
+        "IPO"
       ]
     },
     {
@@ -981,36 +1154,6 @@
       "summary": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림 연합뉴스",
       "keywords": [
         "IPO"
-      ]
-    },
-    {
-      "title": "인수합병 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03Vmoybl9hQVo4TkRsVkRQWlBwT05XM1ZXZjZPRE56dkltRU9Xc3MxQ0VQc25TWmdteTFxUTFvZ0ROOTMtT3FsR2FPdy01c1J5T0NIci1yTDJsQWFlZXpVWDBZdkRPZGg1aHhQVXM1ZktGTGFNbmZOaw?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-25T06:06:20+09:00",
-      "summary": "인수합병 TradingView",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
-      "title": "인수합병 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtUGdwWHl1dnNOall6d3lkOHNOazZ1VGNNeXJOX3kzV2lxOVJpbkJMeEt1TUthMmU4bnJJcmJxcm00QVFOMTc4U1pNSEEzRnpOV2k2UHJlWUt5ZFlGUjhON2xXZDdaNENOZjZiU29WRE1ibjBQVzRv?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-25T06:06:20+09:00",
-      "summary": "인수합병 TradingView",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
-      "title": "인수합병 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yV0hPMkNVRXJINnR5dEFxQWdVZHQwWDlBd3BSSnhKMUFLT1JSM1lxYXR2LW96QmkzMDE1bDhCQmtUSi1iMkNzNk5laVdNMmgzT25TZmxkeDZMT0xESGo0dnp2NHdnNE1IdGMtbEpJU3lXX0pmN3Q0?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-25T06:06:20+09:00",
-      "summary": "인수합병 TradingView",
-      "keywords": [
-        "인수합병"
       ]
     },
     {
@@ -1064,6 +1207,16 @@
       ]
     },
     {
+      "title": "AI 녹음기 플라우드, 7300만 달러 시리즈A 투자유치 - 와우테일",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCUzV6eDJ3Mk9ydHdhU3Z3Tk5FY1YwUnBuanVvS251MHhwc1A3Y2wxVjhpTzVOX1pFM1FBV2Z6OUctRkpTNWtSTVJfT3BwblU?oc=5",
+      "source": "와우테일",
+      "published": "2026-12-25T05:08:54+09:00",
+      "summary": "AI 녹음기 플라우드, 7300만 달러 시리즈A 투자유치 와우테일",
+      "keywords": [
+        "투자유치"
+      ]
+    },
+    {
       "title": "[아듀2026] 대형사는 해외 M&A, 중소사는 줄파산… 엇갈린 K게임 한 해 - IT조선",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnYXhHV0tYNjZ6SDFEb2pkSVd0VGxDMENkejQzRzV5dkdEcEczS1d5RVNJX3dmTnZGS25STkF2a0E0NGJ2Tm1KS2N2RGp3TkQ5ZDBhY1dqdUtxN0FBcHdkTzh4dW9VampGclg1akZlb3rSAXRBVV95cUxPenBzdWhvVjNTUlVsM0F4SWhMMGpYZlA1Z2p6LVV5LVZHTGdtM2w4NkVYTEw5XzBvbk0zVk9QcGcwZ0s4dUttWklXa0pzMDB3SDROVkp4WFlNRnU5emhOVFIwVmRYXzNWV1IzNzhJLWhUYmtKMQ?oc=5",
       "source": "IT조선",
@@ -1080,18 +1233,8 @@
       "published": "2026-12-25T01:07:32+09:00",
       "summary": "팔로 알토, 올해 12건 M&A…자체 성장률 둔화·인수 리스크 부각-로젠블랏 이데일리",
       "keywords": [
-        "인수합병",
-        "M&A"
-      ]
-    },
-    {
-      "title": "BYD, 르노 지분 인수 두 차례 시도…유럽 공장 확보 노림수에 르노 거절 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2d5MHk1eXJzOFFaVERKTFFWQXpRMS1IVlBnR0k2dmhZNjdYWTBoVmk3MEtSREFzaDRmbmM2Y1U3N1FodmRXeEFHREtvak5JcjhFVDQ0aGhidlpGdHkxNjNCLVgzRGxCNjNyNmJzXzdCSExzOGNZYkJEbHh3YnFlbzRmWWxGZTBoMGttdVZwQXlFN3dkRXc?oc=5",
-      "source": "다나와 자동차",
-      "published": "2026-12-25T00:29:54+09:00",
-      "summary": "BYD, 르노 지분 인수 두 차례 시도…유럽 공장 확보 노림수에 르노 거절 다나와 자동차",
-      "keywords": [
-        "지분인수"
+        "M&A",
+        "합병"
       ]
     },
     {
@@ -1122,16 +1265,6 @@
       "summary": "GM, 혼다로부터 크루즈 지분 인수 완료 다나와 자동차",
       "keywords": [
         "지분인수"
-      ]
-    },
-    {
-      "title": "디지털엑스, 미래에셋컨설팅 대상 305억원 규모 유상증자 철회 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSUsxclRROHVwR0VMV29Ca0RxaXJtM3pCaEM1SHlJb19MdWxFMkkyUHB4WkZMc2N4TW9DdDlkcGdqVFF1Y0VBXzZKOFhyNkdWVmRIMXVNNW9RaVJjU0xPdThzRW9zRGF1RWFPamJsNjFKMVNzbjAtWFdWZGpwZ0FPTDFnTHQ5VlpH0gGcAUFVX3lxTE1zSkZVYnZ6cnhVdUw5dmxINE1rVGFvS0x4VVRFNG9OcEJQN2JoTWozenMtSEFCOUxCYXVaMWZWb2UwRUNVMzJxTWFJY0NsTTctVWRRSXNSSGE5a1Vydkd0c1hQZURrYVF1M2thdDVOMkdKSjRRRU4wbjRNeGJ0WTk0WFZ5bU1td0VSbktGX29HY1FueWU5NE1vc0dLSw?oc=5",
-      "source": "Chosunbiz",
-      "published": "2026-12-24T22:42:00+09:00",
-      "summary": "디지털엑스, 미래에셋컨설팅 대상 305억원 규모 유상증자 철회 Chosunbiz",
-      "keywords": [
-        "유상증자"
       ]
     },
     {
@@ -1251,52 +1384,13 @@
       ]
     },
     {
-      "title": "다보링크 채무상환용 전환사채 정정…5회차 잠재희석률 73.24%, 기존 주주 부담 - 데일리연합",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xbGFwREIzQzd4amV3dUkza3pucUIzemdFZ2R0Wnp3RUF3N2JuNk1VS2tGeFlDNkFNaVY5Z2ZEWXByREdjUnRYQXBZeHpvb2VQX2pOZi1qc2dScVB0Tk8xeA?oc=5",
-      "source": "데일리연합",
-      "published": "2026-12-24T18:40:02+09:00",
-      "summary": "다보링크 채무상환용 전환사채 정정…5회차 잠재희석률 73.24%, 기존 주주 부담 데일리연합",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "디지털엑스, 미래에셋컨설팅 대상 유상증자 취소…305억원 규모 - 블루밍비트",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PYVdrVERlbE5idjZqa25qLWc5SWUtb0dHYnpSR05OTFlTdHlLUnVCUVdOa2VxOWRWTkRpZlpzVXRoYUFKaWc1SG5adUVfNTFS?oc=5",
-      "source": "블루밍비트",
-      "published": "2026-12-24T18:35:25+09:00",
-      "summary": "디지털엑스, 미래에셋컨설팅 대상 유상증자 취소…305억원 규모 블루밍비트",
-      "keywords": [
-        "유상증자"
-      ]
-    },
-    {
-      "title": "한화오션, 전환사채 발행안 정정…현금 조달 효과와 주주 희석은 납입·전환 조건에 달려 - 데일리연합",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rbWFnZF9NaUx5dGdNelhCSHNNRDhBYVRwc0ViTlYwUUUyTWFnT21YY1Q0WGh6YmZ6TXFWSUNTQmNSNTJEUTRVVGNOaVRBSGphMzFBQnpsSGh5TXgtc2RQWg?oc=5",
-      "source": "데일리연합",
-      "published": "2026-12-24T18:30:03+09:00",
-      "summary": "한화오션, 전환사채 발행안 정정…현금 조달 효과와 주주 희석은 납입·전환 조건에 달려 데일리연합",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "미래에셋컨설팅, 디지털엑스에 305억 추가 출자 취소 - 연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTFhnajNSV1pvYWZ1WTRhNHEyRlNWaXJoYU5GYk1UdUhXWTFCVGhSQW95V0c1MEU1LVJKclZ5eUxwZHl1NzR1WkFOanZENmhfUnRPZ01uaFBHUTQtSGI2Rk1xWHdKYTZ6OF82S2IyMTU?oc=5",
-      "source": "연합인포맥스",
-      "published": "2026-12-24T18:23:40+09:00",
-      "summary": "미래에셋컨설팅, 디지털엑스에 305억 추가 출자 취소 연합인포맥스",
-      "keywords": [
-        "유상증자"
-      ]
-    },
-    {
       "title": "[티맵 M&A] 골드만삭스 체제로…기존 IPO 약정 정리 - 블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XTDBDaVZNUEVBS1hZYWd5Z3pvMm02cVpUZFh6ZEpJeUY1dVpuQ21sMTJGZzI1SnRGMGtGSVd0cTA3eURDeF85R2hQSXRVcmZYeUlCaGp5bjdlMmI5Y0x0Q1VuWjZHQkd60gFsQVVfeXFMTVh4cnRBcE1hWERCWUR3b1dEYUdvREl3M2xUQTNSSG1Rd0FwUFhBbmNVUUFGTW4yVkNheEN0ZUZxOXlIUC1Jem9HWlN1eEhrc2l1cWxCMUZvWlNMbGJMbkdGWjdKNjJLd0J5eV9f?oc=5",
       "source": "블로터",
       "published": "2026-12-24T18:22:52+09:00",
       "summary": "[티맵 M&A] 골드만삭스 체제로…기존 IPO 약정 정리 블로터",
       "keywords": [
+        "IPO",
         "M&A"
       ]
     },
@@ -1359,16 +1453,6 @@
       ]
     },
     {
-      "title": "CMES Robotics, 로봇 구매에 100억 원 전환사채 조달 계획 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVV93T3J3SFBLZDRHelJLLVRwLXU4Qk1QVldyZGxkUkpnWEtURWF2U2c3QVNwaXFHUUdVa1lMTnJrS3Rta1JSY0pLS0ItQnU4RXBQRHhMNmJHOWtaQ3JjdUpvQmVMVTdldzNnNXVDa2RLX0l3TkMzR0FBUmhXUEJSX0t1bzlleFpyMXFGWGdYM2FPOHIyZGVFSnZScUVzN0hD?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-24T17:53:02+09:00",
-      "summary": "CMES Robotics, 로봇 구매에 100억 원 전환사채 조달 계획 Unite.AI",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
       "title": "IPO 악몽의 해… 새내기주 40% 공모가比 반토막 - 서울경제",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YeHRZdi1ScndlUXY1UEo4UVJQZHJtQ3gtMmpkVzJWZUw0ZVZPazBaaXpWOVpDakVGOEdrcFVNdVRwZHJFbVRTQlU2UWc5dUxyd1HSAVNBVV95cUxQOVM3SHFYcFNVLXlvMi1ONGk2QkQyU3VWQzJwRmZjVGVQU0FwTFBqbkpzMW5hQ1RSV3JyNjdMSWd4LU5SLWNoNGxBSzhGWGRMN0pGTQ?oc=5",
       "source": "서울경제",
@@ -1387,23 +1471,13 @@
       "keywords": []
     },
     {
-      "title": "알테오젠, 자회사 합병·공장 신설하며 사업구조 재편 속도낸다 - CEO스코어데일리",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yUFFRRnp1MlBsZ1hXLWJNSFo4U1dVWTA1N21zUTVXSE1fS3BLWXNWZXRYalRvY0hPMkxQU1FqN3Z4clpVQmU5S0F2aEFWWWQ1RkhRWDlBbl9hZ1NMRld6d0t2ZkhTc25E?oc=5",
-      "source": "CEO스코어데일리",
-      "published": "2026-12-24T17:30:00+09:00",
-      "summary": "알테오젠, 자회사 합병·공장 신설하며 사업구조 재편 속도낸다 CEO스코어데일리",
+      "title": "빚 1조원 육박한 골프존카운티…MBK, 매각 전 또 배당 추진 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LSV96S3hrOFFxV0MwbkU0VEV3YXd5T24ySTBZb0RUYS1QMmM3Mjl4YjhadzZIczE4OXBjRTVjeTJDOWk0UVk5R3hGRQ?oc=5",
+      "source": "아이뉴스24",
+      "published": "2026-12-24T17:30:49+09:00",
+      "summary": "빚 1조원 육박한 골프존카운티…MBK, 매각 전 또 배당 추진 아이뉴스24",
       "keywords": [
-        "합병"
-      ]
-    },
-    {
-      "title": "[공시] 디지털엑스, 305억 현물출자 유상증자 취소…이사회 의결 - 뉴스저널리즘",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45M214eHBpa2xTZkxFclpIa1JyWlJiSktmNkp5eGJiMktmN0hRS09SVDZLLS0yd0swSHl0bXFVMEJ5NnNqV1phNW5GUk9oWnZRQ1NYbFQzU3JuT0FoeEg0RUV0OU9TamtPaTZv?oc=5",
-      "source": "뉴스저널리즘",
-      "published": "2026-12-24T17:26:33+09:00",
-      "summary": "[공시] 디지털엑스, 305억 현물출자 유상증자 취소…이사회 의결 뉴스저널리즘",
-      "keywords": [
-        "유상증자"
+        "매각"
       ]
     },
     {
@@ -1417,13 +1491,13 @@
       ]
     },
     {
-      "title": "삼천당제약, 100억원 전환사채 발행…아일리아 바이오시밀러 임상 투입 - 바이오북미디어",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6a2w5NTU3X2xDbnlsQURVUHAyZkJwbWE1R0dNRk1iQmRqbS1qeGF2bTAwbmswcjVQeVNBblg3dFkzR29fQlhmdmYybTVpdDB6NlBEU0Rn?oc=5",
-      "source": "바이오북미디어",
-      "published": "2026-12-24T17:19:00+09:00",
-      "summary": "삼천당제약, 100억원 전환사채 발행…아일리아 바이오시밀러 임상 투입 바이오북미디어",
+      "title": "에어부산, 최대주주 대한항공 측 주식등 보유 비율 58.40%p 증가…아시아나항공 흡수합병 따른 포괄승계 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3TS13SEFpZGVUTnVaOTBGSVRGWW41a3FCOXB2aDd0Z0dBeVQ2N1lRcjNYb1UtbW02d3NIczlrbThVVlNUMVk4SzVBaU0xczF3ei1NNGw1OVVZeXBRTW9xR2ZvMDZNWWE3Wm1teGwwMFdicXVZVVdObVZuQQ?oc=5",
+      "source": "디지털투데이",
+      "published": "2026-12-24T17:23:02+09:00",
+      "summary": "에어부산, 최대주주 대한항공 측 주식등 보유 비율 58.40%p 증가…아시아나항공 흡수합병 따른 포괄승계 디지털투데이",
       "keywords": [
-        "전환사채"
+        "합병"
       ]
     },
     {
@@ -1435,6 +1509,34 @@
       "keywords": [
         "신사업"
       ]
+    },
+    {
+      "title": "\"최태원, 노소영에 재산분할금 9,440억 지급 완료\" - MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KMDI4Nm51azdZT0hlc1U5MW1uUy1KOUt3eGhWRXBaZlh6bmRYcXIwYUVEZ2lEVzFLVE5ETEw2WXkzYkdlVzZuWkh0Z2JGQWFrVlU3X2R6cHdPT3JOMm5KMkNKNjU3N09CRmVEclN2T1dUYklpQjhVclZR0gF6QVVfeXFMTVp3bzloZlJBeE5qMGtLVkU3NTQyVUV5ZWZwSTRpT2JhbHhqSU44eWIxVTNjUW94X2V3WVdEdFFqMkNLWTBKQ29wazVqR0Q5WkoxaWw0aUt1R1NZWXc1YnJEQjBvZVEtT21GckdrLVBiZC1IV1phOGdSWUE?oc=5",
+      "source": "MBC 뉴스",
+      "published": "2026-12-24T17:04:32+09:00",
+      "summary": "\"최태원, 노소영에 재산분할금 9,440억 지급 완료\" MBC 뉴스",
+      "keywords": [
+        "분할"
+      ]
+    },
+    {
+      "title": "BYD, 르노 지분 인수 두 차례 시도…유럽 공장 확보 노림수에 르노 거절 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcWZRR0V0a2t0dHdzTVQ0MnFRWlBHbzY3NnVPc05WaTg2eDRLUlhScDZMVjlELWFaWnMyQ1dydmRtbFNwNWFDa21vWFl1UVNYNFlDUUNLWV9GUzQ1VVNiT1JDdUZTaFpVNlhZUE1sM3BKeFZOdEhVVTRrNFB3eGVpRm1CYXRKNEZybHQwNUZ4OUd1WjM3YWNHUFJyTGlmdXlLZ2tETmZNbnZJMnRqa2NkbUlaWjJYelhOVlVlYml2Y0VoNXdHSC1BOTN3M2lnbzhDMy1YbU5jX0FZQUNUWWdVRmNOaXJDWEphVmpOUklYTzM3NV9VWjVJ?oc=5",
+      "source": "다나와 자동차",
+      "published": "2026-12-24T17:00:00+09:00",
+      "summary": "BYD, 르노 지분 인수 두 차례 시도…유럽 공장 확보 노림수에 르노 거절 다나와 자동차",
+      "keywords": [
+        "지분인수"
+      ]
+    },
+    {
+      "title": "현대차 담더니 일주일새 15% '대박'…수익률 TOP5 휩쓴 ETF 뭐길래 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIeTdwczllU2txZ0hXclVYSDBaZFVJaHY1UF9JY1VxQldEVFhoU25pUGxKb2hkeFU3dEg4dFlBRXBsMDBVMXNCM0VlbVJKaWJudnFucmxYd0wxQQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-24T17:00:00+09:00",
+      "summary": "현대차 담더니 일주일새 15% '대박'…수익률 TOP5 휩쓴 ETF 뭐길래 한국경제",
+      "keywords": []
     },
     {
       "title": "\"현대차·2차전지, 미워도 다시 한 번?\"…고수들은 '○○○' 풀베팅 [액티브 ETF로 보는 최신 트렌드] - 한국경제",
@@ -1463,16 +1565,6 @@
       ]
     },
     {
-      "title": "영업부터 재무까지 고른 발탁…동원그룹, 신사업·미래 먹거리 대비 임원인사 - 동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RSmM4VFhrUXBWLXZEdFlqNmxxS1VoT2JzVmNva3N3enljNFJ0cVNaUVJMaGl1N3BabUY2TTJ4RkxMdXpLVmtrRjdKdE9jczNFZktaMkVHUFVlVXNZRTF5M3BmQlIwZktFSzdjbjAxTDFsOHlXMlHSAWZBVV95cUxOSW1KM0R5LWQ3N1BadGxXS1d6eDJfQ0hueU0zWlNMYXpDeVVOQ05YREJGSGl2TGdidHR0TG5KYzEwazRWNDdWdjR6TWwyMDZENE5LcUxyWWt3LVB0TWxKNUhTOEt6Rmc?oc=5",
-      "source": "동아일보",
-      "published": "2026-12-24T16:51:38+09:00",
-      "summary": "영업부터 재무까지 고른 발탁…동원그룹, 신사업·미래 먹거리 대비 임원인사 동아일보",
-      "keywords": [
-        "신사업"
-      ]
-    },
-    {
       "title": "[인사] 키움증권 - 한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81T1VJM1pvVXdlY1Npd0dJWFd6RDdMRDBfUDhvYlByZUN2ZUZjdFlndktRT3JSbk1Oc2FsTFFxekliclhiV1ZIMzJaRms3NGdQUVF4X1NPakNDUQ?oc=5",
       "source": "한국경제",
@@ -1481,43 +1573,13 @@
       "keywords": []
     },
     {
-      "title": "이부진 94억·곽동신 69억 손실…자사주 투자, 회장님도 물렸다 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TR2JlN0RicmRyeERENnlaNjVXZFBMQmNaZnpOMTBMdjlhOWdnWUIxekFUcXM5Qk9hX1NmRHVvM0Z6eFJQbDVpS2ZGUHZtczNGYlFhYXNJWnhxZw?oc=5",
-      "source": "한국경제",
-      "published": "2026-12-24T16:41:34+09:00",
-      "summary": "이부진 94억·곽동신 69억 손실…자사주 투자, 회장님도 물렸다 한국경제",
+      "title": "[2026 IPO 리그테이블] 삼성證, 대형 딜 모두 잡고 주관 1위 - 뉴스톱",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TSWkxd0JqU2NwREcxczE2dDZVb210YVRvaWFManFXQVUxM0JHNjlReXRtMWdCYWNSb3V6MlBKaXdMVXhKTmdXWUdzSnczTGZsZG9xYjRwQTJaMnN0V3c?oc=5",
+      "source": "뉴스톱",
+      "published": "2026-12-24T16:34:06+09:00",
+      "summary": "[2026 IPO 리그테이블] 삼성證, 대형 딜 모두 잡고 주관 1위 뉴스톱",
       "keywords": [
-        "자사주"
-      ]
-    },
-    {
-      "title": "소노인터내셔널 삼수 끝에 상장 '청신호', 서준혁 항공 자회사 트리니티 실적회복이 흥행 변수 - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsNjdqNW5Dc0ROdjl5WDIxT0o5Vmw2ZEhUZFhZZG54S2dmaEpvT0FhWE5rekdZa3VWUnRmLUJwbGVEaTV4a3otYWR5R2JDemFFak9WZmJPSkpSdXdPeWtaanFtWHRDcGNnbEk3UGNJRGRha2c?oc=5",
-      "source": "비즈니스포스트",
-      "published": "2026-12-24T16:36:17+09:00",
-      "summary": "소노인터내셔널 삼수 끝에 상장 '청신호', 서준혁 항공 자회사 트리니티 실적회복이 흥행 변수 비즈니스포스트",
-      "keywords": [
-        "상장"
-      ]
-    },
-    {
-      "title": "타임X AI, 543억원 영구 CB 발행…차입금 줄이고 재무구조 개선 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nYUZ4SGw3eTBLTkRfTVIzclFjMjhWU2hIS2FqcXpvUlA3UjQxTDJQSDlRNDZHaDVWUEx6OXNfZkdtbmd4Yms0MEE4MDJwQQ?oc=5",
-      "source": "전자신문",
-      "published": "2026-12-24T16:32:18+09:00",
-      "summary": "타임X AI, 543억원 영구 CB 발행…차입금 줄이고 재무구조 개선 전자신문",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "삼천당제약, 100억 원 사모 전환사채 발행…임상 운영자금 조달 - 파이낸스투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CS3JJVHlLaDlicTVlWGh5OENMQldwNmpxTzViQ2pxbjhZYkxaLWs5T2pCTkF5MkpnM0dNS0h3QVpMSDY3YktGVlRTNnN6Zklka2hrakQteVhzNmcycFBudnJ6Rk13RWFDREc0NA?oc=5",
-      "source": "파이낸스투데이",
-      "published": "2026-12-24T16:32:06+09:00",
-      "summary": "삼천당제약, 100억 원 사모 전환사채 발행…임상 운영자금 조달 파이낸스투데이",
-      "keywords": [
-        "전환사채"
+        "IPO"
       ]
     },
     {
@@ -1537,16 +1599,6 @@
       "published": "2026-12-24T16:31:20+09:00",
       "summary": "반도체주가 채워준 곳간으로 삼전닉스 샀다...'연말 큰손' 기관 뭘 샀나보니 한국경제",
       "keywords": []
-    },
-    {
-      "title": "[속보] 삼천당제약, 100억원 규모 전환사채 발행 결정…아일리아 고용량 바이오시밀러 임상 비용 마련 - CBC뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kaWU0SU4wcmpIc3Npc2xVZWh1UEVYWnJqbE5nV1BYNVo1R3pVWTJUVHlwRHVLZEhsWGxjU2pWdTYxTGROOFFOUHV2RTQ1ZUZpcEVhNlpXWU5keEw5VUhYQ3g4M2tfY0di?oc=5",
-      "source": "CBC뉴스",
-      "published": "2026-12-24T16:31:15+09:00",
-      "summary": "[속보] 삼천당제약, 100억원 규모 전환사채 발행 결정…아일리아 고용량 바이오시밀러 임상 비용 마련 CBC뉴스",
-      "keywords": [
-        "전환사채"
-      ]
     },
     {
       "title": "티맵모빌리티, 골드만삭스 품으로…6천억원에 인수 - 연합뉴스",
@@ -1583,7 +1635,6 @@
       "published": "2026-12-24T16:20:11+09:00",
       "summary": "美는 키워서 상장하는데…韓 스타트업은 ‘조기 IPO’ 매일경제",
       "keywords": [
-        "상장",
         "IPO"
       ]
     },
@@ -1595,16 +1646,6 @@
       "summary": "日 닛산, 혼다와 합병 협상… 도요타는 하이브리드 기술 제휴 한국일보",
       "keywords": [
         "합병"
-      ]
-    },
-    {
-      "title": "시노펙스, 내년 자사주 100억 매입…10대 1 주식병합 - 마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TS0Fvb243emNEXzdKM0VRQWVnSnc4RjF4ZFlTRmxRc0N1RmVKMEpzV3ZmcDhyVnZXT1g3NE41OW14WnpxaEZCUEttd25iUUE3SnFIbXZoRWpwaFJVZTZKSWwydGNfUGp3VXV1TWNjU25yOTg?oc=5",
-      "source": "마켓인",
-      "published": "2026-12-24T16:01:12+09:00",
-      "summary": "시노펙스, 내년 자사주 100억 매입…10대 1 주식병합 마켓인",
-      "keywords": [
-        "자사주"
       ]
     },
     {
@@ -1635,16 +1676,6 @@
       "summary": "최태원, 재산분할 9440억 현금 지급…노소영 “어디 쓸까 고민” 중앙일보",
       "keywords": [
         "분할"
-      ]
-    },
-    {
-      "title": "[권성진의 퇴근길 증시] 자사주 매입도 결국 '타이밍'…돈 다 쓰고도 목표 수량 못 채운 기업들 - 아주경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53SHZRcTNNS0FRTDhJclVrTlY1eTg4X0hlR2lqbGRqY1ZHZG1iVG1Ta2l6aTlZNlVqdzlIOEVPMUQ4OUU4VW01RlhwSjU1djI5QkFLTklvWno0UQ?oc=5",
-      "source": "아주경제",
-      "published": "2026-12-24T15:46:45+09:00",
-      "summary": "[권성진의 퇴근길 증시] 자사주 매입도 결국 '타이밍'…돈 다 쓰고도 목표 수량 못 채운 기업들 아주경제",
-      "keywords": [
-        "자사주"
       ]
     },
     {
@@ -1680,7 +1711,7 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMHV2cVdDeXY1STM4R3FBQzlKeTZsR3lHbU9ueVJGT1ZWdThYOE43NUlTM2U2azVMZ0EzdVdoRWw5QWxRRzU0a3hVWDNVWkpxZkU2b0dhdWc2N1U?oc=5",
       "source": "KBS 뉴스",
       "published": "2026-12-24T15:18:00+09:00",
-      "summary": "SK “최태원 회장, 노소영 관장에 재산분할금 9,440억 원 지급 완료” KBS 뉴스최태원 SK 회장, 노소영에 재산분할금 9440억원 전액 지급…9년 소송 마무리 전자신문’세기의 이혼’ 9년 만에 종지부…우여곡절 재산분할 연합뉴스TV이혼 재산분할금 ‘9440억원’ 확정…최태원, 노소영에 즉각 지급 경향신문9년 걸친 재산분할 분쟁, 정말 끝 \"노소영에 '9,440억' 지급\" MBC 뉴스[이슈체크] 최태원·노소영 ‘세기의 이혼’…재산분할 9440억 원이 확정되기까지 시선뉴스최태원 회장, 노소영 관장에 재산분할금 9,440억 지급 확정 법률신문최태원·노소영 '세기의 재산분할' 끝났다…665억→9440억 확정까지 뉴시스대법원 “최태원, 노소영에 재산분할금 9440억원 현금 지급하라” 주간조선",
+      "summary": "SK “최태원 회장, 노소영 관장에 재산분할금 9,440억 원 지급 완료” KBS 뉴스최태원 SK 회장, 노소영에 재산분할금 9440억원 전액 지급…9년 소송 마무리 전자신문’세기의 이혼’ 9년 만에 종지부…우여곡절 재산분할 연합뉴스TV9년 걸친 재산분할 분쟁, 정말 끝 \"노소영에 '9,440억' 지급\" MBC 뉴스이혼 재산분할금 ‘9440억원’ 확정…최태원, 노소영에 즉각 지급 경향신문[이슈체크] 최태원·노소영 ‘세기의 이혼’…재산분할 9440억 원이 확정되기까지 시선뉴스최태원 회장, 노소영 관장에 재산분할금 9,440억 지급 확정 법률신문최태원·노소영 '세기의 재산분할' 끝났다…665억→9440억 확정까지 뉴시스대법 \"최태원, 노소영에 9440억 줘야\" 재산분할 확정 조선일보",
       "keywords": [
         "분할"
       ]
@@ -1726,26 +1757,6 @@
       ]
     },
     {
-      "title": "내년 상반기 K-뷰티 IPO 시험대... 비앤비코리아·구다이글로벌 3사 상장 추진 - 코스인코리아닷컴",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81d3JpYzhfMHVYQTFmeU5nUzFFM2Y3YU8ybzloQXJBNU5RNnVjNl82ZmFUUUNIZ1ZJdmZwVGxqNkxrQUJEb0NKLWVDTUZfc3RvX1RGcTNNZUlBclotSHQxYXBOcw?oc=5",
-      "source": "코스인코리아닷컴",
-      "published": "2026-12-24T15:00:26+09:00",
-      "summary": "내년 상반기 K-뷰티 IPO 시험대... 비앤비코리아·구다이글로벌 3사 상장 추진 코스인코리아닷컴",
-      "keywords": [
-        "IPO"
-      ]
-    },
-    {
-      "title": "성호전자, 1900억원 규모 전환사채 전량 취득 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHFYdFd2aEc3WkgwVTdwMk5GUDdfMUE2RkJ6bGhhdkgwemdVSVV2Z1dhdHBCZ1d5Z0JNMU1DSEN0Slo2cmw1a0JHdVZHYUJySTllWHV0WWNuZjRjYnJFWDVpeUVSMXM4RXlZd1M3dm83SlZBOFg3TVVWNnZtY21GSkc3eEUzNHd10gGcAUFVX3lxTE9OQkxPaWo2cWRDTUphY1FxVmpMTkFycmh2Rm5nNFRxMjJkV2w4enRLN09vM3BvUEJSeW5mMVVmbXRqMXl4NV9zOWNBOHJqRmFVeWJqVHdGQWc0c2xMMG5VYjhYRzlUVFRHekZmdDM3ZEZRcjVFX3ExWHh3R2ZHQkJYSjU3Q2VTUHc2U21ITFA0UnUzUnZaQmYzZEJNTA?oc=5",
-      "source": "Chosunbiz",
-      "published": "2026-12-24T14:58:00+09:00",
-      "summary": "성호전자, 1900억원 규모 전환사채 전량 취득 Chosunbiz",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
       "title": "현대차증권 '주주가치' 내걸고 산 자사주 4분의3은 직원 몫으로, 만성 저평가 해소 요원 - 비즈니스포스트",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JTVJQekNCTUczV0xXZ2pVS1JBWEVySXoxWHJfSGZSQW9PZ1BfV0MzVWltWjBvVG5OcDM1Qk1wTEVITmZmbWRhOHQyOVhSZlhQWU9TaFRkY3JOTHRKNVAyWGEzbEktMmUxenNCTU1XUUlRSTQ?oc=5",
       "source": "비즈니스포스트",
@@ -1766,6 +1777,16 @@
       ]
     },
     {
+      "title": "'합병추진' SK이노·SKIET, 14~15일 주주간담회 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NTmItQkdXR2xwR3lfd2k3VW1kQkhUNVVHM0k1SnFyVTJkQUtiMkxYcmg5MW5TaHJPdHpiWWRnTXZYMTBqU0ZwVjBtWTFXSWZKdXc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-24T14:52:43+09:00",
+      "summary": "'합병추진' SK이노·SKIET, 14~15일 주주간담회 매일경제 마켓",
+      "keywords": [
+        "합병"
+      ]
+    },
+    {
       "title": "AI투자 '블랙홀'에도 자사주 매입 최대…\"빅테크 빈자리, 칩·하드웨어가 메워\" - 연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQzAtLXJWclVNc1lnWno2b1Uyb3RfcmpSNC1wdzNHODZVZjNGcHRFMWNQajBZUm54VWlFaDhDbHZ6Z3o3THktcnJWS0duOWpTQUZLNFhPUDhaak9YMU1XUEtvQWQxejVBTWdPYkZLTULSAXRBVV95cUxPbEdlX3dveFJJbmFnYVhfZnd3aDRaV2R1Y0ZCMnBUSUxSajZ3LWctVzVUS24wNURvWkxsRk1pYVpjVGM4OE9PajBsZFRQdmNEOURZRlROYm1zNlJvdDVGcFFfbjU3UDdLVUFFcGJyQjJpQjk3Rw?oc=5",
       "source": "연합인포맥스",
@@ -1774,14 +1795,6 @@
       "keywords": [
         "자사주"
       ]
-    },
-    {
-      "title": "[오후시황] 기관 1.1兆 순매수로 떠받친 코스피…5300선 뚫을까 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52YkxjTndyNEJidXRJRkROTjlZcUZmQ1J4SVVKekREX21BTHUtVjByOXNPdWNrYTVGclAzbjRsUWNPX2RMWkhtQm5EWUhaV3MwMFZlRURjMFVaZw?oc=5",
-      "source": "한국경제",
-      "published": "2026-12-24T14:25:45+09:00",
-      "summary": "[오후시황] 기관 1.1兆 순매수로 떠받친 코스피…5300선 뚫을까 한국경제",
-      "keywords": []
     },
     {
       "title": "[성명] 공공기관 이전부지, 민간매각 금지원칙 확립하고 공공을 위해 활용하라! - 경제정의실천시민연합",
@@ -1804,16 +1817,6 @@
       ]
     },
     {
-      "title": "닛산 주가 13% 급등…혼다 합병 재논의·토요타 협력 보도 - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxTFpTNVdMZTlrdUNZUzFHYjFRQ3NpN2tPQkt5ZERWSnVNS3VGUGNjcmE1MEpHNFBxWXNKbHdrcU94NmEzeGVrQUJERWhNZEg0SU9hS0l1M1dEN0NHWFRDd01uZkdFbFY3Rmk0bHhQUDk?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "2026-12-24T14:10:00+09:00",
-      "summary": "닛산 주가 13% 급등…혼다 합병 재논의·토요타 협력 보도 Investing.com 한국어",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
       "title": "씨메스로보틱스, 300억원 투자유치…다크 팩토리 확대 - 와우테일",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtZDJFQ0dpMHptVlJ0TXJjQnZfdDZRMzFtM3FrWVZnWjNObkdwNzRDSWFlZ0NrRGFwUE4tenZqV1NCc1k1eVZsdURzQ182WnM?oc=5",
       "source": "와우테일",
@@ -1821,16 +1824,6 @@
       "summary": "씨메스로보틱스, 300억원 투자유치…다크 팩토리 확대 와우테일",
       "keywords": [
         "투자유치"
-      ]
-    },
-    {
-      "title": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림 - 미주한국일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlFvUjdTMmhaOG8zaE1SWkZpVFV5dDk1TkdMcTFRenhJYmh2RHdadW92STBsSlBIcExZSGlBVkY0SGNtTllPdE8yQW1hUUpTcl9mcGlR?oc=5",
-      "source": "미주한국일보",
-      "published": "2026-12-24T13:53:45+09:00",
-      "summary": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림 미주한국일보",
-      "keywords": [
-        "IPO"
       ]
     },
     {
@@ -1874,13 +1867,13 @@
       ]
     },
     {
-      "title": "대법 \"최태원, 노소영에 9440억 줘야\" 재산분할 확정 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTHBaak1ITXNkT3ZfcWRPel9wR1llcXBuX0NRTWNaeDFVTEwzQV9ERFlTSVVReDVHd1R1OVR2bm8yNV9BWnJZT2QyU1JiQ1dpdHBwVC1Dd2s1MXQ4c1dDSzFaZ21GbThub0RfZmVXZGVTdFJjSWNTRXVnNkZhNWdMdGU4TXk4SUE?oc=5",
-      "source": "조선일보",
-      "published": "2026-12-24T13:39:09+09:00",
-      "summary": "대법 \"최태원, 노소영에 9440억 줘야\" 재산분할 확정 조선일보",
+      "title": "텐센트 5.5조원어치 자사주 샀는데…주가는 왜 40% 빠졌나 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkxVQXJKVzZiSG1pVmdkUWFCQkxmbS1INmU4MEFRVWZ0WWlDWUo2NUF5LWRoZWdZVXFGSDZXMURYYUdkNENPWWhheFJMOWdFRXZmTExlSXY4WHBhOWdXYVRXdW8ycFQ4bTd4U0hsWVBNYUUyVmVnMm50SW8tMkx5bg?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-24T13:44:41+09:00",
+      "summary": "텐센트 5.5조원어치 자사주 샀는데…주가는 왜 40% 빠졌나 이데일리",
       "keywords": [
-        "분할"
+        "자사주"
       ]
     },
     {
@@ -1914,16 +1907,6 @@
       ]
     },
     {
-      "title": "자사주 100억 매입 시노펙스 \"신성장동력 추진, 주주와 성과 나눌 것\" - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5paVMtc21YNU0wSXNHUkhkamtrVFRhTlNHUWdXTkhxbWVDQXFDRmt5RzllVFdMYmtiNGVJRFJWN09KQ1ozSHhkTVZwOXpfRjU4bDR4akh3TThndw?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": "2026-12-24T12:08:36+09:00",
-      "summary": "자사주 100억 매입 시노펙스 \"신성장동력 추진, 주주와 성과 나눌 것\" 파이낸셜뉴스",
-      "keywords": [
-        "자사주"
-      ]
-    },
-    {
       "title": "2026 글로벌 패션 M&A '격렬'…브랜드 지형 이렇게 바뀌었다 - 한국섬유신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XNmVST0NzWFBna241Z0lWZTJKRy1IT0dZMDlUdXdEWm9MRDhnWm5qWXFEOEpqUVgzelhlMzhCR3NHTXZIekgtbmIwdEZSRFI3ejVUTEdKQWxENlppWFdvVU0xUDdHYTA?oc=5",
       "source": "한국섬유신문",
@@ -1934,13 +1917,23 @@
       ]
     },
     {
-      "title": "시노펙스, 자사주 매입 100억원 등 밸류업 계획 공시 - 뉴스타운",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUWWpTU3AzMWpKdFc4ZEhmcXk0Um8ycFJzaUFfaXAyS3BmYXR4Q2xyZWVJWjJOcUdqZUlPd3gxZW1uZ0c4b28xNG9aUGVYOTQxclpwVVVPandSUWZIRkVLWXkyZGJpU2VrUWhQWEl3?oc=5",
-      "source": "뉴스타운",
-      "published": "2026-12-24T11:52:47+09:00",
-      "summary": "시노펙스, 자사주 매입 100억원 등 밸류업 계획 공시 뉴스타운",
+      "title": "尹 여조 무죄 확정…최태원 9,440억 재산분할도 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFZGtVN09vSkxfamZCWFRVZm1IQmc3RjNScHU5VFN4S1FfN0hXLTdsazhDYVBEZnl1UVczUUlKR3VCX2xfdElYVmJDRmR2Z2ZaN0N5aUZxY3l3NGFMRy16TkdMc2diblk?oc=5",
+      "source": "연합뉴스TV",
+      "published": "2026-12-24T11:49:00+09:00",
+      "summary": "尹 여조 무죄 확정…최태원 9,440억 재산분할도 연합뉴스TV",
       "keywords": [
-        "자사주"
+        "분할"
+      ]
+    },
+    {
+      "title": "경남은행장 “통합은 현실적 대안”… 노조, 퇴진 운동 돌입 - 경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JNlVkWDdieHNuZmpFM010SlM4NzdQWm96RzdhQ0dtSlI5WlJ6eVJOaVVNbEFOQXMzY0gxOVZtWkRkRVZFZ1F5dVhQZW92UjZUZGc1ek40RmdFcDlnSFNFd1kxMDMxRXUtcXRB?oc=5",
+      "source": "경남신문",
+      "published": "2026-12-24T11:47:59+09:00",
+      "summary": "경남은행장 “통합은 현실적 대안”… 노조, 퇴진 운동 돌입 경남신문",
+      "keywords": [
+        "합병"
       ]
     },
     {
@@ -1951,6 +1944,16 @@
       "summary": "재산분할소송 끝낸 최태원…이제 AI 위기론·새 성장모델 시험대(종합) 연합뉴스",
       "keywords": [
         "분할"
+      ]
+    },
+    {
+      "title": "소프트웨어 개발업체 제논, 코스닥 상장 첫날 178% 급등 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nekxzWmFsRXhZa1hMNFBzYjk5RjlGWGJFcXU1cTZBMkRNd3pUNFJTc1pfZnBMTkVkNVNYNVQxOVM1c2JwVkM3R0tiLXh1R3lFRVVtY05ZREhzMGhGNzZueWZMRDUxXzVEckhTN2xOSQ?oc=5",
+      "source": "전남일보|진일보",
+      "published": "2026-12-24T11:34:03+09:00",
+      "summary": "소프트웨어 개발업체 제논, 코스닥 상장 첫날 178% 급등 전남일보|진일보",
+      "keywords": [
+        "상장"
       ]
     },
     {
@@ -1971,16 +1974,6 @@
       "summary": "코스피 신규 상장 1곳 그쳐…올해 IPO 공모액 2조원 감소 뉴스핌",
       "keywords": [
         "IPO"
-      ]
-    },
-    {
-      "title": "[단독] 수은, 한화오션 공적자금 회수 시동거나…1.3조 영구채 분할요청 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zZGtpSVl4RkZsbXdLU090ZmVXMHNUMHJETDlXdWJuOV9NUlFlRnRTZXlhTkZwV1FqXzEyaTJKTnNRTGhpUGdOSkY0MTJiU3FUWWc?oc=5",
-      "source": "매일경제",
-      "published": "2026-12-24T11:10:18+09:00",
-      "summary": "[단독] 수은, 한화오션 공적자금 회수 시동거나…1.3조 영구채 분할요청 매일경제",
-      "keywords": [
-        "전환사채"
       ]
     },
     {
@@ -2034,21 +2027,11 @@
       ]
     },
     {
-      "title": "제논, 코스닥 상장…피지컬 AI·AX 플랫폼·에이전트 사업 확대 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPc1U3Mlg2aGZETlV2MW5lZ0VWb2lfMC1YMnV0N2xrOXhyYlBpdGJjcXhHY2JsdWZvVzBVMEtxR21NaXZWRTJwZlRHVmNaZw?oc=5",
-      "source": "전자신문",
-      "published": "2026-12-24T10:51:26+09:00",
-      "summary": "제논, 코스닥 상장…피지컬 AI·AX 플랫폼·에이전트 사업 확대 전자신문",
-      "keywords": [
-        "상장"
-      ]
-    },
-    {
-      "title": "최태원→노소영 재산분할 9440억 최종 확정 - OhmyNews",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRbUt6TWN5dHlfZXliNEVkMEFIMDZVX0ctOVFBbDNYWnNVTTI4V2xrLWNtQXNGdWNFMzRsOU9GT0RxbUl6STV3ODhBd3pscW5xOU5JcEhjSDNqQUhwaHA3TW9BM01OeHlCT21TRzZXZW51bFJ6LS1R0gF0QVVfeXFMTWFnbkJqWDBzMkkxa04zODJFc2NwaWtiOXpXTUdWcnZVTUgtVm9mWmlhQWtpMlF4aExTVHBnWkZIZ3p1WTZNU0JFTndQLTFQeDdMU3hRWWV5eUM4U1F1LTAwbVR4dDFWVldzMHJYYnpPenJITjU?oc=5",
-      "source": "OhmyNews",
-      "published": "2026-12-24T10:46:00+09:00",
-      "summary": "최태원→노소영 재산분할 9440억 최종 확정 OhmyNews",
+      "title": "대법원 “최태원, 노소영에 재산분할금 9440억원 현금 지급하라” - 주간조선",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UUGo5VE1RYWd6S01yRlRrVEt6M2d6VnhtdmFrVU15OG1JU2RRZF9teDFHRWRDYmd5U2tBTmNRQXhpbll0bUxWUm9NMjF4ZTVKTUpaWXBUa0ZOSkxaelNnWmdxX3ZHYVVnZF8w?oc=5",
+      "source": "주간조선",
+      "published": "2026-12-24T10:56:27+09:00",
+      "summary": "대법원 “최태원, 노소영에 재산분할금 9440억원 현금 지급하라” 주간조선",
       "keywords": [
         "분할"
       ]
@@ -2069,16 +2052,6 @@
       "source": "연합뉴스TV",
       "published": "2026-12-24T10:28:00+09:00",
       "summary": "[속보] 대법, 최태원·노소영 9,440억 재산분할 확정 연합뉴스TV",
-      "keywords": [
-        "분할"
-      ]
-    },
-    {
-      "title": "최태원, 노소영에 재산분할금 9,440억 지급 확정 - YTN",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKM01fWTBFcHNYMEs0UUZtckxWVGEyTnRhdm5FU2NMYmZ1TVE5UkQ2bXdQS1Z0c1cwOGVNZlhncVB4ZGtkZnFMZ0UtME1VQXFXZXRRbjVLd3UycUlVYk9pRTRYTWw3ZWpBcWhFYmZ0LUhUR1l1UUE?oc=5",
-      "source": "YTN",
-      "published": "2026-12-24T10:27:00+09:00",
-      "summary": "최태원, 노소영에 재산분할금 9,440억 지급 확정 YTN",
       "keywords": [
         "분할"
       ]
@@ -2144,16 +2117,6 @@
       ]
     },
     {
-      "title": "대우건설 보령시·수소연료전지산업협회와 업무협약, 신재생에너지 신사업 발굴 - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YMzVNS2NISDRyOW9ic1E3YVhBMmdWY0QyYmV1YU1qMHpnWS0tXzFBSVBJcl9lYmFYTHpma0UwQWkwLXNfZ1p3RTJlZWk1MTBNendZVFdub3U3LWoza3M0N1hjTlRBNHI0YlRUeDd5VTBUVmc?oc=5",
-      "source": "비즈니스포스트",
-      "published": "2026-12-24T10:07:48+09:00",
-      "summary": "대우건설 보령시·수소연료전지산업협회와 업무협약, 신재생에너지 신사업 발굴 비즈니스포스트",
-      "keywords": [
-        "신사업"
-      ]
-    },
-    {
       "title": "[특징주] 올해 IPO 마지막 '제논', 코스닥 상장 첫날 128%대 '급등' - 글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLV9fMlpOZFpZRTl2NVF0ck1pdEZzUGZndjRfT2k4QWlSMXhWQks3b0Q3SkpSUkZBQTYxenlCWXl4bV9aNW5jWkxwVW1iaU9tX0M3ZzNCVDRPZEZDdFBqeXZUQzE0bmlkc2pDUlRuQWEwdlVJLUNMcFh3LWdXcDRzT215aDU?oc=5",
       "source": "글로벌이코노믹",
@@ -2174,23 +2137,13 @@
       ]
     },
     {
-      "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 130%대 급등 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LQlk0Y3ZSYkNHLXU1cmJFUkd1WnlkSnZFSDB3dmRnRm5QWVExMTlRaUt1YXdrV1o1MHNRaGFrb2JQQ0k2TDZ0RDBjWTRlcFlFVV9odQ?oc=5",
-      "source": "이투데이",
-      "published": "2026-12-24T10:03:00+09:00",
-      "summary": "[특징주] 제논, 코스닥 상장 첫날 장 초반 130%대 급등 이투데이",
+      "title": "삼성증권 계열사 합병에 고객정보 '무단 활용' - 세이프타임즈",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDUW4tRHdIRUI3Mk10YjJOTnVIZEhJLXRmUkJBWDYwTXhrekJvZnF0U1AyWVJLdXRfS3dPQlJOZFpnejI0MUhkT3ZUcG9ZSHE1dHppSzk4QzFMNE9NRGNoR19UZXZORkpYNHVVMTM2b9IBc0FVX3lxTFB6S0tZS1k2RXBHNTY1dnE1Z0lNeEFrODdDZzBGTElVVk9zcXhtV3FvX3hNZm1GbTR0SGMxaEFvRklxMDlleF9OdVZmYzA3WUt3UktJVXFZMzYyX3lCaFp4OUlLOU5PWGZscU0wOEFBUlh0ZHM?oc=5",
+      "source": "세이프타임즈",
+      "published": "2026-12-24T09:58:09+09:00",
+      "summary": "삼성증권 계열사 합병에 고객정보 '무단 활용' 세이프타임즈",
       "keywords": [
-        "상장"
-      ]
-    },
-    {
-      "title": "타임X AI, 재무구조 개선에 신사업 속도전…AI데이터센터·반도체·바이오 삼각편대 구축 - 녹색경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmdUZiRTRTcUx3T2tLSl9KeXY2SlYtQzU0ZmxSWmYxSkdma3pTMlVIVDBPZ1pMNWpTT3E1TFdQZVNlel80TjdVSlMxRGw4XzB2ZWc0OG42WHExcDk0dkZVejhvcUJQNDd3?oc=5",
-      "source": "녹색경제신문",
-      "published": "2026-12-24T10:00:00+09:00",
-      "summary": "타임X AI, 재무구조 개선에 신사업 속도전…AI데이터센터·반도체·바이오 삼각편대 구축 녹색경제신문",
-      "keywords": [
-        "신사업"
+        "합병"
       ]
     },
     {
@@ -2204,16 +2157,6 @@
       ]
     },
     {
-      "title": "코아시아그룹 '신사업·신기술 공모전' 시상식 개최 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPMFB3NHFlM0JGWGtiNW5EeXdhUTFOUGcxWlpCaW5GOFlqWl96bDNLNEhQamtWSXpEa1pqbjFoZlYyODhkV0lTTlIzUDZxcS11QnpOMHBEQVZGR1RDMnRqVWFCSVo1UFI0eWczSXNCd2N6OHZoNGI3NdIBeEFVX3lxTFBPMFB3NHFlM0JGWGtiNW5EeXdhUTFOUGcxWlpCaW5GOFlqWl96bDNLNEhQamtWSXpEa1pqbjFoZlYyODhkV0lTTlIzUDZxcS11QnpOMHBEQVZGR1RDMnRqVWFCSVo1UFI0eWczSXNCd2N6OHZoNGI3NQ?oc=5",
-      "source": "뉴시스",
-      "published": "2026-12-24T09:56:37+09:00",
-      "summary": "코아시아그룹 '신사업·신기술 공모전' 시상식 개최 뉴시스",
-      "keywords": [
-        "신사업"
-      ]
-    },
-    {
       "title": "오픈AI에 상장 압박…\"내년 컴퓨팅 비용만 120조원\" - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qdmlvaHAtWk1FZzliRjA1b3BmaXFCakVNQ0RlTHFCeFhfamRqQTR3QTc4REpPelFfMHJNQ3F1QXRwSHBLdlBPdDQ3YXAtUUI3dHlfdzBadVFCY2PSAWBBVV95cUxNV2FoM0hPcjNCMjc5cEtPdXVsZ291YmtvV2k4MWtXT0RTaWR2eW9iS2k4bGhuQnBYS3JPaUNMdU5Bb0R6cndqOE1WR0xSTE5uSGNCZEtGT3ZJLVo5OG15TEQ?oc=5",
       "source": "연합뉴스",
@@ -2221,16 +2164,6 @@
       "summary": "오픈AI에 상장 압박…\"내년 컴퓨팅 비용만 120조원\" 연합뉴스",
       "keywords": [
         "상장"
-      ]
-    },
-    {
-      "title": "대우건설, 수소연료전지 사업 키운다…“에너지 신사업 보폭 확대” - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wb1FDdndhdnl2NHFuNjU0bkxGOWxzX3lfZHBLZm9jYkRmaHdsQTViRmdzdzdYYS1DTWRlTU1PYjNlV2ltQm9kbTBoMEZCdWtscFNoREVDbFQ?oc=5",
-      "source": "매일경제",
-      "published": "2026-12-24T09:50:51+09:00",
-      "summary": "대우건설, 수소연료전지 사업 키운다…“에너지 신사업 보폭 확대” 매일경제",
-      "keywords": [
-        "신사업"
       ]
     },
     {
@@ -2264,16 +2197,6 @@
       ]
     },
     {
-      "title": "비트맥스, 3거래일 연속 상한가…비트코인 전량 매각 영향 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BOHhXWXB0Q0wtX3RhM2l2MXpiQ0RFZng0NU9vcEFyVC10S0dKSFVNcEJrSXFOTkFHUVZHU2ctTnpfM0JvcWdlOXc5a1dYY3pRNi1jV0NfR1l2NHM3bXZhaXpOdGRoTGhB0gFuQVVfeXFMUG1ENFVSNk1rbjB0b0hZSE9jcE9XTnFvMXU5aXlUZWlvV3RTNWhsd19aQUM1YXBuVWxDTUNBdnZkZ3RPY0F3Z2pzNHFfdGIzb3RPakFxUHN4Wl9HNDlBVWZTb3NIYkNNcmpYVUFVTUE?oc=5",
-      "source": "머니투데이",
-      "published": "2026-12-24T09:23:21+09:00",
-      "summary": "비트맥스, 3거래일 연속 상한가…비트코인 전량 매각 영향 머니투데이",
-      "keywords": [
-        "매각"
-      ]
-    },
-    {
       "title": "코아시아, 신사업·신기술 공모전 수상자에 6000만원 지급 - 지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkZnUyWDdZYUtDeTk3TUVpdjlqUU5yVnV4X1g1alc0bm5McXJNWDBvVlBTX0pQUUtIQmRKaXR3NjZpMElWRklKN0ppOWVVV3I1MVoyR0Nn?oc=5",
       "source": "지디넷코리아",
@@ -2294,13 +2217,13 @@
       ]
     },
     {
-      "title": "씨메스로보틱스, 300억 투자 유치…제조·물류 무인화 사업 확대 - 물류신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QWjRVUHVxWjJ2SWJhaXE3bklGamU3SWpIdjBQMlBfbDRPX0JlVk91RVBpd0JBS1ZOZElQZVVpaENacGNBakJ5dGZ3alpuaWEwdktEN09GWkYyR01vdGk5RWtnLVFkcnpEODBB?oc=5",
-      "source": "물류신문",
-      "published": "2026-12-24T09:12:33+09:00",
-      "summary": "씨메스로보틱스, 300억 투자 유치…제조·물류 무인화 사업 확대 물류신문",
+      "title": "고령군, 미래 성장동력 확보 위한 '신사업 발굴 보고회' 개최 - 프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oOEJFcXBsamhmMU9DNlhIejZWZ2RJTmVvUEVKTmNjQXlYSEtkNmlIbGRoM1JDQkRoQ0ZVSTFQZUo2ellBbDIwTGVoUTBFVU9NR3dCZGVPb21aNDhENWVTdDh0Z01JdTJ2ZExHZzd0dDMxdw?oc=5",
+      "source": "프라임경제",
+      "published": "2026-12-24T09:12:37+09:00",
+      "summary": "고령군, 미래 성장동력 확보 위한 '신사업 발굴 보고회' 개최 프라임경제",
       "keywords": [
-        "투자유치"
+        "신사업"
       ]
     },
     {
@@ -2319,6 +2242,16 @@
       "source": "KBS 뉴스",
       "published": "2026-12-24T09:09:00+09:00",
       "summary": "“창업의 산실, 유니스트”…올해 2곳 코스닥 상장 KBS 뉴스",
+      "keywords": [
+        "상장"
+      ]
+    },
+    {
+      "title": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMTlmeDIzLXFiTDZycmRzamxHbzE4VXpBalVpZGliOUR1dXZhWnVhN3NtRkJHSUFmRXRnU3lmVWVZR3JzVDBIRWJrTVhxZi04Yk0yOTNWZzhkbm5jOURRNE9YNDFJWVNm0gFuQVVfeXFMT2U2NnNkckhRLXM0eFZDdkkzSWdLZUVGVUNFTHdyUlBXWnMyVXpnR3Fvb2c2SEItV1Q1UXl3SmNuU1JVaUdkaHVkQnFjZG1uNjVBbzduZUlwS2s5WjE0QW1hYXRUb3BqdmlxZWdCVHc?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-24T09:08:26+09:00",
+      "summary": "생성형 AI 솔루션 기업 제논, 코스닥 상장 첫날 180% 급등 머니투데이",
       "keywords": [
         "상장"
       ]
@@ -2354,34 +2287,20 @@
       ]
     },
     {
-      "title": "[상법 대전환②] 행동하는 주주들…지배권 거래도 흔들다 - 연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Ui1BbW5GTkx1WmVNR1h4cDdYMk12WmUzNDY4b3JZWlJaZG9kNV9XS1Y3ODZ4YUw3WkdyNDR2ZFNqdk1rR2hMeW1RUE9GTFZZYXFUZU9FNldYemJGcERYeWhLZEtRVFFGVVRlczdGMk0?oc=5",
-      "source": "연합인포맥스",
-      "published": "2026-12-24T08:40:07+09:00",
-      "summary": "[상법 대전환②] 행동하는 주주들…지배권 거래도 흔들다 연합인포맥스",
-      "keywords": [
-        "인수합병"
-      ]
+      "title": "[thebell desk] CJ제일제당, M&A실 폐지가 남긴 질문 - 더벨",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45bXJ6Y19jNkk5MFgyRmdnSGhkU0J5NWZDWjNQbVl6NENhcEh5ZGtXZEwtQXRSZTlWVHJ2dk8tVTJ4NGhwVVgxbE5fZDJXRlhJT2hMbkY3SkhaMTZFOUIxdTVZOFlodS03MV9PTWhBeUc5Q0FkQnNwVEc0dnRyQQ?oc=5",
+      "source": "더벨",
+      "published": "2026-12-24T08:00:09+09:00",
+      "summary": "[thebell desk] CJ제일제당, M&A실 폐지가 남긴 질문 더벨",
+      "keywords": []
     },
     {
-      "title": "방미통위, 유료방송 규제 폐지…IPTV 인수합병 가능성은 - 파이낸셜포스트",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uWEpRNDBfQzZWamVTR0NDc0pxSVVwS2dkWVViMjdVTS1rMC12UnFBUDQ4bEtQYjVyQXA4dS05R18tTjk3TzU1aHJQaEoyNEgxNUZCbnJsNTh3RU5WTkkxb25aRXdrbUNvX1h2SDZ0blFZUTVJ?oc=5",
-      "source": "파이낸셜포스트",
-      "published": "2026-12-24T08:21:49+09:00",
-      "summary": "방미통위, 유료방송 규제 폐지…IPTV 인수합병 가능성은 파이낸셜포스트",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
-      "title": "바이오바이츠, ‘강원창경-제이앤피메디 펀드’서 투자 유치 - 와우테일",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sYW05V196YmNDejM1NkhhbTVVcmFfLVBrY2UtN2JYVnZuYzdFQ0ZHMElkOHRWamdJbzhydTBfZFZtdm5lajBvNlRCTDRwcWc?oc=5",
-      "source": "와우테일",
-      "published": "2026-12-24T07:44:48+09:00",
-      "summary": "바이오바이츠, ‘강원창경-제이앤피메디 펀드’서 투자 유치 와우테일",
-      "keywords": [
-        "투자유치"
-      ]
+      "title": "[thebell note] IPO 뒤에 가려진 '정보 비대칭' - 더벨",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1waFRVQ1Q2OUs5UjJBaVBUem5YTEUwQTgwSXpSN2p3cy1jV3lvN2NFS0RBdlZ1ZmcxWDB5ZmpuakdJempnWnhFRk9ScTJiNkRQWm5SNFZPZ2V3eFlvZUREdjByeExiSGRZeFQ5OUtnTS1RUEtTSUxJb2VnUmw3Zw?oc=5",
+      "source": "더벨",
+      "published": "2026-12-24T07:46:11+09:00",
+      "summary": "[thebell note] IPO 뒤에 가려진 '정보 비대칭' 더벨",
+      "keywords": []
     },
     {
       "title": "코웨이 포기한 웅진…프리드 부담에 골프장 못 지켰다 - 딜사이트",
@@ -2392,22 +2311,20 @@
       "keywords": []
     },
     {
+      "title": "[thebell note] 삼성중공업의 '화답' - 더벨",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14d09VM3BQS0FSWXJ5VGJ2enNIdll3aVhIWWpxem85LXQ0VHE0bDh1UDJPZUdwWmtueGVqaUl1VXVmRXJydGJTVFJxaGJ0bnpEZThSUW9pZ3l3ZjF5YkhZODhLQmhsNkRwbzh4ZEtFcFhmdkZPaU1PLTRlZU9yUQ?oc=5",
+      "source": "더벨",
+      "published": "2026-12-24T07:05:16+09:00",
+      "summary": "[thebell note] 삼성중공업의 '화답' 더벨",
+      "keywords": []
+    },
+    {
       "title": "한국 내수 떠나는 PEF들…조 단위 베팅의 결말은 '0원' 평가 - 인베스트조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjdEN2VEa3FKZ1h1MWFXR0QxbDlHOVFubmlqdVNHVVNGTHpqZFFaY0JBV0lHeEp3MW15S2ZtTGRZYmN3YmFLMDM5MWNwdFJVOGFoT291NXF3QzRYVFBvWjRzREVyTE1mbUdpbHdxRFV2WS1kbHB5VUFvd0R1c2ZHR3FqUQ?oc=5",
       "source": "인베스트조선",
       "published": "2026-12-24T07:00:20+09:00",
       "summary": "한국 내수 떠나는 PEF들…조 단위 베팅의 결말은 '0원' 평가 인베스트조선",
       "keywords": []
-    },
-    {
-      "title": "[美특징주]옥타, AI 보안 수요 확대·인수합병 가능성 주목…주가 2%↑ - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdTdBandQMHNwbERuRV83YU00eG0tdmpSRzYwMUVlVzBGa0VDN1BnWDFfSlBvWmVmR3JUSHBhaW5HZGV6ZUZqbDJFbGhyRW4tcm1yUWZqQkNqcF8zcEYwQjdCeXB0X3NYbXc2dGZIbDNrSWxHQUVXcTc2Q0NubklYNA?oc=5",
-      "source": "이데일리",
-      "published": "2026-12-24T06:30:18+09:00",
-      "summary": "[美특징주]옥타, AI 보안 수요 확대·인수합병 가능성 주목…주가 2%↑ 이데일리",
-      "keywords": [
-        "인수합병"
-      ]
     },
     {
       "title": "[1224주요일정] 제논 신규 상장 등 - 인포스탁데일리",
@@ -2490,36 +2407,6 @@
       ]
     },
     {
-      "title": "삼전, 1월 주주환원 발표 앞두고 기대감↑…배당 확대·주가 상승 주목 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qVm5YYkQ1MGtsdEowOVBrbnBPbkZpaDZYLUsxbFBYTGJXZ3p5REFId3BvZkgxcE5FbVpkTWtVbGE3YVFPS3pISjR3OEprLU12LV9XaXZhNER6T0hZZ2xiMtIBeEFVX3lxTE90UUV5TUxUVXZfOS1ERUUtalh6Vl9MYkJvOFdpVHlvZlhySnVoTElCWFpUTTgzc254LUlwTnRXM1BlUU1PVGQxbWZpSjBjNXBxVXhBWk9lM0pMcEFPYmoxVFFYX2cxT1V5NkZDSEJlY3NvTVFwODNoUw?oc=5",
-      "source": "뉴시스",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "삼전, 1월 주주환원 발표 앞두고 기대감↑…배당 확대·주가 상승 주목 뉴시스",
-      "keywords": [
-        "실적발표"
-      ]
-    },
-    {
-      "title": "카카오엔터, 카카오페이지 물적분할…픽코마에 3100억원 매각 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96SEliN2FKWTZscVdRU2JXbnFiQ25TQWlfUV9Vb3B5WmdiekJfWEE3bm4tZ20ycEJnMk81N0VFenhBM2NadmJVNlpRUk5FaWJQR1FfZTc4VHBIdVJCTjZuWWlFVWQ?oc=5",
-      "source": "매일일보",
-      "published": "2026-12-23T22:13:21+09:00",
-      "summary": "카카오엔터, 카카오페이지 물적분할…픽코마에 3100억원 매각 매일일보",
-      "keywords": [
-        "매각"
-      ]
-    },
-    {
-      "title": "Guggenheim, 2분기 실적 발표 후 Paychex 투자의견 ‘중립’ 유지 - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wdXl4V3RWMFotYXFzU19IMklWR0FVZm44U1psUTUtWktoR3B4bmV6ekxmTy1iN0xqaGt3dXZnaUQ0QWozNDJYRFd4a1ZETEhnNWhHbHNCMDNZcWJEQ1FsWFhXOFd1T1ZqckZaUFBGUjJwV3lD?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "2026-12-23T20:49:00+09:00",
-      "summary": "Guggenheim, 2분기 실적 발표 후 Paychex 투자의견 ‘중립’ 유지 Investing.com 한국어",
-      "keywords": [
-        "실적발표"
-      ]
-    },
-    {
       "title": "이엠앤아이, 30억원 제3자배정 유상증자 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zRms1Qll3LVg3eWV5VlFJdzktUVFoajFJMkY5ZWpXNVNzeVlmQnFCcXpzOFo1el9ZNDNxM0pzNzQ5NFV2WDJEMWpPc25SdF9TZWtnUFROSlk2bDDSAWBBVV95cUxPb0RITjhYVThPUUc5a2RDN0dpX1VQTHcyTklRWVBBQ3A4TDZKc3pDZG5WNUJaWVptUGVaOGtObWV4Umt5WkZGMUVGSXpPUzhEOEhCTWdJYXdLYUxxaHFjWFA?oc=5",
       "source": "연합뉴스",
@@ -2536,46 +2423,6 @@
       "published": "2026-12-23T19:21:00+09:00",
       "summary": "소노인터내셔널, 6개월 만에 코스피 예심 통과 인베스트조선",
       "keywords": []
-    },
-    {
-      "title": "씨메스로보틱스, 100억원 추가 투자 유치…총 300억원 조달 - 지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBocTdGZzNCSnp1ckxvQWRjbDJ1Y3dfMVJrRG1xZUZUdWR4SnVJUXpTWlR3VExsWnBHaHExVXY4ZDdMalJPNlAzel9lSXhKZEZ5bVk4Snhn?oc=5",
-      "source": "지디넷코리아",
-      "published": "2026-12-23T18:33:20+09:00",
-      "summary": "씨메스로보틱스, 100억원 추가 투자 유치…총 300억원 조달 지디넷코리아",
-      "keywords": [
-        "투자유치"
-      ]
-    },
-    {
-      "title": "진보당 울산시당 \"지역사회 동의 않은 부산·경남은행 합병 중단해야\" - OhmyNews",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52NFNGc3NreG1lNmU0MmxFWEU5a2tOT0VYTXM4NVU2NWxRazlnTk1lQXBfdVZNTnZxdHhfcDZsNUxLanlZcGFHUjlxOTlWTTB4S3NHdFRNT2dyZDdlSWZhWi1FX09Sdkx3SHZmcU5KVVhWck1US2VV0gF0QVVfeXFMTklNbTNOU0VvQVlRalRvSE5PMkJ5SUdIV3J3dkYxQzlmdlZVYTQ2SjlmZjIzakJLN0J5RXE1bG1pWG4wc0MtVUJZOXBIVEZOaVFLUFMwT1czUUZSX2RaUmc2bkhuWkg2ZVJ3U3ZnSnUwMmpxVlE?oc=5",
-      "source": "OhmyNews",
-      "published": "2026-12-23T17:56:00+09:00",
-      "summary": "진보당 울산시당 \"지역사회 동의 않은 부산·경남은행 합병 중단해야\" OhmyNews",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
-      "title": "[데답의 종목 분석] '내년은 소프트웨어'라는데 세일즈포스는 실적 뒤 3주 −19%… PER 9배, 싼 걸까 싸진 걸까 - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3l5Z3V2azJkLUVwNkxPYUdpdzB3Z1ZqZE9uOFhyNXctM2JUUTNhVXJiNU5rMHc2WVNNM3RtR1p1TnI3aTU3anBKbGRJSmR6YXFGMDk4RkY4ZXFQVmZhSUNoRk13cXdJeWtfeFU1UXlzeW1kZV82WExfU1pDUmtCaUJuZW5YbDJfV0pmNkFObkpYaXhK?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "published": "2026-12-23T17:56:00+09:00",
-      "summary": "[데답의 종목 분석] '내년은 소프트웨어'라는데 세일즈포스는 실적 뒤 3주 −19%… PER 9배, 싼 걸까 싸진 걸까 네이버 프리미엄콘텐츠",
-      "keywords": [
-        "실적발표"
-      ]
-    },
-    {
-      "title": "타임X AI, 543억 원 영구 전환사채 발행 결정…최대주주 채권과 상계 납입 - 파이낸스투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWUVNUVFLbXpCZHBkSXU2OUNRYmk1bF9aa05NN2d5aW16bGdfM1prbElIUXRrNHBjNHBTOHJLeWJXcUlyeDJ0ZWJrUFVtSEQ0UlBvQ0ZBUG8wLVVnOUlEMjlSQWRXWHRpWUJGMQ?oc=5",
-      "source": "파이낸스투데이",
-      "published": "2026-12-23T17:41:00+09:00",
-      "summary": "타임X AI, 543억 원 영구 전환사채 발행 결정…최대주주 채권과 상계 납입 파이낸스투데이",
-      "keywords": [
-        "전환사채"
-      ]
     },
     {
       "title": "루닛 백승욱 의장·서범석 대표, 주식 일부매도 \"사전공시\" - 바이오스펙테이터",
@@ -2598,16 +2445,6 @@
       ]
     },
     {
-      "title": "자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’ - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSWN6QWZrZmNuaDZhZW0wV0U0cWZQa00zRkdzTmU1ZDJrQ3diSDVuaUQyTl93SHRzQTJkSUplSXAxVUlzNHRLWnBfLUhGaEk1SS16SktmUkVBMEQwM0hRYjBrME1WRFU3UlZMS01YSWZfbmhQVGtMOUVWLXVGb25BQg?oc=5",
-      "source": "이데일리",
-      "published": "2026-12-23T17:33:16+09:00",
-      "summary": "자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’ 이데일리",
-      "keywords": [
-        "자사주"
-      ]
-    },
-    {
       "title": "씨메스로보틱스, 50억원 제3자배정 유상증자 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCOTNXczJwM1ZkbnhGLWdfSVQwY3NfLWxwTnZSYTNHZTVUc3pJWkRsMWx2S0NjWUtiYnUxZkhIc1BkMDNKSU43RHdONk83RW9MUU9Ib3haZWt3VXfSAWBBVV95cUxOQ2U3WFNueFZiSHBBdlkzT21xQWpEb0tCeU1Vd2ctaXlnZ1QxYVlrM1hhY0tITi1MWUUzSkpZbEc3TXpWNloxc1NRMEM1X0taWHYweS0ycXR2ZU9iajduc28?oc=5",
       "source": "연합뉴스",
@@ -2615,36 +2452,6 @@
       "summary": "씨메스로보틱스, 50억원 제3자배정 유상증자 연합뉴스",
       "keywords": [
         "유상증자"
-      ]
-    },
-    {
-      "title": "씨메스로보틱스, 50억 원 사모 전환사채 발행…전환가액 25,000원 - 파이낸스투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80c1YtbzVXXzBDSXdnekQxWmpOaTRmZkYwZFhfV3dlUEgxVGxnelViaWc2cjQtWXN6ZkYydVI0VnNoUGZIeEpZOUxzQlhVaEs3QWFqd0VrZVNxM1l4YllDc3JOSDRveUNDSzV4Vw?oc=5",
-      "source": "파이낸스투데이",
-      "published": "2026-12-23T17:29:03+09:00",
-      "summary": "씨메스로보틱스, 50억 원 사모 전환사채 발행…전환가액 25,000원 파이낸스투데이",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "개미 빼고 대주주만 먹는 M&A 막힌다 - 네이버페이 머니스토리",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VREtUYXQ0ejlVYm4zOHBHMjFseHRrSW9xV3VQVEV6MXV1NkZWRGhxYjRWWEFha3hzZ2JWX0dCeDdzNUpiMXkteEpVZ3Q1YlZTeWhxcUhlNjI?oc=5",
-      "source": "네이버페이 머니스토리",
-      "published": "2026-12-23T17:16:46+09:00",
-      "summary": "개미 빼고 대주주만 먹는 M&A 막힌다 네이버페이 머니스토리",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
-      "title": "[단독] 효성, 알짜 건설 자회사 진흥기업 매각 본격화 [시그널] - 서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UV3NZR1IzYncxU0dVa3hiQUNlUnhTMkxBWDgxeVBIY1lGZEdNa0UxcXZyYU9QZWUyUXhWNi1wSnptOTJoemhvSE5BZ0ZHUkVGYlHSAVNBVV95cUxQVXhCVlhBMXhadHJEZm1YTmRwUnpnYWltMk9Nc1JlVVg2Q3JMZEpBbGxsY0JBdUZIYXZoTHBwcld6a1JCX1dQNHIyV2Q5em02eHQ5NA?oc=5",
-      "source": "서울경제",
-      "published": "2026-12-23T16:53:50+09:00",
-      "summary": "[단독] 효성, 알짜 건설 자회사 진흥기업 매각 본격화 [시그널] 서울경제",
-      "keywords": [
-        "매각"
       ]
     },
     {
@@ -2675,6 +2482,16 @@
       "summary": "[ESG특집] 아폴로, 셸의 실리콘랜치 지분 인수 합의…한국 기업이 볼 것은 ‘전력 계약’ 데일리연합",
       "keywords": [
         "지분인수"
+      ]
+    },
+    {
+      "title": "LS에코에너지·SK쉴더스·삼표, 해외 신사업 확장·협력사 안전 강화·지역 상생 - 라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RdGJqNWRSTldsZ183RWJSbzl4VkluZ2RlanlFc2gzeE1uNlZNY2ZWaldHanNZeHI5UzRSZXlKZEpJNnpEWmpMbHFKOTVrczNsSDA2T0QzYVFNSjRpeGZIdHVtcmlrXzZMeXdz?oc=5",
+      "source": "라이센스뉴스",
+      "published": "2026-12-23T16:30:00+09:00",
+      "summary": "LS에코에너지·SK쉴더스·삼표, 해외 신사업 확장·협력사 안전 강화·지역 상생 라이센스뉴스",
+      "keywords": [
+        "신사업"
       ]
     },
     {
@@ -2728,16 +2545,6 @@
       ]
     },
     {
-      "title": "빌린 돈인데 자본으로 인정…영구 전환사채의 원리 - IB토마토",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nMFNJcTZucC1RYm12Ulp1RjVyb2xVMWtpREpxMm5ZQ2tHQmd4Z0VmN3NxNHpJT19ISGMyMExhSXFiWkhHbWVRRmtwWld1RmZqZlI0dF9JMFVGMFFCYUZabmx4bzl2SENhb1E?oc=5",
-      "source": "IB토마토",
-      "published": "2026-12-23T15:34:30+09:00",
-      "summary": "빌린 돈인데 자본으로 인정…영구 전환사채의 원리 IB토마토",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
       "title": "웰투시, 내년 신일글로벌 매각 가시화…연초 주관사 선정 전망 - 인베스트조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVmxFX1VnQUU2NDc4YUFqdXF1eWFkYTZYRHhIdzNKd0hVdjVlOXotcDNBY2t2ZjBZRGswWV9KWjMzNnYxV0RMNC1TSmV3QW1JMFFCajFGZm5aQjlrTTc0V2kwUmxubUlMSmhwY0VIZXBWMS1NamE5eDBCTG9JQlEyTS14Yw?oc=5",
       "source": "인베스트조선",
@@ -2765,6 +2572,16 @@
       "summary": "포스코인터, 1.2억달러에 인니 가스전 지분 인수 계약 매일일보",
       "keywords": [
         "지분인수"
+      ]
+    },
+    {
+      "title": "고령군, 미래 발전 이끌어 갈 신사업 발굴 나서 - 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oVFVhVDFZdVIybHd4blp6Q2ZndDNhaDh4UUZ4OWRCZkJWT2xObHg4S3BrYnFzODhoTE9tVHA0cjc4cnRlQkFPQm9PVmRSZU9UVjhEVTM4SHpPYnpTZHpmVk1xTHpBQQ?oc=5",
+      "source": "데일리대구경북뉴스",
+      "published": "2026-12-23T14:23:55+09:00",
+      "summary": "고령군, 미래 발전 이끌어 갈 신사업 발굴 나서 데일리대구경북뉴스",
+      "keywords": [
+        "신사업"
       ]
     },
     {
@@ -2804,37 +2621,7 @@
       "published": "2026-12-23T14:00:02+09:00",
       "summary": "대규모 전환사채 발행한 PS일렉, 사라진 자사주 소각 효과 비즈워치",
       "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "상장·합병 복잡해진 CJ올리브영…CJ 3세 승계 새변수 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rNWhhYUFGQ2NudmdTYkxZc0FzNWZUZG5WRjd5MXpDTDZfUlgzdE1VWk5kalVBTUNhaW9Bc1lBSW1GZlJ4Z1FOdW1OZlFUUjRtZUNsOVE5NU1MaWIt?oc=5",
-      "source": "뉴스핌",
-      "published": "2026-12-23T13:56:00+09:00",
-      "summary": "상장·합병 복잡해진 CJ올리브영…CJ 3세 승계 새변수 뉴스핌",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
-      "title": "코인 법안도 합병도 '제자리걸음'…해 넘기는 디지털자산 숙제 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ESTFwamZpaFFiQ0dObHkycDROLUVJaklzQlYybWNKbzZZMG1yeGJYclItZ1h2Y2p1SWJnZU1TWFM1WVNPbjExV2xYQnhNZW1LQWlrbGFkRkdvT0dZSnhBZ9IBeEFVX3lxTE9jX0tQMTFHS0toWWlkdGNBS3g1a1VXTUd1TUZGMjVIYWVEMzlMTU1tSlIyUE11YVVSU09ETENnNlZEUDRtUi1EaHlSY29pcm9seHVuNFRaTDhGTjBVU1VPRkVjdVlkTFJUQXVPbUczcERCd3BjZ0tGMg?oc=5",
-      "source": "뉴시스",
-      "published": "2026-12-23T13:49:00+09:00",
-      "summary": "코인 법안도 합병도 '제자리걸음'…해 넘기는 디지털자산 숙제 뉴시스",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
-      "title": "경과원, G-펀드 활용해 도내 혁신기업 투자유치 지원… 올해 233건 상담 - OhmyNews",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52TFBDdm9vNzlRd0dVSXgyOWJBOHYtbUU2LUFJQlR6VldZaVYwUmlzTi1aZklyX1dhb0hRd2huaC00cU9KajRzTXBLSmpZdlBLSGdyNHVoUml5ZzBqM2E2ZDhZdFBNS0JDVkdaX2V3UlZhTnRxV1pV0gF0QVVfeXFMTWxBMjRNOVhHbXYzZHpKc0ZDdDdUbVJWckdtd1BPdHF6dmw1aUNSY2xjd1VSWUcxeVhSblR5cXZlMEMtVzFkZ2U1SUpvNkl4RklSU1ZVc3BsOVh4MFZ3S05qSW5uSVI1c1NKb1ltMHVLMVJBaUs?oc=5",
-      "source": "OhmyNews",
-      "published": "2026-12-23T13:45:00+09:00",
-      "summary": "경과원, G-펀드 활용해 도내 혁신기업 투자유치 지원… 올해 233건 상담 OhmyNews",
-      "keywords": [
-        "투자유치"
+        "자사주"
       ]
     },
     {
@@ -2889,6 +2676,16 @@
       ]
     },
     {
+      "title": "포스코인터, 인니서 가스전 지분 인수…2029년 생산 목표 - 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWUdBRVIwUHNUS1l0ODRjU2FsVzNBc0lsajNyRDZHa01mOHVKZ252SjFUZ24weEwtWG9WUURiNlFGM1picVVhZDhrblJtZ0V3M25uNU82a3JVQzQ?oc=5",
+      "source": "에너지경제신문",
+      "published": "2026-12-23T11:39:21+09:00",
+      "summary": "포스코인터, 인니서 가스전 지분 인수…2029년 생산 목표 에너지경제신문",
+      "keywords": [
+        "지분인수"
+      ]
+    },
+    {
       "title": "카카오엔터, 스토리 분할해 픽코마에 넘긴다…뮤직·미디어 집중 - 연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZGdnNVF1clFfWk1TZzJvNG1CMzgtLUhZSldlcklNTXR4R2R1dHd5c2MxWVM4TkJabmw0cWc4cVZFamxYb2pMeWZweGduZjlQQ2NuM2NVUGg2Y0XSAWBBVV95cUxOSThHV0swQnNOc3VPeTlsYnZ2SHhURGcyTUo5VkxPaEFiejVuSEp6RjRPOFNHM2RHQTJXdHRjc2diWkw5UDBkOEMtRGU5ZTFtSFlMQW81QXpYRGtBM2VtaTY?oc=5",
       "source": "연합뉴스",
@@ -2929,33 +2726,23 @@
       ]
     },
     {
-      "title": "[2026 저축은행 결산 ㊦] 다시 열린 M&A·달라진 규제…저축은행 '새판 짜기' 시작됐다 - 굿모닝경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WQmxucXR1LWNBa3RNaVRxa0dVdng4bk1tOXhxVmNPb2lhaVZCeFhTeHBNak5aeXV4OUVDT1laTzlIWVZEUU5wdFVKR0U2TVpwNE40MmhZZ2c5SkdrSWR5MTRZeTNLTDhheW1wZg?oc=5",
-      "source": "굿모닝경제",
-      "published": "2026-12-23T10:58:27+09:00",
-      "summary": "[2026 저축은행 결산 ㊦] 다시 열린 M&A·달라진 규제…저축은행 '새판 짜기' 시작됐다 굿모닝경제",
-      "keywords": [
-        "M&A"
-      ]
-    },
-    {
-      "title": "인포시즈, IPO 준비 착수… 상장 주관사로 미래에셋증권 선정 - FA저널",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuZ0ZHckl3RVRkWnU3LW9JVEZ6ZktaZ3pydHlZMlZrNWhFUDNhZDlCNF9tSjl3MDZhNnZLUVFWN3RmYjFjclNLZlFVeVlEYVljci1UR0pxalNQUEhLXzFLa2lJTVNvODcwaDc4?oc=5",
-      "source": "FA저널",
-      "published": "2026-12-23T10:45:01+09:00",
-      "summary": "인포시즈, IPO 준비 착수… 상장 주관사로 미래에셋증권 선정 FA저널",
-      "keywords": [
-        "IPO"
-      ]
-    },
-    {
-      "title": "[핫타임] LS에코에너지, AIDC 신사업 확대 기대…장 초반 23%대 급등 - 아주경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WODJSVm9oMTl3dmRYam5TZ1dhd1NhcEZBdm1QVnpLaXBuYTZUcjk0aElpb3R0WDU1bm9TSUJjTnZkMXRwWUluV2EzblNwVWQ0czlVbEF2dTdqZw?oc=5",
-      "source": "아주경제",
-      "published": "2026-12-23T10:34:04+09:00",
-      "summary": "[핫타임] LS에코에너지, AIDC 신사업 확대 기대…장 초반 23%대 급등 아주경제",
+      "title": "LS에코에너지, LSCV 창립 20주년···신사업 확대 - CNB뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pZUNmWFpLSDhqNjJoZzZ4S3VmZnphTkhaTVVIYTBwd3MtT2tQZ3JKbzNIT1BMOGowVlcwZGFGcDI4b29JQmE1dktUR0s4VkNKU3M4MWt4VUUyLW90V0Y1amY5WlNScEppcy1R?oc=5",
+      "source": "CNB뉴스",
+      "published": "2026-12-23T10:34:45+09:00",
+      "summary": "LS에코에너지, LSCV 창립 20주년···신사업 확대 CNB뉴스",
       "keywords": [
         "신사업"
+      ]
+    },
+    {
+      "title": "공모가 낮추고 물량도 줄이고…조달액 3분의 1 포기한 연말 IPO 시장 - 인베스트조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3I2eU9BYkQ1T3pnc0VOczV1eVA2WmRVQlRpVU9jdjZ4ZFN2cU9oUGpoLV9ia0xtaFp3b3ZzZUphdnlJRm43akotbTI0cWNabl93U090ci12MER1TjVlNFNIcG1JM1Q1U3BUVHlTckpkN2xNSHZPQ3hVNmtKSjR2cWNTWQ?oc=5",
+      "source": "인베스트조선",
+      "published": "2026-12-23T10:18:00+09:00",
+      "summary": "공모가 낮추고 물량도 줄이고…조달액 3분의 1 포기한 연말 IPO 시장 인베스트조선",
+      "keywords": [
+        "IPO"
       ]
     },
     {
@@ -2975,16 +2762,15 @@
       "published": "2026-12-23T10:03:27+09:00",
       "summary": "카카오엔터, 웹툰·웹소설 사업 물적분할해 픽코마에 매각 연합인포맥스",
       "keywords": [
-        "분할",
-        "매각"
+        "분할"
       ]
     },
     {
-      "title": "[특징주] LS에코에너지, AI 신사업 확대·희토류 공급망 재편 기대…급등 - 기후에너지데이터뱅크",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91ZmpkcldtSWZIUVh4Y2I2X1kyWVFTSmpPcldmZ3VfaW1sdFVQb29kV1ZnOENNWnVlVEpDMHdPNjVuTEwwZlRwWDFycnh4ZTB0N2dxRFdWcjBocWF4eFE?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "published": "2026-12-23T09:48:22+09:00",
-      "summary": "[특징주] LS에코에너지, AI 신사업 확대·희토류 공급망 재편 기대…급등 기후에너지데이터뱅크",
+      "title": "LS에코에너지 베트남 법인 올해 매출 3000억…신사업 속도낸다 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWxWMmNvem5ELTFlcHlOOEg0cnVGamF5WnE5Q2ZKUEZrVllOeTRtVm1CZzVMNGo1ZHBBejJmTkdyNUtaaVl5Tk5EV0w2UzRISTRTal9UQUhxZ2o0LTZfMTlfcnp6bC1QX21KU3Z1UnVLYlpLYXJTNmpkbnpVREdSWXk3UELSAZgBQVVfeXFMUFhUaXVWTHdVaThBLTQ5d29wSld2RmlkdUhlNjlmX01vckRPRmx5VVNSQlRNV1NBVko5SmhKTk1KeWgwYTJBYVJlYXIzbG5kZ3g2UXBFRGY5aGttOXVNMlgtQU4yb2NDNWlmNW1GdWRIMUg2akJHSzFocS1ZUzFMdjd4Q01wUUFFVFNwSTBUSTlubjVBR2pSVng?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-23T09:57:00+09:00",
+      "summary": "LS에코에너지 베트남 법인 올해 매출 3000억…신사업 속도낸다 Chosunbiz",
       "keywords": [
         "신사업"
       ]
@@ -3010,13 +2796,13 @@
       ]
     },
     {
-      "title": "알체라, 제3회차 전환사채 조기상환청구권 행사...2억 8,251만 원 만기 전 취득 결정 - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dE1zUjVuVzFWd29QZFR4Q3ZYOEk2SmRGS0lKLUZIZmF3Tlp0SmpmMXJBQzJQMnhJTlBVQVR5X3M5d3hiWG1zVzZNU3lJRUlfa2JSTEM2VnFaaFdjdmFYXzh3NnRUTGw5blBha0tTYXFRSUU?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "2026-12-23T09:37:00+09:00",
-      "summary": "알체라, 제3회차 전환사채 조기상환청구권 행사...2억 8,251만 원 만기 전 취득 결정 Investing.com 한국어",
+      "title": "[특징주] LS에코에너지, AI 신사업 확대·희토류 공급망 재편 기대…급등 - 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SZmVFOEFPWVBHTnFBai1yWUxUN01GbDJUV3dYZFR1djRENnZoekhndFkwd1dEWldCazludENpWDdhSl9jTmZEb1E5cFBJbnF3bW5YQ2hZUWhzYUk?oc=5",
+      "source": "에너지경제신문",
+      "published": "2026-12-23T09:35:56+09:00",
+      "summary": "[특징주] LS에코에너지, AI 신사업 확대·희토류 공급망 재편 기대…급등 에너지경제신문",
       "keywords": [
-        "전환사채"
+        "신사업"
       ]
     },
     {
@@ -3030,6 +2816,16 @@
       ]
     },
     {
+      "title": "LS에코에너지, “AI 데이터센터·희토류 신사업 앞세워 '제2의 도약'” - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16RWxFSHQ0VTBBSUNYUVZQLV80eUNudGxDMmZKNm1VQS1tVWM5ajh1WWRIVTB4RXlpSFVvUTBGckg3RGdxMFJHcEE3UTNiUQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-23T09:31:17+09:00",
+      "summary": "LS에코에너지, “AI 데이터센터·희토류 신사업 앞세워 '제2의 도약'” 전자신문",
+      "keywords": [
+        "신사업"
+      ]
+    },
+    {
       "title": "[특징주] 인도네시아 가스전 지분 인수⋯포스코인터 7% '강세' - 아이뉴스24",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13Y0Rzdzgxc0VmaGktTGVBTjZaa0Fib2FCTngyUTFHaTNfWVhLaHpSZ0dRc0VYX1NvMjVRb1JVRHV1YTdZNmdPNlJmcw?oc=5",
       "source": "아이뉴스24",
@@ -3037,6 +2833,16 @@
       "summary": "[특징주] 인도네시아 가스전 지분 인수⋯포스코인터 7% '강세' 아이뉴스24",
       "keywords": [
         "지분인수"
+      ]
+    },
+    {
+      "title": "[MK시그널] LG전자, AI 데이터센터 냉각 솔루션 및 로보틱스 신사업 모멘텀 부각 등에 주가 상승률 12.19% 기록 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83bWtuY2VWSUJ1SnBZVXhWZ1plMDNwOElyZk0tams5c29QQ0d5eGVIbGxydGdkb2lHNU0zNmstWHJua2FRQW9Bd0Z3dkh2Z0VLSXc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-23T09:25:28+09:00",
+      "summary": "[MK시그널] LG전자, AI 데이터센터 냉각 솔루션 및 로보틱스 신사업 모멘텀 부각 등에 주가 상승률 12.19% 기록 매일경제 마켓",
+      "keywords": [
+        "신사업"
       ]
     },
     {
@@ -3056,6 +2862,7 @@
       "published": "2026-12-23T09:17:27+09:00",
       "summary": "공모주 투자는 해봤지만 IPO와 상장의 차이는 잘 몰랐다고요? 네이버페이 머니스토리",
       "keywords": [
+        "상장",
         "IPO"
       ]
     },
@@ -3067,26 +2874,6 @@
       "summary": "[딜룸 토크] 100곳 보고 1곳 산다…M&A 준비 체크리스트가 손자병법에 Daum",
       "keywords": [
         "M&A"
-      ]
-    },
-    {
-      "title": "“경남은행 합병은 지역과의 약속 파기”…경남진보연합, BNK에 철회 촉구 - 디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ybVBoaEpWck9JTXl5UzFmQkdRS24zSTdJbU9DY2pWR3ZhT1A1RER5bGdyZ3hOMnNKNFREZExyd3dFOXgzYXRkajJKNHNEUnFJRXdfVHNTUGlET01SUHBrN0YzTWo?oc=5",
-      "source": "디지털데일리",
-      "published": "2026-12-23T09:09:47+09:00",
-      "summary": "“경남은행 합병은 지역과의 약속 파기”…경남진보연합, BNK에 철회 촉구 디지털데일리",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
-      "title": "'본업 부진에 마른 곳간'…영진약품, KT&G 지원받아 유동성 확보 - 연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJdkdWX3kxNnlqQU1vREQ0elNha3BIX1BGQ1k4bWMyTTl3ZnZuOE1fTHljanQtbEF2b09jRjBnVnVFbTJlTGRnNUM2YV80Q0hmbkhpdW1PMnppQU55NUllMklocl9ld0hTTHRaSDZjOFY?oc=5",
-      "source": "연합인포맥스",
-      "published": "2026-12-23T09:03:12+09:00",
-      "summary": "'본업 부진에 마른 곳간'…영진약품, KT&G 지원받아 유동성 확보 연합인포맥스",
-      "keywords": [
-        "전환사채"
       ]
     },
     {
@@ -3108,16 +2895,6 @@
       "keywords": []
     },
     {
-      "title": "더휴식, 메리어트로부터 1,000만 달러 전략적 투자유치 - 와우테일",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZU01GcVhhWnY5bkxlSEdKZlJDR0xhM2pLRnRpbW5EMVhDVnc3dFVwRWxkSW1ubzlnYXY2WUJubUJhSkRlV2U2Q0s2cGd6M3c?oc=5",
-      "source": "와우테일",
-      "published": "2026-12-23T08:21:29+09:00",
-      "summary": "더휴식, 메리어트로부터 1,000만 달러 전략적 투자유치 와우테일",
-      "keywords": [
-        "투자유치"
-      ]
-    },
-    {
       "title": "SK하이닉스, HBM 공급망 손질…美 의존도 80% 프로브카드, 국산화 나서 - 딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRWtGT1FPS1FmWlpTN0tseFdCclhvYnFLck5lcE15a3otdTNYM3JyNEtNbU1majQ3QkhuVUJhM1dKUEljd1pXTFo1TkxSU0k?oc=5",
       "source": "딜사이트",
@@ -3136,13 +2913,13 @@
       ]
     },
     {
-      "title": "AI 에이전트 '피클', 국내외 VC서 1천억원 투자 유치 - 연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51U2pSSmZjMWgwV3RVOWdPOV95UWRkOHRmajctMGQxZEotZUtoM1gwR2pVYTd4b2FTWGNNSWVKWkx3V0lkOXVqT0lJR3l1M25yaXlaWHYzSDllZHRvTEZrVXVQdGNNb290SWVRTGYtdXc?oc=5",
-      "source": "연합인포맥스",
-      "published": "2026-12-23T07:32:00+09:00",
-      "summary": "AI 에이전트 '피클', 국내외 VC서 1천억원 투자 유치 연합인포맥스",
+      "title": "SK이노베이션-SKIET 합병 승인 - 디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jSkx0MEhhOGRTYTJiYnBoOEozWWdDNXk2SV9xS2pfNHp1Sjk3eTBEMndqMlpSWGFIMUJ0eV9vSHptT1ktcGhlNm5lalVabVdncGxNOVNrOVB6Y0taWjF6NmIxXzc1Zw?oc=5",
+      "source": "디일렉",
+      "published": "2026-12-23T07:43:34+09:00",
+      "summary": "SK이노베이션-SKIET 합병 승인 디일렉",
       "keywords": [
-        "투자유치"
+        "합병"
       ]
     },
     {
@@ -3170,16 +2947,6 @@
       "published": "2026-12-23T07:02:17+09:00",
       "summary": "\"뚫리는 건 상수, 회복이 승부\"…회계·법무법인 손잡고 해킹 대응 분주 인베스트조선",
       "keywords": []
-    },
-    {
-      "title": "인수합병 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwTVdnQUd0M2hIWGRsRURPdGFYMEt6NW5weEI4YldRTjVwNzFfTEIyNWs2VE5jbUJQTlRFX3M2RDFObGpTV0JtU3dJV2dvSUlfWVVVc1Z5aEI4bTNndnozV09RT2ViaHRvWUFKSzlLVzQ0Q3B1OTRV?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-23T06:01:06+09:00",
-      "summary": "인수합병 TradingView",
-      "keywords": [
-        "인수합병"
-      ]
     },
     {
       "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
@@ -3212,6 +2979,16 @@
       ]
     },
     {
+      "title": "SK이노베이션, SKIET 합병 승인…배터리 소재 사업 재편 본격화 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmxFZ3FablR0T3piRUd5Um5VMi1wX0RzUkVMWVNvQWtuNGtFQjJwZ29WbEQxVVdwTGt3TlQtbjJXdk1iM3VNVE9NVWpHQUJvRDdhT1JqOWt1X040WkFkV2JvTDFzaHRqSTB6NldZazItemRobU81X2tTTzNxb1JNYlNMUzM?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-23T01:52:18+09:00",
+      "summary": "SK이노베이션, SKIET 합병 승인…배터리 소재 사업 재편 본격화 글로벌이코노믹",
+      "keywords": [
+        "합병"
+      ]
+    },
+    {
       "title": "실적발표: Paychex, 2027회계연도 2분기 예상 상회…주가 3.3% 상승 - Investing.com 한국어",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCTGw1YndUMVMyVHNIMHA2SFMyN1FGN3EtTDk4eDlFOEx6bWoyYldfMnl3R3lGM051cW56anhEcmtNQUdpNHdKcjN1WWJ6c2J2c3NhX1RRdGh5bUZvcXJrU28wTmwwRXBJdHVYa3gxZw?oc=5",
       "source": "Investing.com 한국어",
@@ -3222,43 +2999,13 @@
       ]
     },
     {
-      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRW14ZkhGeWJCMTlzaldVV0UzTEZqVUpWZmdZOFhYaDk2amk4WGVCRmttX1Z5OEpHNzJDNFNkbHFvXzNxYTExWFp0VG1NVERLaGVTaUp0MVFSaGtkc2p0aHltQ2p1aWhJNC1sbUREV3lTVm1yTEdkYXRpM1FnajFOS3dhYw?oc=5",
-      "source": "다나와 자동차",
-      "published": "2026-12-23T00:03:27+09:00",
-      "summary": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+      "title": "SK이노베이션, SKIET 품는다…내년 2월 1일 합병 - 에너지신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuamlZSk9FSmV5RVhJVjFTV1liTmZtWkFGYnRyekFsdVNETDdRWE14b0UyWmFfc0FBWmJ0bUVfbnkyTnFzTDJTRGp1NnZYWUZJazNEZUVDNnc4RG5pSWM1R2RPMzBQb2o4YS1wa1plRHB4QQ?oc=5",
+      "source": "에너지신문",
+      "published": "2026-12-22T21:23:28+09:00",
+      "summary": "SK이노베이션, SKIET 품는다…내년 2월 1일 합병 에너지신문",
       "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "\"산타랠리보다 중요한 건 내년 유동성…1월 말 FOMC·실적이 분수령\" - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1amVQSENwYTJIMXJHR1F2MHVTelJRQ1J3YkZwdW82alAxUGIwQmc0UUtrNE5oN1ZiRmIwS1BWVWJpb2YtWnB5MUhyNWxGVm13clpaZFVqRnpOUjJPZGxCWdIBeEFVX3lxTE5XZTg0NGFKcW45alJFOGlCa05RbmEwOXBETGhidmk2ZjRFWHRfRWdrNGhkQzN5NGdVV3BQRTRsaFdZNkFxTXZzcGZkYW5oMllHZVRlU0Ntajk2bm84VHB1Wjg0UTk3MDFNc2RUNDFWWWRnQlhVY2Q0NQ?oc=5",
-      "source": "뉴시스",
-      "published": "2026-12-23T00:00:00+09:00",
-      "summary": "\"산타랠리보다 중요한 건 내년 유동성…1월 말 FOMC·실적이 분수령\" 뉴시스",
-      "keywords": [
-        "실적발표"
-      ]
-    },
-    {
-      "title": "인수합병 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KYWpSVEVuOV9qcjdJUUxFbmhabTdSX3lwbUJIVE9lTGZEbmdJcTZDRGZJTkJ6RFRDUGhxMk83SDJIbUdFTWdnUDgtUi1Ncmw3TkxWNldkNDk0U21sVWJ4Um81RTA1bFlCQzhoRzgyTW5ZN0pGcUM0?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-22T23:43:07+09:00",
-      "summary": "인수합병 TradingView",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
-      "title": "KB Home 실적 발표 임박…금리 부담 속 수익성 지켜낼까? - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TVm5Sd2F1eXFXTk16VmY5QXFmX2h3VWlEaGw5X3lzVlVVSDJtdVBTTkI3bkhmQTQ0eEtzTmFkV2ZGdl9YMEhYM3FYYmUyaTRERno1ZXl5WkVTOE9nWkV0RHVQV2JnWFFNNXBn?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "2026-12-22T23:38:00+09:00",
-      "summary": "KB Home 실적 발표 임박…금리 부담 속 수익성 지켜낼까? Investing.com 한국어",
-      "keywords": [
-        "실적발표"
+        "합병"
       ]
     },
     {
@@ -3282,13 +3029,13 @@
       ]
     },
     {
-      "title": "삐아(451250), 사상 최대 실적·주주환원 발표에 주가 5.6% 올라 - 시사매거진",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtR3JaaXczOXUyM0psU1VsMVVaazBrU0pHdEJZbXFDaDRKbjZPdmNWek5hdF9pb1JMNG40bVBtNG5zVWtJSlRjcGNFTWZYQ181UnkyckdRV3hvZXN1akFIS0xB?oc=5",
-      "source": "시사매거진",
-      "published": "2026-12-22T20:10:04+09:00",
-      "summary": "삐아(451250), 사상 최대 실적·주주환원 발표에 주가 5.6% 올라 시사매거진",
+      "title": "SK이노베이션, 배터리 분리막 자회사 SKIET 흡수합병 내년 2월 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VTEh1TG1XRFItWW5GRzRaaFVBMkdfdlpONm5DMEQ0WWNVenpvajYwUk5EMlNZZ1c3VXplcmt3RWZXSTZ0bzRSQXY3YmliUzZGZGw4b3dlRjd0OVpNeDNreWRQM1h5bmRieFdpN3ctcw?oc=5",
+      "source": "전남일보|진일보",
+      "published": "2026-12-22T20:19:30+09:00",
+      "summary": "SK이노베이션, 배터리 분리막 자회사 SKIET 흡수합병 내년 2월 전남일보|진일보",
       "keywords": [
-        "실적발표"
+        "합병"
       ]
     },
     {
@@ -3342,23 +3089,13 @@
       ]
     },
     {
-      "title": "제이에스링크, 100억 규모 제3자배정 유상증자 결정…운영자금 조달 목적 - 서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIOXF5M2Y5ZFhjTjFIdEY0MTNZRHRkTk5zYWg4UVphV3FFV3FlR3FWWnY3a2pralgyb3ROYjl2M1RvSkJjX053TmVmU29aVFJOWS14YTBaZjFKVjUyWEVZY0hSYy0?oc=5",
-      "source": "서울경제TV",
-      "published": "2026-12-22T18:11:59+09:00",
-      "summary": "제이에스링크, 100억 규모 제3자배정 유상증자 결정…운영자금 조달 목적 서울경제TV",
+      "title": "SK이노·SKIET 양사 합병승인…내년 2월 1일 합병 예정 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtOGpiZ2QtV1NoY0FtT1BmM3cybHFGQTZ1N3NKTmVjQkdlaDJDOVg1S01Ub0xPUU9rS2RuTGhuZWhSYks0cngySGI0ekhsaHJzTkhJMnRuNjF0MkHSAWBBVV95cUxNZUpOOXc0Xzh6eFZpNHRKaHRyeEJmdjh5OGhPNUtqUy01SWRZbHdmY3g1QUpIdEI1UlBvZjltakN6QncybEFQckpYaWVrMXpYZ2tHTVpzUGFMU2w1WU9mV1I?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-22T18:30:30+09:00",
+      "summary": "SK이노·SKIET 양사 합병승인…내년 2월 1일 합병 예정 연합뉴스",
       "keywords": [
-        "유상증자"
-      ]
-    },
-    {
-      "title": "실적 발표: Oracle Japan, 2027회계연도 상반기 호실적…연간 전망 유지 - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ucGhBbERwaEtCNWtPQ1kxQlppaFZ1c202MmFPZFk4blpVSmp4TlRfY1dWTFJWZHVDbGpwN0VMb2NDd0ppdUlUbU1Lai1fSmMteU5fV1JNanR1alo0bTJCLU5qNHBPd0dTX1VZOWZBUQ?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "2026-12-22T18:07:00+09:00",
-      "summary": "실적 발표: Oracle Japan, 2027회계연도 상반기 호실적…연간 전망 유지 Investing.com 한국어",
-      "keywords": [
-        "실적발표"
+        "합병"
       ]
     },
     {
@@ -3372,6 +3109,16 @@
       ]
     },
     {
+      "title": "[IB토마토]부국증권, 급여 절반 가져간 5명…자사주 263억은 누구에게 - 뉴스토마토",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJWGVNOEd0dWhvQVF2YmFpUWN6SzBLZ1ZCblZqSmxSUHJfd2JQRG5mUXBzWW9QcnZJYndEQ19wNlFtVlI3d1V4RjBudTRZUG5sYzUzaWNmVmsyNWN1Z0ZlTw?oc=5",
+      "source": "뉴스토마토",
+      "published": "2026-12-22T17:58:00+09:00",
+      "summary": "[IB토마토]부국증권, 급여 절반 가져간 5명…자사주 263억은 누구에게 뉴스토마토",
+      "keywords": [
+        "자사주"
+      ]
+    },
+    {
       "title": "[급등락주 짚어보기] 비트맥스·AP위성 ‘상한가’⋯유상증자 앞둔 디티앤씨알오 下 - 이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qWmdXM3AzMWhjZTBxanlncDl4ZHdSYmxtYXQ2WXpVUTIwUlJEdHVGY1V0aWNHejZ1VFZTS2hqNjhORWlGejNLa0tmdlowRVhxdHFrdQ?oc=5",
       "source": "이투데이",
@@ -3382,11 +3129,11 @@
       ]
     },
     {
-      "title": "제이에스링크, 100억원 규모 유상증자 - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU3g2ZlUwd2ZnTTd6YWp3UkQ0dWFiZ3U1OG5CYzZpS3hsYVl1YndNeldMOVhsOU1sTkw5RXctY0RIaV9TVGFUQzAyd1lmNUk1Y1RkNktBZExNV1RFX21tNTR6Zk8yTEZSZ21zYVJXZ1RVRFVicmo4YTF4SjVCRmQtMA?oc=5",
-      "source": "이데일리",
+      "title": "제이에스링크, 100억원 규모 유상증자 - 마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zd0UxLW40ZktVelZMVjBRaVEtck80WHNwd1p0Q1BsNGxfRGhFZVFOQ2FiWl9VSHJHZ1daWVFpM3NKRlE4ZGliaVZ5XzZXM05raUQ5RUJIVFpRZkdvWEcxaE13VGZtV0xwR051aTNHUnFsSHM?oc=5",
+      "source": "마켓인",
       "published": "2026-12-22T17:56:56+09:00",
-      "summary": "제이에스링크, 100억원 규모 유상증자 이데일리",
+      "summary": "제이에스링크, 100억원 규모 유상증자 마켓인",
       "keywords": [
         "유상증자"
       ]
@@ -3402,16 +3149,6 @@
       ]
     },
     {
-      "title": "제이에스링크, 100억원 제3자배정 유상증자 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWUttb1FJc1hKNmdwaHVXWmpYeDVrNzlnU0ViVFJ3cGQ4M1ZnRnpZT2VwV3BENnlBRUQ4TUZ0VS04VzRBZnc5ZV9wTTdvV2F5S21pdzJwNFk5SWvSAWBBVV95cUxNVER0SElNN3k3Q25Db3loYUo2TmVzUDBSc3ZzNVNqWGh5MkZyWVBkZGtvNFdHc0x4OGZTY2xCSmtFV0kwakZyd1BGWmFXWjFTc09KWVdqTElwWkRWSFltLUw?oc=5",
-      "source": "연합뉴스",
-      "published": "2026-12-22T17:40:27+09:00",
-      "summary": "제이에스링크, 100억원 제3자배정 유상증자 연합뉴스",
-      "keywords": [
-        "유상증자"
-      ]
-    },
-    {
       "title": "적대적 M&A 활성화하려다 소액주주 잡을라…\"정교한 설계 필요\" - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zaVNRZDZRNlZmRlAzWHZlQXBoYW11emticllKUElEb2ZodnpOUm85elhwNVN6Ylp5ZjViYzlIVmwzbXBfMGFhMUNHV0tmR2hNeTZMa3cxcTlUVlVqaEdNRmlwc0lldDFj0gFuQVVfeXFMTmo2VmJKNXlDTUZ4cXZnN3hnMkZmMlUyR2I1bUlFajl3Y0U1Wmd6QW9lNDYzRmlsaFJqOWhaWTRPN0Nndjdvemc1M09qYVNhTmxqZFk1d3V2cHh5d2ZIZGlmTENUVFZ6SFlfckFKRlE?oc=5",
       "source": "머니투데이",
@@ -3419,6 +3156,16 @@
       "summary": "적대적 M&A 활성화하려다 소액주주 잡을라…\"정교한 설계 필요\" 머니투데이",
       "keywords": [
         "M&A"
+      ]
+    },
+    {
+      "title": "SKIET, 주총서 SK이노베이션과의 합병안 가결 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0RGdnpwd2tBZ2s1V0dfZUJXcXNDbERRdFRsdHJxNjNTb29LSXRPc0VhdFhuei1kQVpWS0Z3Y2txdnpiUFF0NTZtbjB4dk1leW5lTkxlUGQ4M1hZbUZmSFRxUFk4VmhVbWFiclM0OWdRbG9VaXBBVmYxVWRoQ0IzSDM2TzTSAZgBQVVfeXFMT1hkMHBiZ1BTYzYxdDgxOFJZX21ibTA5TFhQbXc0dklHaUhxQWFKR09fNTBfUUhwYWxHM000OFhGZHJ4MVBlNThIcEJRc0lOWDl2dXdDYjNOTmRtd25tRDYwYmhTTUdDWGJHdGpERThSNzAwTXpzam55eHVsYjBiTU1VNUZ5dm9jM0dfbU5yejM5MEdiWklidE4?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-22T17:33:00+09:00",
+      "summary": "SKIET, 주총서 SK이노베이션과의 합병안 가결 Chosunbiz",
+      "keywords": [
+        "합병"
       ]
     },
     {
@@ -3442,63 +3189,23 @@
       ]
     },
     {
-      "title": "전환사채는 하나인데 공시는 두 건…왜 그럴까 - IB토마토",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tOHhGMmt1RHBRZXpiVG0tX0ZORERsaDZfSlRVYkZKU25ncXY2V253MEVaRFdWa0ZKbjdZSl80WWxtdHNnQzB6azJXUjJWU0FMQUVQWEl1UlMycDgtZ0lpMGVWWVh0LU5kSFE?oc=5",
-      "source": "IB토마토",
-      "published": "2026-12-22T16:53:24+09:00",
-      "summary": "전환사채는 하나인데 공시는 두 건…왜 그럴까 IB토마토",
+      "title": "피클, 알토스벤처스 등서 투자 유치…누적 1000억원 - AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WcjZ2ZFBtRVptc3pCMnhjbjRVR2lEYmlwME0tamVOdDJsRlZPTURIZ21aS1dZSlpXWG9MVlRNRXBIZ1NZNGN4QXUwRTluRGpqeGVuelNYaV9LNTFWQUZtSEs3UDVfeTRVRVE?oc=5",
+      "source": "AI타임스",
+      "published": "2026-12-22T16:33:46+09:00",
+      "summary": "피클, 알토스벤처스 등서 투자 유치…누적 1000억원 AI타임스",
       "keywords": [
-        "전환사채"
+        "투자유치"
       ]
     },
     {
-      "title": "펄어비스, 1천억원 규모 자사주 소각…\"기업가치 제고\" - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hcV9OT3JKWjB3V2Y0TGhjZmdYdldoTHRFUGpWcjZzVENzRjZ4eTd4QllrbGhPZjN5YVpoZzdreG4zSXBtMmRaQU8zNXNrb2FWWFJUeTdIc1B6UVXSAWBBVV95cUxOV1dQb0xPMDdodC1OZVpwRFpZZXh3c0JGbkF5UExHU2pZQXE0d1AzVWJEV1NvRzZmcF9GYVJ0N1loZXpldHl5QlJQaWtHZlo3RWlmN01UZkVuNTFHS2s1aXI?oc=5",
-      "source": "연합뉴스",
-      "published": "2026-12-22T16:51:20+09:00",
-      "summary": "펄어비스, 1천억원 규모 자사주 소각…\"기업가치 제고\" 연합뉴스",
+      "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 승인…5200억원 유상증자 확정 - 뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GUkVkMjJRSU1vS1hsWGh0VXFSUGY5THZWVXVGbWZEWXZVTTEzZ0stOHBZR25HTWJzc3Q3aExuN21KLTJLbzZBRFVxT1hIU3VoNHJ6bXY3ZFJYS0hmNUlUSXpTRmlJdjlsYWF0Qw?oc=5",
+      "source": "뉴시안",
+      "published": "2026-12-22T16:14:49+09:00",
+      "summary": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 승인…5200억원 유상증자 확정 뉴시안",
       "keywords": [
-        "자사주"
-      ]
-    },
-    {
-      "title": "반년 새 90억 넘는 전환사채 정리…시너지이노베이션, 주주가치 제고 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00aEJFU2IxdndON1J2bHNQZWt2dUdPb29KSkJ1ZFpKenJTYXpwTEp1N2ZNQVNNc2J6WlBGcWNxVzNfTW1HUVc1aWNIWEJFdGNPYWc?oc=5",
-      "source": "매일경제",
-      "published": "2026-12-22T16:51:14+09:00",
-      "summary": "반년 새 90억 넘는 전환사채 정리…시너지이노베이션, 주주가치 제고 매일경제",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "[경제스냅] 에잇퍼센트, 3개월 연속 흑자…RWA 등 신사업 확장 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XTHJINnNJMTZ2dTVSQ1ZxekRVam5kVjBTYXVlQS16d2VaWXA0a3MwTmU5ZXVCWXZGdFdXVnAwT1lDeDVsM3dZV2pVUng2WTM5Q0FleGtDc0JfMUnSAWBBVV95cUxPUVNtbEZRRjlLV0hWekQ4VEJTSk5lNHhGeUxHMTZuVWJvVE9GOW4yVFhKbklPQUZUT0I1TXI1UC1zdzRjWHF3eWNDOUNvZDFhazlBZm81YXF5WGtIbV9mbnc?oc=5",
-      "source": "연합뉴스",
-      "published": "2026-12-22T16:40:02+09:00",
-      "summary": "[경제스냅] 에잇퍼센트, 3개월 연속 흑자…RWA 등 신사업 확장 연합뉴스",
-      "keywords": [
-        "신사업"
-      ]
-    },
-    {
-      "title": "빚내서 코미코에 1500억원 무이자로 넣는 미코…세라믹스 합병 포석인가 - 디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zSU5ER0duSHBFeG1jbXNfMUVtTGZ4aUxEV2lzbGtQNmhiVjNHWTE1SEJFOGNjb2xFYm45d21mQmlIWFJvVkdwNEo3TWp5NXlVdEJ6YVdyRWxMajFxdEhwaEJpbzdJUQ?oc=5",
-      "source": "디일렉",
-      "published": "2026-12-22T16:33:05+09:00",
-      "summary": "빚내서 코미코에 1500억원 무이자로 넣는 미코…세라믹스 합병 포석인가 디일렉",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
-      "title": "상상인, 보유 자사주 전량 소각…\"발행주식 총수의 7.3%\" - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYnR4WUs1dXN2NTVJdjl2ZzlSOTFTWXZUNTJvV2pqRmxxeHpJcktkTmhwUzU2NUhfSlRMSEd4WE5HTTZrYlZVbFdQcWxOMGUtZFE3SVpzbXZsMEXSAWBBVV95cUxNNVhHSkh5b0I3VWgyWGNEeVVTLWE2M0Jad0VOOVdmUFlvS3E1cXVCTzdZN0JibGxLX21zWGs0X0phalpGSGsxRlE1UU9va0wwb0VYSGN1V24yUDRnSXJpNUc?oc=5",
-      "source": "연합뉴스",
-      "published": "2026-12-22T16:30:40+09:00",
-      "summary": "상상인, 보유 자사주 전량 소각…\"발행주식 총수의 7.3%\" 연합뉴스",
-      "keywords": [
-        "자사주"
+        "유상증자"
       ]
     },
     {
@@ -3522,16 +3229,6 @@
       ]
     },
     {
-      "title": "피클, 국내외 VC로부터 누적 1000억 투자 유치…MAU 100만 돌파 - 와우테일",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YRzVvS3I4amlaZDROVUR0MnoybTVqa2prQ1Z1Q05TNUpoT0g5d01IN0x3UzBxUFR5YjUwQ2xYRU5qRHB3akthYXNlcF9HZHc?oc=5",
-      "source": "와우테일",
-      "published": "2026-12-22T15:52:57+09:00",
-      "summary": "피클, 국내외 VC로부터 누적 1000억 투자 유치…MAU 100만 돌파 와우테일",
-      "keywords": [
-        "투자유치"
-      ]
-    },
-    {
       "title": "[한컴2030]② 매출 1조원 향한 승부수는 M&A - 블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtV1ZCZXNNUkNsb2tGUGhIYnEtYXg2Vi1mS1VzdmNGVjFJNFBCWU9zZ01OUGFfLTNqUTlxMnd0ZGg4c1d5akhSdDJPSy1tS1ZEYmZtYllGNjMwSE9wOUxnNThrNm1TdHo30gFsQVVfeXFMUDVPOFhNODJpZk51VVZKM1Bta18waGhsM2xkNmlMeDR1dTg2M2wwQ1I1eGFTZXFfcmVsWTFmSWZyeE0xX3NVR3pSOXVJRHNuNnk1UEdrWW5yck9Yd0RWOWQ3VzJnR2FZTk5XLXMy?oc=5",
       "source": "블로터",
@@ -3539,16 +3236,6 @@
       "summary": "[한컴2030]② 매출 1조원 향한 승부수는 M&A 블로터",
       "keywords": [
         "M&A"
-      ]
-    },
-    {
-      "title": "씨메스로보틱스, 1회차 사모 전환사채 100억 원 발행 완료…납입일 12월 22일 - 파이낸스투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aa2NMa09ka2p0WklkWUg3eWw4YmZwTDBtcDdCdEk3T0lvTHRRSDZ0bk9XeWhQQ0dhWWNlMjRPNUxMR1FhSE1lN1hwOHVjUUFoR3Q3MS1BNzV0ZzdHS2U3ejhhU29vVHFXWGd2Qg?oc=5",
-      "source": "파이낸스투데이",
-      "published": "2026-12-22T15:45:19+09:00",
-      "summary": "씨메스로보틱스, 1회차 사모 전환사채 100억 원 발행 완료…납입일 12월 22일 파이낸스투데이",
-      "keywords": [
-        "전환사채"
       ]
     },
     {
@@ -3560,16 +3247,6 @@
       "keywords": []
     },
     {
-      "title": "내수 막히자 바이오·소재로…식품업계 신사업, 돈은 벌고 있나 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9US2VSeUxwR1ZMaHlDRFRsWEtrYzhsc2pKX29kX05QQmRreXdSa3F6Uzd0cTc3bTgyaGtYY0QtYmlVeFdxWVV4SWdBYVJXbjc4NlZsMTNRanNIcURFVFJsZzFKSXM?oc=5",
-      "source": "매일일보",
-      "published": "2026-12-22T15:10:00+09:00",
-      "summary": "내수 막히자 바이오·소재로…식품업계 신사업, 돈은 벌고 있나 매일일보",
-      "keywords": [
-        "신사업"
-      ]
-    },
-    {
       "title": "윤호영 카뱅 대표, 2년 연속 CES行… 금융권, AI 신사업 발굴 - IT조선",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JTk93NVBGeWZySkRBRnR5S3dOdW9uaU1ENlRRRVMxN3F0X0tzaEhoWlZpMG56dGJxZjRwZ2dzdjJpbW9vcHlFTkdHYmhGRTFxWWVqMVBxZWhQbURRckJpSUdBbkpnam1qcUc4WHZPaXrSAXRBVV95cUxPRFJWblBPb0EzMlRUQ1lxNXBrOGw0VFkyMTM5ck96OWp3Y0Foa2NRYjhOTkdxN3lsMzNiY3FXNE1oNktQOEt5cXl2UmJJNlREdFpjZGdhb3p0cUlLWFJkdF9GZTl0dGk2YjVIdnBxUG12T2pUWQ?oc=5",
       "source": "IT조선",
@@ -3577,46 +3254,6 @@
       "summary": "윤호영 카뱅 대표, 2년 연속 CES行… 금융권, AI 신사업 발굴 IT조선",
       "keywords": [
         "신사업"
-      ]
-    },
-    {
-      "title": "광진실업, 운영자금용 전환사채 발행 정정…현금 유입은 내년 1월 납입에 달려 - 데일리연합",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBucFlaYWFaRTgxTjhjYzhoODVxaFdqbEZKOVllSlV5UXBOZlNTd005UzYzVjVmcnNOVERJeEJSUERPS09nWGxEMGE3a1h5RTZfOEp1ZFBOM0xTRko2bUQ5SA?oc=5",
-      "source": "데일리연합",
-      "published": "2026-12-22T14:50:02+09:00",
-      "summary": "광진실업, 운영자금용 전환사채 발행 정정…현금 유입은 내년 1월 납입에 달려 데일리연합",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "엑시온그룹, 자기 전환사채 매도 결정 정정…현금 확보와 주주 희석의 갈림길 - 데일리연합",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCVkctZG1HUmtmek1hX292Si1Ec0pGQ25kX0NqOTlZaEptVmRNVVItdURWTGhYbU5BcThpaVFLdy1naG45czdmblRNRUUtWWxCWHh6V2JBUVozeFk?oc=5",
-      "source": "데일리연합",
-      "published": "2026-12-22T14:40:03+09:00",
-      "summary": "엑시온그룹, 자기 전환사채 매도 결정 정정…현금 확보와 주주 희석의 갈림길 데일리연합",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "아이텍 유상증자 결정 정정…새로 찍는 주식에 전환사채 희석 부담까지 겹치나 - 데일리연합",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBid25wVjRia21EWE5QdkxZWTVrbTE3cDIzTHJlREdPMmlOZFE0alJGcUVSYVlPcUUzTzVxQkc4ajc0R3ZRTVFZNGxVNlZPdXo5LTE1a1g0S3hnUUVGWWhUeQ?oc=5",
-      "source": "데일리연합",
-      "published": "2026-12-22T14:30:04+09:00",
-      "summary": "아이텍 유상증자 결정 정정…새로 찍는 주식에 전환사채 희석 부담까지 겹치나 데일리연합",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "멈춰 선 GA 인수합병 시장…물밑에선 내년 노린 사전 정지(整地) 작업 본격화 - 보험저널",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLSkktZFRXZEwyTXRVaTVhUjBJenpiYVFRX3o3M29tZG5lWEh2c2FSaDJic3hwcTd0bGpzMVo5VkhveWZvNUlqMTMwN2RpcEJQUG9MRm9ZaGE4d09hRXNHdjNsR2JiQUZqUnFIcFdnQQ?oc=5",
-      "source": "보험저널",
-      "published": "2026-12-22T14:28:46+09:00",
-      "summary": "멈춰 선 GA 인수합병 시장…물밑에선 내년 노린 사전 정지(整地) 작업 본격화 보험저널",
-      "keywords": [
-        "인수합병"
       ]
     },
     {
@@ -3640,16 +3277,6 @@
       ]
     },
     {
-      "title": "PS일렉트로닉스, 영구전환사채 등 663억원 조달 추진 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45VXlTUXBXamd2NE9lWExzR3ZBcDU1NGF4a3pwa2xKcVlhVG42RUVGaEs2dkwxb2N4WlpsSng4bWJ5Y0loTmpBX2RaN1ViYjk4R2Zaa2RENGxtSF9y?oc=5",
-      "source": "뉴스핌",
-      "published": "2026-12-22T13:50:00+09:00",
-      "summary": "PS일렉트로닉스, 영구전환사채 등 663억원 조달 추진 뉴스핌",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
       "title": "IPO 한파 뚫었다…SV인베, '엔키화이트햇' 투자로 20배 엑시트 예고 - 연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SN1Z4WkpYLVVyejI3a0d5MWlWMTZSSjZyeGhYSnM2WWVfeDdZM09hQUtneVRIUk1rYmctdjJyNnphQklPRHNlZHFUYm5FMUdyN2tyTXNfYjlwZGN4TWIzNl92TFpILU45UFB5WXBXZEc?oc=5",
       "source": "연합인포맥스",
@@ -3657,16 +3284,6 @@
       "summary": "IPO 한파 뚫었다…SV인베, '엔키화이트햇' 투자로 20배 엑시트 예고 연합인포맥스",
       "keywords": [
         "IPO"
-      ]
-    },
-    {
-      "title": "경남은행 노조, 이사회에 2차 서한…“합병안 부결해야” - 경남신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5faDFpdHdBOTZtdjBsb3pvc0ZMcm1XbXJsSFVWbHRvdWI5N2pQWjAyLXRKTmtLWjc1eW5FNWZRM2E4LUhxb1dESmVVenhFSnQ4Q3RMbk1fZHAwSmdNMmNucy1JTkI0cGxBYWJj?oc=5",
-      "source": "경남신문",
-      "published": "2026-12-22T13:09:40+09:00",
-      "summary": "경남은행 노조, 이사회에 2차 서한…“합병안 부결해야” 경남신문",
-      "keywords": [
-        "합병"
       ]
     },
     {
@@ -3685,16 +3302,6 @@
       "source": "뉴스1",
       "published": "2026-12-22T12:23:53+09:00",
       "summary": "불법사이트 검거 실적 발표 하는 원민경 장관 뉴스1",
-      "keywords": [
-        "실적발표"
-      ]
-    },
-    {
-      "title": "불법사이트 통합대응 추진 실적 발표하는 원민경 장관 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oSWJPdUxnVGFBdGZaS3FPN0pJYmlQS0NXYVBGZVJOY2pyTUx6bWNXT1NWV2c3d1JLelBwU3hRSllqRGxxcUU4Vjk0WDZYeDRVT2ZyeEZ5YVpDeFNCMjNCMQ?oc=5",
-      "source": "뉴시스",
-      "published": "2026-12-22T12:10:56+09:00",
-      "summary": "불법사이트 통합대응 추진 실적 발표하는 원민경 장관 뉴시스",
       "keywords": [
         "실적발표"
       ]
@@ -3720,46 +3327,6 @@
       ]
     },
     {
-      "title": "비트맥스 460억 증자···새 주인 최대출자자와 연결된 채권에 상환금 40억 - 한국M&A경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84ZGZpM0F2bm1hdFZPUzUzZFN2T2tiWjhzNG9TQl9pdDRReU9ucGxmbmhVMkVWcHl5UHJrdllfODh3X2ZnNk95RGdweE1UMHdwdGtqUzJEVndVMXIyNzFZcnN3aEhUV3g1Q1E?oc=5",
-      "source": "한국M&A경제신문",
-      "published": "2026-12-22T11:00:00+09:00",
-      "summary": "비트맥스 460억 증자···새 주인 최대출자자와 연결된 채권에 상환금 40억 한국M&A경제신문",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "동물용 벡터백신 개발기업 바이오드, 34억 투자 유치···해외 진출 속도 - 바이오타임즈",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tMl90V21rX2RyM01KcHJVcnBRSnpzck45M0pyRFoxNW5DU0hqcWphQVpxbzR3OWJ2dS1nLTFtREtmdzZIYzV1cTRhN1N1bVpVNGQ3T1BjaXdXeFBWZ181ODFRZ25UWWFsZ0dweQ?oc=5",
-      "source": "바이오타임즈",
-      "published": "2026-12-22T10:55:09+09:00",
-      "summary": "동물용 벡터백신 개발기업 바이오드, 34억 투자 유치···해외 진출 속도 바이오타임즈",
-      "keywords": [
-        "투자유치"
-      ]
-    },
-    {
-      "title": "스킨케어 브랜드 운영 ‘제로슬래쉬’, 씨엔티테크서 투자유치 - 와우테일",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vMXU0cEIyRGdhWUhReTNFb28xSGdvN0Y1T2o5SjhIbkpMZXJWWUxYYlZhUXpkNFdwbThFN3FNc29JU0kxQzY2MlpvdXhsVUU?oc=5",
-      "source": "와우테일",
-      "published": "2026-12-22T10:52:51+09:00",
-      "summary": "스킨케어 브랜드 운영 ‘제로슬래쉬’, 씨엔티테크서 투자유치 와우테일",
-      "keywords": [
-        "투자유치"
-      ]
-    },
-    {
-      "title": "미국 셰일업계 인수합병 규모 1천억 달러 돌파 전망, AI 전력 수요와 LNG 수출 확대 영향 - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPZVBLblFWZ0xqN3hObUlsWEEwd0ptWHE4allGVGNSM2I3Z3BFX2swNjRUamFtMWhSRk9YNC1NWDQtbjRlRkFqODNLTkpneG1PQmdBWVhzdkRwcFNESnRCUm5HdFFaTDZsTTFZWEgteGpSSG8?oc=5",
-      "source": "비즈니스포스트",
-      "published": "2026-12-22T10:50:16+09:00",
-      "summary": "미국 셰일업계 인수합병 규모 1천억 달러 돌파 전망, AI 전력 수요와 LNG 수출 확대 영향 비즈니스포스트",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
       "title": "李대통령 지적 '적대적 M&A 걸림돌'…정부, 전수 점검·베어허그 도입 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UbDBGX3VQUGhld05ZRy1RVFFweGFUZlBRX3hwUHZRLUVsdm9IeHB0VTI4ZjZpcHNwN3E3R1U0bGtybWx5dUszTUtYWHlFWjNsS3dqUUpnNnJEUXh0dGR3U043VVNhQlpf0gFuQVVfeXFMTzVKQkNpcS1kNUpwWGt5M1NNbkRLMmVRelV2Y3hWSTJrNWNmREN6MEIyTndJNUZMUmVkOFdvUUR2YXpuSnZrVmdISXVUUlNjcTNJLVpYMTBLV3FYOWVtYi0wRkcxblJTVHJkaDlMaGc?oc=5",
       "source": "머니투데이",
@@ -3780,13 +3347,13 @@
       ]
     },
     {
-      "title": "코미코, 1500억원 사모 전환사채 발행 결정 - numbers.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsdlg2VWFkcDlWWlJoUFpXS3NuVDl0MkpvMkZKQzJkZkN6c2pMVnhlbnlmd1p3VmZyeW04YmNCLXBRWWxTNU44bU54ZmtuNjQ2WEFncjlTMnMwNnVMMHZhN1RJcUc0X0IwNTNz?oc=5",
-      "source": "numbers.co.kr",
-      "published": "2026-12-22T10:24:50+09:00",
-      "summary": "코미코, 1500억원 사모 전환사채 발행 결정 numbers.co.kr",
+      "title": "DAT 비트맥스, 비트코인 전량 매각 발표하자 상한가 - 디지털애셋",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTDloYngtWmFnR0tKNFFad2R2ZDJSTFR2UWdkSDFubU9WZU5DTW9hWU1BRi1Qc005OTlXZG5Cem1pZ0l6TWFoUExweHk0MUJvZnduSkUyOHUwd2piWVNwdHlTZS1aYWlRamZmSUlyVHhnUQ?oc=5",
+      "source": "디지털애셋",
+      "published": "2026-12-22T10:31:33+09:00",
+      "summary": "DAT 비트맥스, 비트코인 전량 매각 발표하자 상한가 디지털애셋",
       "keywords": [
-        "전환사채"
+        "매각"
       ]
     },
     {
@@ -3796,26 +3363,6 @@
       "published": "2026-12-22T10:17:22+09:00",
       "summary": "\"정부 믿고 수천억 투자했는데\"…호남 반도체에 발목 잡힌 '전선 업계' 딜사이트",
       "keywords": []
-    },
-    {
-      "title": "키움증권 \"더블유게임즈, 자회사 보유 현금으로 대규모 인수합병 여건 마련\" - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VczNjNkxiMDhlLUxmcjZubmxKVTRaNlNSUUx6bmw3Qk90ZVFtTW5yanNlR1JwT01EdVRMVEkycl8xa05zeGZqaUlSVVVPb1FqbVV1ZFhYSXVraGNfXzh2cXpoSW1FWEk2Q3hPQ2hqRU9EOU0?oc=5",
-      "source": "비즈니스포스트",
-      "published": "2026-12-22T09:48:27+09:00",
-      "summary": "키움증권 \"더블유게임즈, 자회사 보유 현금으로 대규모 인수합병 여건 마련\" 비즈니스포스트",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
-      "title": "[속보] 앱튼, 비트맥스㈜ 대상 제3자배정 유상증자 결정…약 117억 원 조달·최대주주 변경 - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGYnZ4Q3o3cmZDNGxqUEY3RWx4cDhoajhkZmhVbHNIYV9udEdxd3BFUG1xZk9EQkx5U3pCZEFfR3ZTRlZiRExTODd6RURDOW1JNmlUQmRLVkREcVlEa3Q5T0NrSWMySWRvTmRCZFRfZWlkd0k?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "2026-12-22T09:38:00+09:00",
-      "summary": "[속보] 앱튼, 비트맥스㈜ 대상 제3자배정 유상증자 결정…약 117억 원 조달·최대주주 변경 Investing.com 한국어",
-      "keywords": [
-        "유상증자"
-      ]
     },
     {
       "title": "[증권가 크립토대전] 코인거래소 품는 증권가…핵심 신사업 부상 - 연합인포맥스",
@@ -3838,16 +3385,6 @@
       ]
     },
     {
-      "title": "은행은 커지는데 지역금융은 강해질까···BNK금융 합병이 던진 질문 - 시사저널e",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UVF9jTVRLaFMyRU1VOWh5TFI5RGR4b29GcThYT04yRHMxTFlGdWNpNTlyQ21LTlR5emo2UTNhWnlINXp4Wl85a3NEVDYtUXZ3RW83LTd4MlYwckdQQWd6Z2EtVG1WNHNOTS1Id1JuNXlud9IBdkFVX3lxTE1ySy1BemxXOEVVVGJodFZGNS1fZFdiZ3phall0VHg1cUd2RnVGZmQwWEtGVGx6bWVLVXlmUS14Uy1yMXJ4QmxWUW1KY1ZhSS1yZkZEczlaVV81MXhZdWE0RnpQcXg0WTlhTk03MlE4bS1rcnd3dUE?oc=5",
-      "source": "시사저널e",
-      "published": "2026-12-22T08:53:14+09:00",
-      "summary": "은행은 커지는데 지역금융은 강해질까···BNK금융 합병이 던진 질문 시사저널e",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
       "title": "애브비, 中 업체와 비만약 계약…M&A 재료 소멸 바이킹 테라퓨틱스 27% 급락 - 연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CLWctdHUzeDMtUm9oODROVm04N0Z3R0h3S2dmenVqVnJZRDJDalR0MVd6RXpGai11RVc3VnZGa2RRX3BfamduUDFrMnQtZWJVbkJIUnJsZzdwQzBEZGotS3V0WUpDVFlUaVp1bXlnSW3SAXRBVV95cUxQMHY0M2c3djNISVhGaW5sU2VncU40ZU4yWkxfSGpBYzREbnZlQjVyME4wYnNKSkVncmdUc3NDd0FPSXNYYm9OTEkyS0FYWk1fX21WbEhaZjhza1dEWWgwZmZPdTJIZjJfZHRFajA4aUpZbWZWbw?oc=5",
       "source": "연합인포맥스",
@@ -3855,16 +3392,6 @@
       "summary": "애브비, 中 업체와 비만약 계약…M&A 재료 소멸 바이킹 테라퓨틱스 27% 급락 연합인포맥스",
       "keywords": [
         "M&A"
-      ]
-    },
-    {
-      "title": "온톨로지 AI ‘인포시즈’, IPO 착수…주관사 미래에셋증권 선정 - 와우테일",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ON2JhT21mc09uekdISVpTN1NUNm5lQ1dQOUdOUWduZjVVaWNpN3ZzREhGVDllZ1o2U0sxazltUHRRZkFzVkRUa2FLU0UxVmc?oc=5",
-      "source": "와우테일",
-      "published": "2026-12-22T07:57:16+09:00",
-      "summary": "온톨로지 AI ‘인포시즈’, IPO 착수…주관사 미래에셋증권 선정 와우테일",
-      "keywords": [
-        "IPO"
       ]
     },
     {
@@ -3878,24 +3405,6 @@
       ]
     },
     {
-      "title": "[이차전지 기업 생존 점검] 상폐·회생·파산 잇따라…흔들리는 K-배터리 생태계 - 딜사이트",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIWUk2WFNYLU9wWkhCQUE5dk5FNGp6cXdGcWZPZThBTkU2UWZGTEpmUkZfUElfaWZyZWQ3eUh6VGI3cG9CV1hXQlVMeGRqMEU?oc=5",
-      "source": "딜사이트",
-      "published": "2026-12-22T07:28:34+09:00",
-      "summary": "[이차전지 기업 생존 점검] 상폐·회생·파산 잇따라…흔들리는 K-배터리 생태계 딜사이트",
-      "keywords": []
-    },
-    {
-      "title": "저PBR주 리스트 펼쳐 든 PEF…다음 공개매수 대상은 - 인베스트조선",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVm1LZ1dMU0RjMjRwZzVNRGI4UFpzanMxYzRINHlNTGVPbl9DcUxsRl9kdUZqY21sQWQtN3NWYkRkOHVVZ3JJR2RyRzQ4bE1OMHdzbVZUcll1T1ROQUMwVWJNenpTZkMzaWJsbER1RW1TUEwwVElGMXcyTmR4RFQxelJXSQ?oc=5",
-      "source": "인베스트조선",
-      "published": "2026-12-22T07:01:50+09:00",
-      "summary": "저PBR주 리스트 펼쳐 든 PEF…다음 공개매수 대상은 인베스트조선",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
       "title": "현대차 원가절감 여파…車부품사 투자·매각 꼬일대로 꼬였다 - 인베스트조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVBBd25oUnpKaVZxeXE4cDFJUUkyY1BVd1VpcENaTjREMzR1S0thbm5RSnhpcl82UnFjcW5LQ3oySzJBSDl2NzdaeTBRZUNUWi1JRzZBRncybXRHRjRzZWYxb0MzWmllLTJvajk1eTJCdy0zaExuTjU2MlRiTUtUV3NaOA?oc=5",
       "source": "인베스트조선",
@@ -3904,6 +3413,14 @@
       "keywords": [
         "매각"
       ]
+    },
+    {
+      "title": "저PBR주 리스트 펼쳐 든 PEF…다음 공개매수 대상은 - 인베스트조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVm1LZ1dMU0RjMjRwZzVNRGI4UFpzanMxYzRINHlNTGVPbl9DcUxsRl9kdUZqY21sQWQtN3NWYkRkOHVVZ3JJR2RyRzQ4bE1OMHdzbVZUcll1T1ROQUMwVWJNenpTZkMzaWJsbER1RW1TUEwwVElGMXcyTmR4RFQxelJXSQ?oc=5",
+      "source": "인베스트조선",
+      "published": "2026-12-22T07:01:50+09:00",
+      "summary": "저PBR주 리스트 펼쳐 든 PEF…다음 공개매수 대상은 인베스트조선",
+      "keywords": []
     },
     {
       "title": "마이크론 '어닝서프라이즈'…SOL 마이 - 이투데이",
@@ -3936,16 +3453,6 @@
       ]
     },
     {
-      "title": "제테마, 새 전환사채 발행 결정 뒤 기존 사채 취득…현금 부담과 희석은 별개 - 데일리연합",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sWTdPU0R3LWNWclpwcGJYdzAzSUUwVXdVWkVRZU9nUlF5cnF5VWF2Vjg4QXJxb0pqcXVUd1J5SFlxRi1DTDVpLWN5N0tOVVJldVRfMTN4aVFYZ1Bpd0dUYQ?oc=5",
-      "source": "데일리연합",
-      "published": "2026-12-21T19:10:03+09:00",
-      "summary": "제테마, 새 전환사채 발행 결정 뒤 기존 사채 취득…현금 부담과 희석은 별개 데일리연합",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
       "title": "코어라인소프트, 13억 규모 제3자 배정 유상증자 - 데일리메디",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBdzdob21HUExqczJqTHk2cDV2ZTRaamxZaHlUZ1Q2UjJXR0oxUmUzeUFfS29FMHl5YmFmRHp3R29wbU1PQmFvd2Z6eFdaZW96ZUhUakROeXdlR3pEa0JBSmNPYlZodFpx?oc=5",
       "source": "데일리메디",
@@ -3963,16 +3470,6 @@
       "summary": "코어라인소프트, 13억원 규모 유상증자…경영진·임직원 참여 전자신문",
       "keywords": [
         "유상증자"
-      ]
-    },
-    {
-      "title": "두나무 몸값 70% 급락…네이버 합병 새 변수 되나 - MTN 머니투데이방송",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FQzFsSDFJNmhBSlcxeXFWMEltTTJPQjUtWElnU1NxVW5BTlFoalJjenhrWllvRldoYm4xdXNvTFh6bzdfNUd5WEd1SEJlckJGMTViRHBlMi1xdlRkMDcw?oc=5",
-      "source": "MTN 머니투데이방송",
-      "published": "2026-12-21T17:36:44+09:00",
-      "summary": "두나무 몸값 70% 급락…네이버 합병 새 변수 되나 MTN 머니투데이방송",
-      "keywords": [
-        "합병"
       ]
     },
     {
@@ -4001,19 +3498,7 @@
       "source": "딜사이트",
       "published": "2026-12-21T15:38:56+09:00",
       "summary": "[M&A 캘린더] [12월 21~25일] 중앙일보, 23일 5200억원 투자금 납입 예정 딜사이트",
-      "keywords": [
-        "M&A"
-      ]
-    },
-    {
-      "title": "메디인테크, AI 내시경으로 438억 시리즈C 투자 유치 - AI타임스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QR3BUZmtLME1iOUJwZkFLZGMwR21SQkFaTEpYc0dMdklYOHlnLXgzM01nZ21aMS05anNkRUZYUHk0LVZzU19pY3ExTldLMTBiZUxnRWFubFNjMm5kWF85WDVZWWdiakFTcVE?oc=5",
-      "source": "AI타임스",
-      "published": "2026-12-21T15:22:26+09:00",
-      "summary": "메디인테크, AI 내시경으로 438억 시리즈C 투자 유치 AI타임스",
-      "keywords": [
-        "투자유치"
-      ]
+      "keywords": []
     },
     {
       "title": "UNIST 학생창업기업 첫 상장…AI자율제조기업 인터엑스 코스닥 입성 - DongA Science",
@@ -4023,16 +3508,6 @@
       "summary": "UNIST 학생창업기업 첫 상장…AI자율제조기업 인터엑스 코스닥 입성 DongA Science",
       "keywords": [
         "상장"
-      ]
-    },
-    {
-      "title": "코오롱그룹, 이규호 회장 취임…첨단소재·미래 신사업 육성 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vcnpRUVN3YnZLRmNzQzVxNFJBTmdNUU5ULUFhRlEyWm1jRDhmR2hCZ2dJcVlZMjJKN1ltc2VGaHJiUjBQbVo2NTZEUGE4STgwQlZIaHBnamRMZmFSNld2SHNEVWE?oc=5",
-      "source": "매일일보",
-      "published": "2026-12-21T14:18:41+09:00",
-      "summary": "코오롱그룹, 이규호 회장 취임…첨단소재·미래 신사업 육성 매일일보",
-      "keywords": [
-        "신사업"
       ]
     },
     {
@@ -4064,36 +3539,6 @@
       ]
     },
     {
-      "title": "[2026년 결산]합병·분사로 새 틀 짜기 나선 제약사들 - 의학신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KUXBrTmt1SHpTOG40anE4NkJQVFgxV0RjZ0VyRGVoeVNCT2xPUEt5ZFZmbkFxUjI1MlNPamNHbHFmUmIyTmswaXM1NFdkZ1pyS2gyTnFPOFlERktiTU9YNVg5ZTRGSXJTWFE?oc=5",
-      "source": "의학신문",
-      "published": "2026-12-21T12:00:00+09:00",
-      "summary": "[2026년 결산]합병·분사로 새 틀 짜기 나선 제약사들 의학신문",
-      "keywords": [
-        "합병"
-      ]
-    },
-    {
-      "title": "인 오로빈도 미 보조제 기업 지분 인수 - 의학신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00ZkFBUWhrWkZEbnhTRWZGUnhIaFhqZ1ZWZy1pRW80XzBnUmw3Y1pXeE01NVAxdWdBLVdyMng3ODhlcG1HTEtIQWkycncwYTkwZThsQWJtT1lFQjdMbWZNT3hMd3J4VFVIWmc?oc=5",
-      "source": "의학신문",
-      "published": "2026-12-21T11:02:52+09:00",
-      "summary": "인 오로빈도 미 보조제 기업 지분 인수 의학신문",
-      "keywords": [
-        "지분인수"
-      ]
-    },
-    {
-      "title": "두산그룹, 주력 사업 회복 속 신사업 체질 개선…성장 과제 조준 - 연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TN3VtRVJQVjhReUoxQnF2bGdTamMtVm9rWVlKQUFtY0h3aEtuVHlOYVZXLUJydm1JVU1Zc0JsQnJrQWVnY2dBZHJZbmNYNm5ycC1vZEI1djVibXJsTUdBMXBBR1hTTHhHVGhqel9OZTY?oc=5",
-      "source": "연합인포맥스",
-      "published": "2026-12-21T09:44:54+09:00",
-      "summary": "두산그룹, 주력 사업 회복 속 신사업 체질 개선…성장 과제 조준 연합인포맥스",
-      "keywords": [
-        "신사업"
-      ]
-    },
-    {
       "title": "외식 프랜차이즈, 달라진 경쟁의 법칙과 M&A의 기준 - kpmg.com",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85Q3dwMXJxSUZ3Wl9EeUEwd3lZRlhnMTJyak1mM0t0cUdsNmN0ZnFITmxGNWNUb3BEUTEzYlUyWGYtdnktMHI4OFdnYzR6dGRaYkpxWDZpa0hsSktEel82cUlmX1lvLU9jTy0zN3hpcEZFZw?oc=5",
       "source": "kpmg.com",
@@ -4101,16 +3546,6 @@
       "summary": "외식 프랜차이즈, 달라진 경쟁의 법칙과 M&A의 기준 kpmg.com",
       "keywords": [
         "M&A"
-      ]
-    },
-    {
-      "title": "CJ제일제당, AI 활용해 스타트업 발굴·투자…식품 신사업 찾는다 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa0ZIS1g0VUJfaWpCdXcyOFlqb1V4Y0RUNTd6LWtKUElVcXd3S3RqZjhRN2g1XzRwdHVDSnRMMVJaSVNNczhNdEV5TDZfNFZmdXNOMFR4ZDdqS1JmR0M3U0dLaUNDSzlyTW1ibXQwRHZrQWpZblBxb3dnV3gwTEZrZ0k5RVJhUdIBmgFBVV95cUxPMHlkVGhDWm9lVkdQcFdFWE5VNkNKcGdSTldHRGg2ekZUMER4X1ZNdWJtYzNSVDUyR21aZDhZVm5mRGR4bVRHZVluT1o3aWdyUm5xOS1oVWppSGxVUzZ2aXV4TFRLWERPRll1X3QyR1N3YkJXMUc3cjNiRmNYWkJwU2ZhaDVYZ2M0MUNYUmpObk9MWlNIdFR2aTRB?oc=5",
-      "source": "Chosunbiz",
-      "published": "2026-12-21T09:10:00+09:00",
-      "summary": "CJ제일제당, AI 활용해 스타트업 발굴·투자…식품 신사업 찾는다 Chosunbiz",
-      "keywords": [
-        "신사업"
       ]
     },
     {
@@ -4140,16 +3575,6 @@
       ]
     },
     {
-      "title": "IBM, 어닝서프라이즈에도 주가 하락…\"주가 이미 너무 올랐다\" [종목+] - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Leml0WlZ6WE1KWENIT0FteGlGOEc4Um90MDczUjRrMWNLaERFQzNwWlgtTXFYQlFudU13RkxkWXBYTnEyYUlsSmFZcFVLNDBPQmlQSlI4M3JwVmtZZTYzQjVaVEFTZmUxMng4WjV3?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-19T23:11:36+09:00",
-      "summary": "IBM, 어닝서프라이즈에도 주가 하락…\"주가 이미 너무 올랐다\" [종목+] TradingView",
-      "keywords": [
-        "어닝서프라이즈"
-      ]
-    },
-    {
       "title": "하나 사면 하나 더 주는 유·무상증자 봇물…주가는?-증권플러스 - 증권플러스",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JVmx0U2JGRjdpZTBQcjV1ZUhtdl85ZWRRVG5FajhGcFBZN2pLcHk0VFFpV1hfaWpOOGZEcGZoVkRxYkh5WTZuTHRCNEhud2pxOGpOSkY1bw?oc=5",
       "source": "증권플러스",
@@ -4157,6 +3582,16 @@
       "summary": "하나 사면 하나 더 주는 유·무상증자 봇물…주가는?-증권플러스 증권플러스",
       "keywords": [
         "무상증자"
+      ]
+    },
+    {
+      "title": "토스, 자회사 토스플레이스 유상증자에 600억원 출자 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42S0x5bjNKekdvZ29xZjd2RFpERTZ6bjhSME1MN2hsRzdfWGYyZEtiQnRUWGRzRy1OdHdkbWM3cUpFZDJkckZVWTJSemgyNFhMbWRFT1NmS2d1WlpZc04yaHktSVNfTWRBV2NURXhSR3RmZw?oc=5",
+      "source": "KB Think",
+      "published": "2026-12-18T18:11:54+09:00",
+      "summary": "토스, 자회사 토스플레이스 유상증자에 600억원 출자 KB Think",
+      "keywords": [
+        "유상증자"
       ]
     },
     {
@@ -4180,12 +3615,14 @@
       ]
     },
     {
-      "title": "[thebell note] 부실 보험사 매각의 역설 - 더벨",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nYzJGdzk1VlRVcE5TLVQxQ0YxQlRvOU1LcmlNMlZJaGxJUUhaeFc1Rlhwa3J2a01QNUYzMkN4Rm5QQU10Y1FQUkZiTTJlOGFiYWFneW5GV1d0dGQ5MnF0VG5iYTlrRkV6WnJNM19nRklMR1dTLUpYclIzVEJZQQ?oc=5",
-      "source": "더벨",
+      "title": "마이크론 실적 발표 후 주가 하락…독일 반도체주도 동반 약세 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yS1p0RDV5VHJZd283cmJkZVJKYS1YYTB5bFpoZWhjZWI3WndieTFuek1rdHFiMlI0WmRwWFVibG1iYTFzUV90cl9xMVFBZDFSM0xod1NCb3hhbkZRaVRWQndHdXpCS0tjUHVWanhwMUs4eFhOa3lN?oc=5",
+      "source": "TradingView",
       "published": "2026-12-18T17:00:00+09:00",
-      "summary": "[thebell note] 부실 보험사 매각의 역설 더벨",
-      "keywords": []
+      "summary": "마이크론 실적 발표 후 주가 하락…독일 반도체주도 동반 약세 TradingView",
+      "keywords": [
+        "실적발표"
+      ]
     },
     {
       "title": "25곳 중 23곳 '적자'…IPO 의무 인수분 손실에 몸 사리는 증권사들 - 인베스트조선",
@@ -4209,6 +3646,16 @@
       "source": "딜사이트",
       "published": "2026-12-18T14:13:24+09:00",
       "summary": "대동, 563억 유상증자 철회하고 회생 신청 딜사이트",
+      "keywords": [
+        "유상증자"
+      ]
+    },
+    {
+      "title": "대동, 서울회생법원에 회생절차·ARS 신청…유상증자도 철회 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1obWtpNHA0OHJFemZqeUxWOWl4cjlvQ0djeExoek9CeElzNnlUODM5TmsxSmRnQWJOSGVQa2x6N241dFJobmtTbXpkS2U5UQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-18T14:12:25+09:00",
+      "summary": "대동, 서울회생법원에 회생절차·ARS 신청…유상증자도 철회 전자신문",
       "keywords": [
         "유상증자"
       ]
@@ -4290,16 +3737,6 @@
       "keywords": []
     },
     {
-      "title": "CJ, 인공지능전환·인수합병 확대…이재현 \"운명의 3년 시작\"(종합) - 연합뉴스 한민족센터",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHMENlcDV3SlhIbFYySlpuWFlDNDd3eXNEX0pLU1M1RVVpMVVjQ1FuemNRdWVHQ2RKREc0eTdIV3NCQWhSV3ByTklKRGJaVmdHN01nRDhtd3VYck9Cd3pVVkVGS2w2MWNvd2h4Q2tDQnRTMjdl?oc=5",
-      "source": "연합뉴스 한민족센터",
-      "published": "2026-12-17T15:47:10+09:00",
-      "summary": "CJ, 인공지능전환·인수합병 확대…이재현 \"운명의 3년 시작\"(종합) 연합뉴스 한민족센터",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
       "title": "[thebell desk] 자본시장 대전환위에 바라는 것 - thebell Free",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aZzlhVlEwd0VmYXJ0TDA5UG5pNmdueWFhcERmN0ZLVWF1b3Jydm4yRExLODNTWEp4dG9Gc0wzbmZnUlFYcDNpRGJ0eFVkazRXWExqX0RUQ1RlZnVGYmhPaGhTaDc0NHZiUklrc3FNZnA0dl9LQ2RNR0tjVQ?oc=5",
       "source": "thebell Free",
@@ -4322,16 +3759,6 @@
       "published": "2026-12-17T07:54:00+09:00",
       "summary": "[thebell note] 에프에스티의 두 형제 thebell Free",
       "keywords": []
-    },
-    {
-      "title": "[에어프레미아 M&A] 매매 흔드는 25살 오너 2세…회장 공백에 의사결정 변수 - 딜사이트",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ObXI3ZGNWR2lMMzhydGxkdWlSdnFOU0hBamhuNW1KR0Vxdm5BM19BZm1qeDkyU3VuYjBEbUVWbll0dF94VlJaUHlZbUNITVU?oc=5",
-      "source": "딜사이트",
-      "published": "2026-12-17T06:54:23+09:00",
-      "summary": "[에어프레미아 M&A] 매매 흔드는 25살 오너 2세…회장 공백에 의사결정 변수 딜사이트",
-      "keywords": [
-        "인수합병"
-      ]
     },
     {
       "title": "한국피아이엠 주가 20% 급등 이유는? 200% 무상증자…신주 받으려면 - 톱스타뉴스",
@@ -4402,11 +3829,31 @@
       ]
     },
     {
+      "title": "2025 딜로이트 IPO 가이드북 - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNW1jQjdRNndoUmE0czhoVmNZN2ZXdzlmVy1ZZndJWlFaTmZzbGZHdVV3cXlLd1JiZGNtQWRiV05rRVFULUYwOXVaUGxBMnFnalFCcTdZd2RIRmNYXzZxRUVWLTRSQ2k1UzQwZTdzX19uRnBNczNkN1NVSmVlUlY2ZGtCYzFTc3lBNk8zLXFTYw?oc=5",
+      "source": "Deloitte",
+      "published": "2026-12-15T19:25:56+09:00",
+      "summary": "2025 딜로이트 IPO 가이드북 Deloitte",
+      "keywords": [
+        "IPO"
+      ]
+    },
+    {
       "title": "산업은행, KDB생명 1조원 유상증자 추진…매각 여건 조성 - 인베스트조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0hnWU9KU3RJXzhqM1FQMDJ2dG12VGJPd25tczVGTDV5NXM3MDV0V1VPVGR4T1RRdG5GTGNNTlhEM0xlZF9PV1dadENpSmhSb0RscW9KeWFxazVrY1RKbjVCT0R3bDAtU1pnb0VGZ1B0OVdObnpFaVdqcHhZdm8xZzlJZw?oc=5",
       "source": "인베스트조선",
       "published": "2026-12-15T17:52:00+09:00",
       "summary": "산업은행, KDB생명 1조원 유상증자 추진…매각 여건 조성 인베스트조선",
+      "keywords": [
+        "유상증자"
+      ]
+    },
+    {
+      "title": "산은, '매각지연' KDB생명 1조원 유상증자 추진 - 딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zWWRKX1E0ckVrUUF1VGxQbW8zOGxsTk9YZWZLZTVxdVp5Z2ZpNG9zeVBxV212Ujd6NFd3WDlpVkh1RkpVbVB6bXpUTEtnRVk?oc=5",
+      "source": "딜사이트",
+      "published": "2026-12-15T17:23:14+09:00",
+      "summary": "산은, '매각지연' KDB생명 1조원 유상증자 추진 딜사이트",
       "keywords": [
         "유상증자"
       ]
@@ -4428,38 +3875,17 @@
       "published": "2026-12-15T17:00:00+09:00",
       "summary": "2026년 M&A 자문 삼일 1위·JP모건 2위…대기업 빅딜에 치열했던 순위 경쟁 인베스트조선",
       "keywords": [
-        "인수합병",
         "M&A"
       ]
     },
     {
-      "title": "서랍 속에 10억 전환사채까지 숨겨…국세청, 고액체납 914명 재산추적 - 연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QTG9DMnhQUXlTWnhRZGVkejdYVWtwUUpVZFA5czZTRXpBRWJMS25kSjdLd1otMHJEaWJ5WkVpaDl3dDFjUm9yNF9sYmd6bG9zSVNGaVJQUm95OXFNZlBmd0FsTVYzZGFYR08ycFJBZWU?oc=5",
+      "title": "산업은행, KDB생명 1조 유상증자 추진…연내 자본확충 - 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NVFRSbXU1R3ktaHRIUDN3aTdPUjNUczRXZVo0dVhqX3dGOUN1SmZ3ZV9NNWFVWVlpbU9tU200V3V3VjJFNnlqYnE2d2NGRUdpc1RsVE5tTzZ3M1p0S2VfZ3JPVXRaUVdBc0hYTFJPeEzSAXRBVV95cUxNalJqa19OSlFiWXZyeFliU2YzQ05qYzM5Z3RWYkMxRlB1Njd6eUN4M3FrNEtleFQ5UE5XbkVtNGkwNVlJcHNvd21iLUVBTkR3SUZFbzhjZnY2WUJBeEY4OU10NmM0cldMS3VxV1dvTVBUVlVWUg?oc=5",
       "source": "연합인포맥스",
       "published": "2026-12-15T17:00:00+09:00",
-      "summary": "서랍 속에 10억 전환사채까지 숨겨…국세청, 고액체납 914명 재산추적 연합인포맥스",
+      "summary": "산업은행, KDB생명 1조 유상증자 추진…연내 자본확충 연합인포맥스",
       "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "에이엘티, 7회차 전환사채 전액 상환 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xamc4WkJZOUM0X0FMYzRZTlZHeV9JTkdVOXZYRWNfd2xtdGViMjFzMVBXalhwYWlXbkhZS0hlMHlyRFBCRGp1WGpXUzZYYk16ZDR6WHhteG80TXJ2?oc=5",
-      "source": "뉴스핌",
-      "published": "2026-12-15T17:00:00+09:00",
-      "summary": "에이엘티, 7회차 전환사채 전액 상환 뉴스핌",
-      "keywords": [
-        "전환사채"
-      ]
-    },
-    {
-      "title": "[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓ - 연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XSlVZZmcyVXB1TkdwTUlyS0EzT245RU5rNVFpMjBaX0k1V2hBam11YTduLXJBQU5pSzFqSTE1OC1JaUQwaFozWDJjck1PbzdvM1JmRWhiWnpTZkxlQjM1ODY1LXZhNDQ2MGhGTnFmdmw?oc=5",
-      "source": "연합인포맥스",
-      "published": "2026-12-15T17:00:00+09:00",
-      "summary": "[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓ 연합인포맥스",
-      "keywords": [
-        "실적발표"
+        "유상증자"
       ]
     },
     {
@@ -4479,16 +3905,6 @@
       "published": "2026-12-15T17:00:00+09:00",
       "summary": "[thebell note] 디벨로퍼의 홈플러스 실험 thebell Free",
       "keywords": []
-    },
-    {
-      "title": "내년 상장 시한 돌아오는 프리IPO 1.4조원…고심 깊어지는 LS·DN·한화 - 인베스트조선",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQakg0RFc4Y0tfUGFBSGFGQU5JVl9KNXZ2RXlfX3ktUi1XOVJCZlRneWRyaExVNExrQ0hmQlotYXhrTFhVWDVTOW9kblRzZDRSNWdKQm4zSTJrWE5PWnByLVpYWVp0QmlvaHh4emE2dlRDZ2F2MXBHR3pzdmR4MHFSUXZpWQ?oc=5",
-      "source": "인베스트조선",
-      "published": "2026-12-15T07:04:23+09:00",
-      "summary": "내년 상장 시한 돌아오는 프리IPO 1.4조원…고심 깊어지는 LS·DN·한화 인베스트조선",
-      "keywords": [
-        "상장"
-      ]
     },
     {
       "title": "코스피 반등 5,100선 회복...미 AI 기업 실적발표에 촉각 - YTN",
@@ -4521,16 +3937,6 @@
       ]
     },
     {
-      "title": "한국타이어 노조 \"외국계 자본의 지주회사 인수합병 안돼\" - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XTWFPcTN6MUk4VmdLTW9hR2Nzalp2YzJUSE12T3ZCVWdhLWZKd0NzdDZIMWRLWDNuUFRqanJuZEVQMDlMbDZxT3psTFhySmNH?oc=5",
-      "source": "매일경제 마켓",
-      "published": "2026-12-14T17:41:04+09:00",
-      "summary": "한국타이어 노조 \"외국계 자본의 지주회사 인수합병 안돼\" 매일경제 마켓",
-      "keywords": [
-        "인수합병"
-      ]
-    },
-    {
       "title": "한미사이언스, 개인정보 유출 사고…주민번호·의료정보 포함 - 딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xOUdUeGVqSzFTZE82bmQwaDVfajFWNGZCT0pfQTJXZ1l4Y2g1ejFBSDc4Nld0Q1pqeGxDM1JhMmhDY082NjV0dHdKX05qMXM?oc=5",
       "source": "딜사이트",
@@ -4539,23 +3945,13 @@
       "keywords": []
     },
     {
-      "title": "M&A 큰손 된 스타트업 …\"뭉쳐서 신사업 영토 확장\" - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DVGJCclZadnJhOHp6LWpsaVR3SlJtOU8zanFNVXFjNjJaQ3VaWjN5bmpYMnRGYThwLWYwdHUwbmswWTQ1WktfMEtoWHVERldQbkV3dl9n?oc=5",
-      "source": "매일경제",
+      "title": "내년 상장 시한 돌아오는 프리IPO 1.4조원…고심 깊어지는 LS·DN·한화 - 인베스트조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQakg0RFc4Y0tfUGFBSGFGQU5JVl9KNXZ2RXlfX3ktUi1XOVJCZlRneWRyaExVNExrQ0hmQlotYXhrTFhVWDVTOW9kblRzZDRSNWdKQm4zSTJrWE5PWnByLVpYWVp0QmlvaHh4emE2dlRDZ2F2MXBHR3pzdmR4MHFSUXZpWQ?oc=5",
+      "source": "인베스트조선",
       "published": "2026-12-14T17:00:00+09:00",
-      "summary": "M&A 큰손 된 스타트업 …\"뭉쳐서 신사업 영토 확장\" 매일경제",
+      "summary": "내년 상장 시한 돌아오는 프리IPO 1.4조원…고심 깊어지는 LS·DN·한화 인베스트조선",
       "keywords": [
-        "인수합병"
-      ]
-    },
-    {
-      "title": "쇼골프, 日골프장 인수합병·매매중개 사업 진출 - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GOTFvYjE2aDM4X2pJOWwtY0l1TmdOX0NBcTVUTDA2ZWw2ZGV1ZEpJU01EWURpSFpSbmEzU21QTUkwd29WUXF6eTBKOXVSQVhhbXNFcVRkMERNcW9wSVByZnNMako?oc=5",
-      "source": "매일일보",
-      "published": "2026-12-14T17:00:00+09:00",
-      "summary": "쇼골프, 日골프장 인수합병·매매중개 사업 진출 매일일보",
-      "keywords": [
-        "인수합병"
+        "상장"
       ]
     },
     {
@@ -4569,22 +3965,22 @@
       ]
     },
     {
+      "title": "코스피 반등 5,100선 회복...미 AI 기업 실적발표에 촉각 - YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Vem9hNHpsLTZXcWlaQU1pd2dHZGxhdV9SUEV2TUlnUGpBYm40TTdYekxNYVMwT0ZyTnVWTmhVREtGalZhcGM3ME1xenh5MWM2V2xhVzFlcFd3dU1PdkE?oc=5",
+      "source": "YTN",
+      "published": "2026-12-14T17:00:00+09:00",
+      "summary": "코스피 반등 5,100선 회복...미 AI 기업 실적발표에 촉각 YTN",
+      "keywords": [
+        "실적발표"
+      ]
+    },
+    {
       "title": "[IPO 캘린더] [12월 14~18일] 다비오 코스닥 상장…피지티 기관투자가 수요예측 - 딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIdFNPLTNzbTVVNkU3WUE2bE9LbGYzU3lOWXFDaWVHZGNxOHBHNFByNlVyTGJsUGl2WlNkUHMwaWJOZlV2STlwUzhVVDEzMDA?oc=5",
       "source": "딜사이트",
       "published": "2026-12-14T17:00:00+09:00",
       "summary": "[IPO 캘린더] [12월 14~18일] 다비오 코스닥 상장…피지티 기관투자가 수요예측 딜사이트",
       "keywords": []
-    },
-    {
-      "title": "[EU 정책] EU 집행위, 기업 인수・합병 심사 문턱 낮추겠다 - 녹색경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VVkJ2SUN4UzlFMEFQVG5mMG1hSU9CV2JIUEdFdkpMSkdMUkdUcU9UMU0tb29jMjE0N1ZBRm9LM09ZZmVzcjBkUm1rWVdtZzRWQjR4R0FleUlLaGI0TnduMHY4X0xpYkEw?oc=5",
-      "source": "녹색경제신문",
-      "published": "2026-12-14T15:57:01+09:00",
-      "summary": "[EU 정책] EU 집행위, 기업 인수・합병 심사 문턱 낮추겠다 녹색경제신문",
-      "keywords": [
-        "인수합병"
-      ]
     },
     {
       "title": "엘앤씨바이오, 코리아더마 2026서 리투오 임상 연구 성과 공유 - 딜사이트",
